@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "selected_n": 1,
+    "missing_prediction_n": 0,
+    "nonempty_n": 1,
+    "missing_source_item_n": 0,
+    "bertscore_over_limit_n": 0,
+    "input_shortened_n": null,
+    "cut_off_at_limit_n": null
+  },
+  "metrics": {
+    "rouge1": {
+      "n": 1,
+      "mean": 0.0
+    },
+    "rouge2": {
+      "n": 1,
+      "mean": 0.0
+    },
+    "rougeL": {
+      "n": 1,
+      "mean": 0.0
+    },
+    "bertscore_f1": {
+      "n": 1,
+      "mean": 0.29626813530921936
+    },
+    "support_input": {
+      "n": 0,
+      "mean": null
+    },
+    "support_full": {
+      "n": 1,
+      "mean": 0.0
+    },
+    "novel_bigram_full": {
+      "n": 1,
+      "mean": 0.9285714285714286
+    }
+  },
+  "mean_output_tokens": null
+}

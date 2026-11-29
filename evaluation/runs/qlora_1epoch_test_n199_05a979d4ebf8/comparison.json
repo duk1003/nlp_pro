@@ -1,0 +1,110 @@
+{
+  "counts": {
+    "pre_textrank": {
+      "n": 199,
+      "nonempty_n": 199,
+      "input_shortened_n": 83,
+      "cutoff_n": 18,
+      "bertscore_over_limit_n": 22,
+      "missing_source_item_n": 1,
+      "mean_output_tokens": 359.2462311557789,
+      "mean_generation_seconds": 9.193879716080758
+    },
+    "textrank": {
+      "n": 199,
+      "nonempty_n": 199,
+      "input_shortened_n": 0,
+      "cutoff_n": 18,
+      "bertscore_over_limit_n": 23,
+      "missing_source_item_n": 4,
+      "mean_output_tokens": 359.8542713567839,
+      "mean_generation_seconds": 7.614227854773395
+    }
+  },
+  "paired_metrics": {
+    "rouge1": {
+      "paired_n": 199,
+      "pre_textrank": 0.5359668176411824,
+      "textrank": 0.5280857331746257,
+      "textrank_minus_pre": -0.007881084466556642,
+      "paired_ci95": [
+        -0.039000469623438346,
+        0.02596878593871877
+      ]
+    },
+    "rouge2": {
+      "paired_n": 199,
+      "pre_textrank": 0.39333323873193204,
+      "textrank": 0.37882720335298686,
+      "textrank_minus_pre": -0.014506035378945204,
+      "paired_ci95": [
+        -0.05296345846970138,
+        0.026595634645636548
+      ]
+    },
+    "rougeL": {
+      "paired_n": 199,
+      "pre_textrank": 0.4327073523448171,
+      "textrank": 0.4181447785255379,
+      "textrank_minus_pre": -0.014562573819279211,
+      "paired_ci95": [
+        -0.05131242310842143,
+        0.02471366807333177
+      ]
+    },
+    "bertscore_f1": {
+      "paired_n": 164,
+      "pre_textrank": 0.7740648815908083,
+      "textrank": 0.7709304594048639,
+      "textrank_minus_pre": -0.003134422185944348,
+      "paired_ci95": [
+        -0.020512393498566095,
+        0.015923918910869733
+      ]
+    },
+    "support_input": {
+      "paired_n": 199,
+      "pre_textrank": 0.9597989949748744,
+      "textrank": 0.9371859296482412,
+      "textrank_minus_pre": -0.022613065326633167,
+      "paired_ci95": [
+        -0.04773869346733668,
+        0.0
+      ]
+    },
+    "support_full": {
+      "paired_n": 199,
+      "pre_textrank": 0.9597989949748744,
+      "textrank": 0.9371859296482412,
+      "textrank_minus_pre": -0.022613065326633167,
+      "paired_ci95": [
+        -0.04773869346733668,
+        0.0
+      ]
+    },
+    "novel_bigram_full": {
+      "paired_n": 199,
+      "pre_textrank": 0.030933920387133395,
+      "textrank": 0.04424764833198998,
+      "textrank_minus_pre": 0.013313727944856581,
+      "paired_ci95": [
+        0.004386766142168513,
+        0.025143673880211513
+      ]
+    }
+  },
+  "training": {
+    "pre_textrank": {
+      "best_dev_loss": 0.2805209457874298,
+      "training_seconds_this_session": 1862.3030033000396,
+      "peak_allocated_mib": 6698.2685546875,
+      "best_checkpoint": "C:\\Users\\K\\Desktop\\nlp_pro\\qlora_pre_textrank\\runs\\train_411b88d4f2a5\\checkpoints\\checkpoint-350"
+    },
+    "textrank": {
+      "best_dev_loss": 0.5270817875862122,
+      "training_seconds_this_session": 2453.1869079000317,
+      "peak_allocated_mib": 4956.986328125,
+      "best_checkpoint": "C:\\Users\\K\\Desktop\\nlp_pro\\qlora_textrank\\runs\\train_873087ecd958\\checkpoints\\checkpoint-350"
+    }
+  }
+}

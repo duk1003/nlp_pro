@@ -1,0 +1,193 @@
+{
+  "documents": 199,
+  "models": {
+    "pre_textrank": {
+      "metrics": {
+        "rouge1": {
+          "mean": 0.5359668176411824,
+          "n": 199
+        },
+        "rouge2": {
+          "mean": 0.39333323873193204,
+          "n": 199
+        },
+        "rougeL": {
+          "mean": 0.4327073523448171,
+          "n": 199
+        },
+        "bertscore_f1": {
+          "mean": 0.7715750836719901,
+          "n": 177
+        },
+        "support_input": {
+          "mean": 0.9597989949748744,
+          "n": 199
+        },
+        "support_full": {
+          "mean": 0.9597989949748744,
+          "n": 199
+        },
+        "novel_bigram_full": {
+          "mean": 0.030933920387133395,
+          "n": 199
+        },
+        "summac_full": {
+          "mean": 0.7658433335254934,
+          "n": 191
+        },
+        "summac_input": {
+          "mean": 0.7735986629748546,
+          "n": 191
+        }
+      },
+      "summac_status": {
+        "ok": 191,
+        "summary_sentence_over_nli_limit": 8
+      }
+    },
+    "textrank": {
+      "metrics": {
+        "rouge1": {
+          "mean": 0.5280857331746257,
+          "n": 199
+        },
+        "rouge2": {
+          "mean": 0.37882720335298686,
+          "n": 199
+        },
+        "rougeL": {
+          "mean": 0.4181447785255379,
+          "n": 199
+        },
+        "bertscore_f1": {
+          "mean": 0.7668014004487883,
+          "n": 176
+        },
+        "support_input": {
+          "mean": 0.9371859296482412,
+          "n": 199
+        },
+        "support_full": {
+          "mean": 0.9371859296482412,
+          "n": 199
+        },
+        "novel_bigram_full": {
+          "mean": 0.04424764833198998,
+          "n": 199
+        },
+        "summac_full": {
+          "mean": 0.7670359903031597,
+          "n": 189
+        },
+        "summac_input": {
+          "mean": 0.7698088581925541,
+          "n": 189
+        }
+      },
+      "summac_status": {
+        "ok": 189,
+        "summary_sentence_over_nli_limit": 10
+      }
+    },
+    "random_4epoch_run": {
+      "metrics": {
+        "rouge1": {
+          "mean": 0.5342734973962308,
+          "n": 199
+        },
+        "rouge2": {
+          "mean": 0.3929078474009263,
+          "n": 199
+        },
+        "rougeL": {
+          "mean": 0.43131805981740695,
+          "n": 199
+        },
+        "bertscore_f1": {
+          "mean": 0.7777055584910241,
+          "n": 176
+        },
+        "support_input": {
+          "mean": 0.9011708542713568,
+          "n": 199
+        },
+        "support_full": {
+          "mean": 0.9112211055276382,
+          "n": 199
+        },
+        "novel_bigram_full": {
+          "mean": 0.058582047682881826,
+          "n": 199
+        },
+        "summac_full": {
+          "mean": 0.713868004855254,
+          "n": 187
+        },
+        "summac_input": {
+          "mean": 0.712538563337024,
+          "n": 187
+        }
+      },
+      "summac_status": {
+        "ok": 187,
+        "summary_sentence_over_nli_limit": 12
+      }
+    }
+  },
+  "paired_summac": {
+    "textrank - pre_textrank": {
+      "summac_full": {
+        "paired_n": 183,
+        "mean_delta": -0.014882794683808034,
+        "paired_ci95": [
+          -0.07092944545101289,
+          0.04071171703923853
+        ]
+      },
+      "summac_input": {
+        "paired_n": 183,
+        "mean_delta": -0.019499979984449602,
+        "paired_ci95": [
+          -0.07412548853931548,
+          0.03441587697900877
+        ]
+      }
+    },
+    "random_4epoch_run - pre_textrank": {
+      "summac_full": {
+        "paired_n": 181,
+        "mean_delta": -0.04557007205380697,
+        "paired_ci95": [
+          -0.1026288259355089,
+          0.01101698811458989
+        ]
+      },
+      "summac_input": {
+        "paired_n": 181,
+        "mean_delta": -0.05512738414627662,
+        "paired_ci95": [
+          -0.11357512370118646,
+          0.002565927792412156
+        ]
+      }
+    },
+    "random_4epoch_run - textrank": {
+      "summac_full": {
+        "paired_n": 177,
+        "mean_delta": -0.05605874940329076,
+        "paired_ci95": [
+          -0.12126255371654693,
+          0.008368315567913159
+        ]
+      },
+      "summac_input": {
+        "paired_n": 177,
+        "mean_delta": -0.058204113217869405,
+        "paired_ci95": [
+          -0.12578481502571345,
+          0.006266539114140415
+        ]
+      }
+    }
+  }
+}

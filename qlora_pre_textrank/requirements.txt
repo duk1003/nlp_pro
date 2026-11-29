@@ -1,0 +1,6 @@
+# Install the CUDA build of PyTorch 2.6.0 separately from the PyTorch index.
+numpy==2.2.6
+transformers==4.48.3
+peft==0.14.0
+accelerate==1.3.0
+bitsandbytes==0.50.0

@@ -1,0 +1,414 @@
+{
+  "train": {
+    "docs": 1424,
+    "summary_sentences": 2448,
+    "sent_src": {
+      "supported": 0.742,
+      "partial": 0.139,
+      "unsupported": 0.119
+    },
+    "sent_full": {
+      "supported": 0.969,
+      "partial": 0.02,
+      "unsupported": 0.01
+    },
+    "lost_by_extraction": 0.228,
+    "not_in_full": 0.01,
+    "docs_support_src_lt_0.5": 325,
+    "docs_all_sent_supported_src": 973,
+    "items": {
+      "조문": {
+        "n": 1276,
+        "missing_src": 120,
+        "missing_full": 20
+      },
+      "날짜": {
+        "n": 962,
+        "missing_src": 254,
+        "missing_full": 17
+      },
+      "금액": {
+        "n": 20,
+        "missing_src": 5,
+        "missing_full": 0
+      },
+      "사건번호": {
+        "n": 300,
+        "missing_src": 121,
+        "missing_full": 2
+      }
+    }
+  },
+  "train_trimmed": {
+    "docs": 951,
+    "summary_sentences": 1621,
+    "sent_src": {
+      "supported": 0.639,
+      "partial": 0.196,
+      "unsupported": 0.165
+    },
+    "sent_full": {
+      "supported": 0.983,
+      "partial": 0.017,
+      "unsupported": 0.001
+    },
+    "lost_by_extraction": 0.344,
+    "not_in_full": 0.001,
+    "docs_support_src_lt_0.5": 301,
+    "docs_all_sent_supported_src": 531,
+    "items": {
+      "조문": {
+        "n": 841,
+        "missing_src": 107,
+        "missing_full": 7
+      },
+      "날짜": {
+        "n": 626,
+        "missing_src": 241,
+        "missing_full": 4
+      },
+      "금액": {
+        "n": 14,
+        "missing_src": 5,
+        "missing_full": 0
+      },
+      "사건번호": {
+        "n": 206,
+        "missing_src": 119,
+        "missing_full": 0
+      }
+    }
+  },
+  "train_untrimmed": {
+    "docs": 473,
+    "summary_sentences": 827,
+    "sent_src": {
+      "supported": 0.943,
+      "partial": 0.028,
+      "unsupported": 0.029
+    },
+    "sent_full": {
+      "supported": 0.943,
+      "partial": 0.028,
+      "unsupported": 0.029
+    },
+    "lost_by_extraction": 0.0,
+    "not_in_full": 0.029,
+    "docs_support_src_lt_0.5": 24,
+    "docs_all_sent_supported_src": 442,
+    "items": {
+      "조문": {
+        "n": 435,
+        "missing_src": 13,
+        "missing_full": 13
+      },
+      "날짜": {
+        "n": 336,
+        "missing_src": 13,
+        "missing_full": 13
+      },
+      "금액": {
+        "n": 6,
+        "missing_src": 0,
+        "missing_full": 0
+      },
+      "사건번호": {
+        "n": 94,
+        "missing_src": 2,
+        "missing_full": 2
+      }
+    }
+  },
+  "dev": {
+    "docs": 158,
+    "summary_sentences": 261,
+    "sent_src": {
+      "supported": 0.816,
+      "partial": 0.088,
+      "unsupported": 0.096
+    },
+    "sent_full": {
+      "supported": 0.992,
+      "partial": 0.008,
+      "unsupported": 0.0
+    },
+    "lost_by_extraction": 0.176,
+    "not_in_full": 0.0,
+    "docs_support_src_lt_0.5": 31,
+    "docs_all_sent_supported_src": 121,
+    "items": {
+      "조문": {
+        "n": 153,
+        "missing_src": 12,
+        "missing_full": 1
+      },
+      "날짜": {
+        "n": 109,
+        "missing_src": 17,
+        "missing_full": 0
+      },
+      "금액": {
+        "n": 3,
+        "missing_src": 0,
+        "missing_full": 0
+      },
+      "사건번호": {
+        "n": 37,
+        "missing_src": 12,
+        "missing_full": 0
+      }
+    }
+  },
+  "dev_trimmed": {
+    "docs": 101,
+    "summary_sentences": 163,
+    "sent_src": {
+      "supported": 0.712,
+      "partial": 0.135,
+      "unsupported": 0.153
+    },
+    "sent_full": {
+      "supported": 0.994,
+      "partial": 0.006,
+      "unsupported": 0.0
+    },
+    "lost_by_extraction": 0.282,
+    "not_in_full": 0.0,
+    "docs_support_src_lt_0.5": 31,
+    "docs_all_sent_supported_src": 65,
+    "items": {
+      "조문": {
+        "n": 93,
+        "missing_src": 12,
+        "missing_full": 1
+      },
+      "날짜": {
+        "n": 71,
+        "missing_src": 17,
+        "missing_full": 0
+      },
+      "금액": {
+        "n": 2,
+        "missing_src": 0,
+        "missing_full": 0
+      },
+      "사건번호": {
+        "n": 25,
+        "missing_src": 12,
+        "missing_full": 0
+      }
+    }
+  },
+  "dev_untrimmed": {
+    "docs": 57,
+    "summary_sentences": 98,
+    "sent_src": {
+      "supported": 0.99,
+      "partial": 0.01,
+      "unsupported": 0.0
+    },
+    "sent_full": {
+      "supported": 0.99,
+      "partial": 0.01,
+      "unsupported": 0.0
+    },
+    "lost_by_extraction": 0.0,
+    "not_in_full": 0.0,
+    "docs_support_src_lt_0.5": 0,
+    "docs_all_sent_supported_src": 56,
+    "items": {
+      "조문": {
+        "n": 60,
+        "missing_src": 0,
+        "missing_full": 0
+      },
+      "날짜": {
+        "n": 38,
+        "missing_src": 0,
+        "missing_full": 0
+      },
+      "금액": {
+        "n": 1,
+        "missing_src": 0,
+        "missing_full": 0
+      },
+      "사건번호": {
+        "n": 12,
+        "missing_src": 0,
+        "missing_full": 0
+      }
+    }
+  },
+  "test": {
+    "docs": 199,
+    "summary_sentences": 346,
+    "sent_src": {
+      "supported": 0.699,
+      "partial": 0.153,
+      "unsupported": 0.147
+    },
+    "sent_full": {
+      "supported": 0.942,
+      "partial": 0.017,
+      "unsupported": 0.04
+    },
+    "lost_by_extraction": 0.243,
+    "not_in_full": 0.04,
+    "docs_support_src_lt_0.5": 57,
+    "docs_all_sent_supported_src": 124,
+    "items": {
+      "조문": {
+        "n": 171,
+        "missing_src": 20,
+        "missing_full": 9
+      },
+      "날짜": {
+        "n": 147,
+        "missing_src": 34,
+        "missing_full": 7
+      },
+      "금액": {
+        "n": 4,
+        "missing_src": 0,
+        "missing_full": 0
+      },
+      "사건번호": {
+        "n": 38,
+        "missing_src": 14,
+        "missing_full": 6
+      }
+    }
+  },
+  "test_trimmed": {
+    "docs": 141,
+    "summary_sentences": 240,
+    "sent_src": {
+      "supported": 0.629,
+      "partial": 0.217,
+      "unsupported": 0.154
+    },
+    "sent_full": {
+      "supported": 0.979,
+      "partial": 0.021,
+      "unsupported": 0.0
+    },
+    "lost_by_extraction": 0.35,
+    "not_in_full": 0.0,
+    "docs_support_src_lt_0.5": 50,
+    "docs_all_sent_supported_src": 73,
+    "items": {
+      "조문": {
+        "n": 126,
+        "missing_src": 11,
+        "missing_full": 0
+      },
+      "날짜": {
+        "n": 94,
+        "missing_src": 28,
+        "missing_full": 1
+      },
+      "금액": {
+        "n": 4,
+        "missing_src": 0,
+        "missing_full": 0
+      },
+      "사건번호": {
+        "n": 19,
+        "missing_src": 8,
+        "missing_full": 0
+      }
+    }
+  },
+  "test_untrimmed": {
+    "docs": 58,
+    "summary_sentences": 106,
+    "sent_src": {
+      "supported": 0.858,
+      "partial": 0.009,
+      "unsupported": 0.132
+    },
+    "sent_full": {
+      "supported": 0.858,
+      "partial": 0.009,
+      "unsupported": 0.132
+    },
+    "lost_by_extraction": 0.0,
+    "not_in_full": 0.132,
+    "docs_support_src_lt_0.5": 7,
+    "docs_all_sent_supported_src": 51,
+    "items": {
+      "조문": {
+        "n": 45,
+        "missing_src": 9,
+        "missing_full": 9
+      },
+      "날짜": {
+        "n": 53,
+        "missing_src": 6,
+        "missing_full": 6
+      },
+      "금액": {
+        "n": 0,
+        "missing_src": 0,
+        "missing_full": 0
+      },
+      "사건번호": {
+        "n": 19,
+        "missing_src": 6,
+        "missing_full": 6
+      }
+    }
+  },
+  "train_by_category": {
+    "가사": {
+      "docs": 44,
+      "mean_support_src": 0.739,
+      "mean_support_full": 0.955
+    },
+    "개인정보/ICT": {
+      "docs": 42,
+      "mean_support_src": 0.697,
+      "mean_support_full": 0.952
+    },
+    "근로자": {
+      "docs": 66,
+      "mean_support_src": 0.67,
+      "mean_support_full": 0.947
+    },
+    "금융조세": {
+      "docs": 66,
+      "mean_support_src": 0.681,
+      "mean_support_full": 0.98
+    },
+    "기업": {
+      "docs": 45,
+      "mean_support_src": 0.489,
+      "mean_support_full": 0.911
+    },
+    "민사": {
+      "docs": 366,
+      "mean_support_src": 0.68,
+      "mean_support_full": 0.961
+    },
+    "특허/저작권": {
+      "docs": 65,
+      "mean_support_src": 0.808,
+      "mean_support_full": 0.985
+    },
+    "행정": {
+      "docs": 451,
+      "mean_support_src": 0.852,
+      "mean_support_full": 0.984
+    },
+    "형사A(생활형)": {
+      "docs": 131,
+      "mean_support_src": 0.7,
+      "mean_support_full": 0.953
+    },
+    "형사B(일반형)": {
+      "docs": 148,
+      "mean_support_src": 0.713,
+      "mean_support_full": 0.978
+    }
+  }
+}

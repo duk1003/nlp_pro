@@ -1,0 +1,96 @@
+{
+  "counts": {
+    "base_qwen": {
+      "n": 199,
+      "nonempty_n": 199,
+      "input_shortened_n": 83,
+      "cutoff_n": 135,
+      "bertscore_over_limit_n": 141,
+      "missing_source_item_n": 12,
+      "mean_output_tokens": 638.6733668341709,
+      "mean_generation_seconds": 2.3515923190952615
+    },
+    "epoch_6_run": {
+      "n": 199,
+      "nonempty_n": 199,
+      "input_shortened_n": 83,
+      "cutoff_n": 16,
+      "bertscore_over_limit_n": 19,
+      "missing_source_item_n": 4,
+      "mean_output_tokens": 350.9748743718593,
+      "mean_generation_seconds": 2.0573983979902826
+    }
+  },
+  "paired_metrics": {
+    "rouge1": {
+      "paired_n": 199,
+      "paired_ci95": [
+        0.11974462547906861,
+        0.1898563181236864
+      ],
+      "base_qwen": 0.3801460612443002,
+      "epoch_6_run": 0.5345231704232576,
+      "delta_adapter_minus_base": 0.15437710917895742
+    },
+    "rouge2": {
+      "paired_n": 199,
+      "paired_ci95": [
+        0.12177350510850826,
+        0.2088072937461474
+      ],
+      "base_qwen": 0.2211825821554734,
+      "epoch_6_run": 0.3860603522938145,
+      "delta_adapter_minus_base": 0.1648777701383411
+    },
+    "rougeL": {
+      "paired_n": 199,
+      "paired_ci95": [
+        0.13366772526069734,
+        0.21423759031165088
+      ],
+      "base_qwen": 0.24896197829716904,
+      "epoch_6_run": 0.4226254754086393,
+      "delta_adapter_minus_base": 0.17366349711147028
+    },
+    "bertscore_f1": {
+      "paired_n": 54,
+      "paired_ci95": [
+        0.10049060450659857,
+        0.20887253143721154
+      ],
+      "base_qwen": 0.6337368681474969,
+      "epoch_6_run": 0.788031334678332,
+      "delta_adapter_minus_base": 0.1542944665308352
+    },
+    "support_input": {
+      "paired_n": 199,
+      "paired_ci95": [
+        0.2497005025125628,
+        0.33838919597989947
+      ],
+      "base_qwen": 0.6726130653266331,
+      "epoch_6_run": 0.964824120603015,
+      "delta_adapter_minus_base": 0.2922110552763819
+    },
+    "support_full": {
+      "paired_n": 199,
+      "paired_ci95": [
+        0.2443285175879397,
+        0.3343780150753769
+      ],
+      "base_qwen": 0.678175879396985,
+      "epoch_6_run": 0.964824120603015,
+      "delta_adapter_minus_base": 0.28664824120603016
+    },
+    "novel_bigram_full": {
+      "paired_n": 199,
+      "paired_ci95": [
+        -0.18541818813543162,
+        -0.10693309368826483
+      ],
+      "base_qwen": 0.18128378159614292,
+      "epoch_6_run": 0.03412021946039952,
+      "delta_adapter_minus_base": -0.1471635621357434
+    }
+  }
+}

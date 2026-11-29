@@ -1,0 +1,117 @@
+{
+  "kobart": "gogamza/kobart-base-v2",
+  "kobart_max_position_embeddings": 1026,
+  "kobart_limit_used": 1024,
+  "qwen": "Qwen/Qwen2.5-0.5B-Instruct",
+  "max_seq": 3072,
+  "max_new_tokens": 768,
+  "train": {
+    "kobart_src_tokens": {
+      "n": 1424,
+      "median": 794,
+      "p90": 875,
+      "p99": 935,
+      "max": 999
+    },
+    "kobart_over_limit": 0,
+    "kobart_over_ids": [],
+    "kobart_tgt_tokens": {
+      "n": 1424,
+      "median": 190,
+      "p90": 339,
+      "p99": 447,
+      "max": 487
+    },
+    "kobart_docs_with_unk": 0,
+    "qwen_sft_tokens": {
+      "n": 1424,
+      "median": 1573,
+      "p90": 1826,
+      "p99": 2041,
+      "max": 2123
+    },
+    "qwen_over_max_seq": 0,
+    "qwen_over_ids": [],
+    "qwen_tgt_tokens": {
+      "n": 1424,
+      "median": 290,
+      "p90": 525,
+      "p99": 678,
+      "max": 758
+    },
+    "qwen_tgt_longer_than_max_new_tokens": 0
+  },
+  "dev": {
+    "kobart_src_tokens": {
+      "n": 158,
+      "median": 800,
+      "p90": 888,
+      "p99": 961,
+      "max": 977
+    },
+    "kobart_over_limit": 0,
+    "kobart_over_ids": [],
+    "kobart_tgt_tokens": {
+      "n": 158,
+      "median": 196,
+      "p90": 333,
+      "p99": 444,
+      "max": 490
+    },
+    "kobart_docs_with_unk": 0,
+    "qwen_sft_tokens": {
+      "n": 158,
+      "median": 1587,
+      "p90": 1833,
+      "p99": 2022,
+      "max": 2045
+    },
+    "qwen_over_max_seq": 0,
+    "qwen_over_ids": [],
+    "qwen_tgt_tokens": {
+      "n": 158,
+      "median": 303,
+      "p90": 513,
+      "p99": 668,
+      "max": 678
+    },
+    "qwen_tgt_longer_than_max_new_tokens": 0
+  },
+  "test": {
+    "kobart_src_tokens": {
+      "n": 199,
+      "median": 808,
+      "p90": 878,
+      "p99": 918,
+      "max": 923
+    },
+    "kobart_over_limit": 0,
+    "kobart_over_ids": [],
+    "kobart_tgt_tokens": {
+      "n": 199,
+      "median": 180,
+      "p90": 359,
+      "p99": 426,
+      "max": 446
+    },
+    "kobart_docs_with_unk": 0,
+    "qwen_sft_tokens": {
+      "n": 199,
+      "median": 1573,
+      "p90": 1902,
+      "p99": 2094,
+      "max": 2149
+    },
+    "qwen_over_max_seq": 0,
+    "qwen_over_ids": [],
+    "qwen_tgt_tokens": {
+      "n": 199,
+      "median": 270,
+      "p90": 562,
+      "p99": 695,
+      "max": 697
+    },
+    "qwen_tgt_longer_than_max_new_tokens": 0
+  },
+  "kobart_unk_chars": {}
+}

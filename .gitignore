@@ -1,0 +1,32 @@
+/.cache/
+/.runtime/
+/.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+~$*
+*.log
+
+# AI Hub source records, prepared datasets, and per-case outputs
+*.jsonl
+*.zip
+*.7z
+/qlora_*/data/
+
+# Local training state and model weights
+*.safetensors
+*.pt
+*.bin
+*.pth
+*.ckpt
+/qlora_*/runs/
+/qlora_*/length_check_*.json
+
+# Keep aggregate score reports
+/evaluation/runs/*
+!/evaluation/runs/*/
+/evaluation/runs/*/*
+!/evaluation/runs/*/comparison.json
+!/evaluation/runs/*/summary.json

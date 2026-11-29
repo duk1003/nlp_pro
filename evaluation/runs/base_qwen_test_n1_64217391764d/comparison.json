@@ -1,0 +1,75 @@
+{
+  "counts": {
+    "pre_textrank": {
+      "n": 1,
+      "nonempty_n": 1,
+      "input_shortened_n": 0,
+      "cutoff_n": 1,
+      "bertscore_over_limit_n": 0,
+      "missing_source_item_n": 0,
+      "mean_output_tokens": 12,
+      "mean_generation_seconds": 12.038233799976297
+    },
+    "textrank": {
+      "n": 1,
+      "nonempty_n": 1,
+      "input_shortened_n": 0,
+      "cutoff_n": 1,
+      "bertscore_over_limit_n": 0,
+      "missing_source_item_n": 0,
+      "mean_output_tokens": 12,
+      "mean_generation_seconds": 5.395473300013691
+    }
+  },
+  "paired_metrics": {
+    "rouge1": {
+      "paired_n": 1,
+      "pre_textrank": 0.010471204188481674,
+      "textrank": 0.0,
+      "textrank_minus_pre": -0.010471204188481674,
+      "paired_ci95": null
+    },
+    "rouge2": {
+      "paired_n": 1,
+      "pre_textrank": 0.0,
+      "textrank": 0.0,
+      "textrank_minus_pre": 0.0,
+      "paired_ci95": null
+    },
+    "rougeL": {
+      "paired_n": 1,
+      "pre_textrank": 0.010471204188481674,
+      "textrank": 0.0,
+      "textrank_minus_pre": -0.010471204188481674,
+      "paired_ci95": null
+    },
+    "bertscore_f1": {
+      "paired_n": 1,
+      "pre_textrank": 0.3884488344192505,
+      "textrank": 0.29626813530921936,
+      "textrank_minus_pre": -0.09218069911003113,
+      "paired_ci95": null
+    },
+    "support_input": {
+      "paired_n": 1,
+      "pre_textrank": 0.0,
+      "textrank": 0.0,
+      "textrank_minus_pre": 0.0,
+      "paired_ci95": null
+    },
+    "support_full": {
+      "paired_n": 1,
+      "pre_textrank": 0.0,
+      "textrank": 0.0,
+      "textrank_minus_pre": 0.0,
+      "paired_ci95": null
+    },
+    "novel_bigram_full": {
+      "paired_n": 1,
+      "pre_textrank": 0.2857142857142857,
+      "textrank": 0.9285714285714286,
+      "textrank_minus_pre": 0.6428571428571429,
+      "paired_ci95": null
+    }
+  }
+}

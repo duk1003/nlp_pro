@@ -1,0 +1,112 @@
+{
+  "counts": {
+    "epoch_1": {
+      "n": 199,
+      "nonempty_n": 199,
+      "input_shortened_n": 83,
+      "cutoff_n": 18,
+      "bertscore_over_limit_n": 22,
+      "missing_source_item_n": 1,
+      "mean_output_tokens": 359.2462311557789,
+      "mean_generation_seconds": 9.193879716080758
+    },
+    "epoch_6_run": {
+      "n": 199,
+      "nonempty_n": 199,
+      "input_shortened_n": 83,
+      "cutoff_n": 16,
+      "bertscore_over_limit_n": 19,
+      "missing_source_item_n": 4,
+      "mean_output_tokens": 350.9748743718593,
+      "mean_generation_seconds": 2.0573983979902826
+    }
+  },
+  "paired_metrics": {
+    "rouge1": {
+      "paired_n": 199,
+      "paired_ci95": [
+        -0.0293466442236868,
+        0.025936261447194527
+      ],
+      "epoch_1": 0.5359668176411824,
+      "epoch_6_run": 0.5345231704232576,
+      "delta_6_run_minus_1": -0.001443647217924771
+    },
+    "rouge2": {
+      "paired_n": 199,
+      "paired_ci95": [
+        -0.04175937306701476,
+        0.025835275724158654
+      ],
+      "epoch_1": 0.39333323873193204,
+      "epoch_6_run": 0.3860603522938145,
+      "delta_6_run_minus_1": -0.007272886438117567
+    },
+    "rougeL": {
+      "paired_n": 199,
+      "paired_ci95": [
+        -0.043094667956786285,
+        0.02120569937109317
+      ],
+      "epoch_1": 0.4327073523448171,
+      "epoch_6_run": 0.4226254754086393,
+      "delta_6_run_minus_1": -0.010081876936177802
+    },
+    "bertscore_f1": {
+      "paired_n": 167,
+      "paired_ci95": [
+        -0.01349917119313143,
+        0.01394244473494455
+      ],
+      "epoch_1": 0.7740709080310639,
+      "epoch_6_run": 0.7746714813980514,
+      "delta_6_run_minus_1": 0.000600573366987491
+    },
+    "support_input": {
+      "paired_n": 199,
+      "paired_ci95": [
+        -0.010050251256281407,
+        0.02512562814070352
+      ],
+      "epoch_1": 0.9597989949748744,
+      "epoch_6_run": 0.964824120603015,
+      "delta_6_run_minus_1": 0.005025125628140704
+    },
+    "support_full": {
+      "paired_n": 199,
+      "paired_ci95": [
+        -0.010050251256281407,
+        0.02512562814070352
+      ],
+      "epoch_1": 0.9597989949748744,
+      "epoch_6_run": 0.964824120603015,
+      "delta_6_run_minus_1": 0.005025125628140704
+    },
+    "novel_bigram_full": {
+      "paired_n": 199,
+      "paired_ci95": [
+        -0.010635215873802274,
+        0.015261299927062051
+      ],
+      "epoch_1": 0.030933920387133395,
+      "epoch_6_run": 0.03412021946039952,
+      "delta_6_run_minus_1": 0.0031862990732661237
+    }
+  },
+  "training": {
+    "epoch_1": {
+      "run": "C:\\Users\\K\\Desktop\\nlp_pro\\qlora_pre_textrank\\runs\\train_411b88d4f2a5",
+      "epochs_completed": 1.0,
+      "best_dev_loss": 0.2805209457874298,
+      "best_checkpoint": "C:\\Users\\K\\Desktop\\nlp_pro\\qlora_pre_textrank\\runs\\train_411b88d4f2a5\\checkpoints\\checkpoint-350",
+      "train_runtime": 1862.3030033000396
+    },
+    "epoch_6_run": {
+      "run": "C:\\Users\\K\\Desktop\\nlp_pro\\qlora_pre_textrank\\runs\\train_7edbbbc13605",
+      "epochs_completed": 6.0,
+      "best_dev_loss": 0.2740880846977234,
+      "best_checkpoint": "C:\\Users\\K\\Desktop\\nlp_pro\\qlora_pre_textrank\\runs\\train_7edbbbc13605\\checkpoints\\checkpoint-650",
+      "train_runtime": 12210.6962756
+    }
+  }
+}
