@@ -1,0 +1,23 @@
+{
+  "total": 4771,
+  "cleaned_bounds": 4582,
+  "archive_bounds": 4764,
+  "archive_status": {
+    "confirmed": 4764,
+    "order_boundary_unconfirmed": 3,
+    "source_unmatched": 4
+  },
+  "archive_with_annex_reference": 280,
+  "archive_only": 186,
+  "cleaned_only": 4,
+  "archive_missing_ids": [
+    "2003허6012",
+    "2020고단3924, 2021고단777(병합)",
+    "2021고단2022, 2021고단2458(병합)",
+    "2021고단3028, 3993(병합),4315(병합),2022고단229(병합),656(병합),1111(병합)",
+    "2022고단2468, 3303(병합)",
+    "90도1753",
+    "94누7843"
+  ],
+  "measurement": "Rule accepted a boundary. Full-corpus manual accuracy was not measured."
+}

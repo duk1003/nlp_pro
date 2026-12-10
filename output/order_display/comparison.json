@@ -1,0 +1,92 @@
+{
+  "data_3pct": {
+    "cases": 199,
+    "summary_outputs": 1592,
+    "published_orders": 199,
+    "summary_outputs_with_order": 1592,
+    "prepared_order_missing": 11,
+    "order_references_appendix": 10,
+    "status": {
+      "confirmed": 199
+    },
+    "confirmed_contradictions_from_prior_audit": {
+      "2000-00995": [
+        "TextRank · 4 epoch 실행 · 요약 «이 건 처분은 위법·부당하여 취소되어야 한다.», 원문 «“청구취지 1”은 이를 기각한다.». 청구인 주장임을 밝히지 않고 적어 심판 결론과 뒤집혔다."
+      ],
+      "2004-15867": [
+        "미적용 · 1 epoch · 요약 «청구인은 민원에 대한 조사결과보고서를 공개할 경우», 원문 «제9조제1항제4호 및 제5호의 규정». 비공개가 적법하다는 주장은 피청구인 쪽 논지다. 제9조 제4항으로도 잘못 옮겼다.",
+        "TextRank+MMR · 2 epoch · 요약 «③○○교도소의 주요문서목록», 원문 «③조사결과보고서, ④○○교도소의 주요문서목록». 원문은 ③을 조사결과보고서에, ④를 주요문서목록에 부여했다."
+      ]
+    }
+  },
+  "data2": {
+    "cases": 40,
+    "summary_outputs": 200,
+    "published_orders": 40,
+    "summary_outputs_with_order": 200,
+    "prepared_order_missing": 2,
+    "order_references_appendix": 0,
+    "status": {
+      "confirmed": 40
+    },
+    "confirmed_contradictions_from_prior_audit": {
+      "2017두63993": [
+        "TextRank · 3 epoch 실행 · 요약 «‘정상가격’에 해당하는 거래를 통하여», 원문 «보다 상당히 낮거나 높은 대가로 제공하거나 거래하는 행위». 정상가격과 상당히 유리한 가격 조건을 동일하게 설명했다."
+      ],
+      "2018-02177": [
+        "랜덤 문장 추출 · 2 epoch · 요약 «2016. 4. 26.부터 2017. 4. 26.까지 이 사건 회사의 직장에서 근무», 원문 «청구인은 이 사건 회사에서 2016. 4. 26.까지 근로하였음을 인정할 수 있고». 최종 근무일을 신청일로 바꾸었다."
+      ],
+      "2018나29442": [
+        "랜덤 문장 추출 · 2 epoch · 요약 «원고들에게 불리하다고 할 수는 없지만», 원문 «소비자에게 불리하게 정한 것으로서 무효라고 할 것이다.». 법원이 무효라고 판단한 약관을 소비자에게 불리하지 않다고 했다."
+      ],
+      "96도1144": [
+        "MMR · 4 epoch 실행 · 요약 «경찰관인 공소외 17은 원심 법정에서 증언을 함에 있어», 원문 «감정인 공소외 17의 진술이나 그가 작성한 감정서». 원문에서 17은 감정인이고 테이프를 수거한 경찰관 증언은 16의 것이다.",
+        "TextRank+MMR · 4 epoch 실행 · 요약 «피고인이 피해자가 사망한 사실을 알 수 없었음에도 불구하고», 원문 «피고인이 13:20경 위 공소외 6의 집으로 가기 전에 이미 피해자가 사망한 사실을 알 수 있었던 상황이라고 보여진다.». 원심의 전제를 주체 표기 없이 현 심급의 판단처럼 서술했다."
+      ]
+    }
+  },
+  "data100_common": {
+    "cases": 64,
+    "summary_outputs": 256,
+    "published_orders": 64,
+    "summary_outputs_with_order": 256,
+    "prepared_order_missing": 5,
+    "order_references_appendix": 7,
+    "status": {
+      "confirmed": 64
+    },
+    "confirmed_contradictions_from_prior_audit": {
+      "2022구합65598": [
+        "data100 TextRank · 2 epoch · 요약 «피고는 원고에게 113,496,500원», 원문 «피고는 원고에게 52,138,500원». 청구액을 지급 명령으로 쓰고 뒤에서 실제 지급액도 적어 모순된다."
+      ],
+      "2011나70802": [
+        "data2 TextRank+MMR · 요약 «피고들은 홍보물 등에 ‘수입통관’이라는 문구의 사용을 중지하고», 원문 «원고의 ‘부정경쟁방지 및 영업비밀보호에 관한 법률’에 의한 청구는 받아들이지 않는다.». 문구 금지 청구는 기각됐고 실제 금지 대상은 특정 도안이다."
+      ],
+      "2021고단2367": [
+        "data100 TextRank+MMR · 2 epoch · 요약 «피고인들은 2017. 10. 10.», 원문 «1. 피고인 A 피고인은 2017. 10. 10.경 광주 서구 H 오피스텔 I호에서 체크카드 등 양도를 C에게 부탁하여». 해당 체크카드와 OTP를 양수한 사람은 A 한 명이다."
+      ],
+      "2004노2861": [
+        "data2 TextRank · 요약 «공소외 1은 2004. 10. 7.에 피고인에게», 원문 «공소외 3은 자신이 검찰에서 조사를 받기 1주일 전 쯤 우연히 라마다 르네상스 호텔에서 공소외 1을 만났는데». 공소외 3이 공소외 1에게 보고를 요청했다고 주장한 것을 역할을 바꿔 확정 사실로 서술했다."
+      ]
+    }
+  },
+  "dpo": {
+    "cases": 12,
+    "summary_outputs": 24,
+    "published_orders": 12,
+    "summary_outputs_with_order": 24,
+    "prepared_order_missing": 1,
+    "order_references_appendix": 0,
+    "status": {
+      "confirmed": 12
+    },
+    "confirmed_contradictions_from_prior_audit": {
+      "94고단1762": [
+        "DPO 1·3 epoch는 증 제3호의 필적을 공소외 2의 것으로 진술했다고 적었다. 원문은 공소외 1·2와 피고인이 모두 피고인의 필적이라고 진술했다고 적었다."
+      ],
+      "90누5030": [
+        "DPO 3 epoch는 위장사업자인 회사를 선의의 거래당사자로 적었다. 원문에서 회사가 위장사업자임을 모르고 선의로 거래한 사람은 원고다."
+      ]
+    }
+  }
+}

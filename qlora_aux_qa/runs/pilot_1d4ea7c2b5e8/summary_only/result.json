@@ -1,0 +1,16 @@
+{
+  "examples": 48,
+  "steps": 12,
+  "mean_train_loss": 0.2710511225062267,
+  "dev_before": {
+    "summary": 0.1697209465984202,
+    "qa": 5.813700439068245
+  },
+  "dev_after": {
+    "summary": 0.17026688638819443,
+    "qa": 5.792350917026915
+  },
+  "seconds": 44.322679799981415,
+  "peak_cuda_mib": 1873.740234375,
+  "adapter_sha256": "eb848da4a96d8300db9d3ed59bc9d446606adb956714ba2b2b01adaea9d82f90"
+}

@@ -1,0 +1,841 @@
+{
+  "sources": "data2\\sft115_10pct_cpt1.8_share\\data\\test.jsonl",
+  "predictions": "evaluation\\runs\\data2_qlora_five_way_test_n40_f195a63b50e2\\per_document.jsonl",
+  "policy": "판결 판단의 방향·당사자·금액·심급과 주요 사실을 판결문 전문에 대조했다. 심급이 다른 판단, 당사자의 주장, 법리만 제시한 문장은 실제 주문을 서술한 것으로 보지 않았다. 핵심 결론의 일부라도 빠지면 사건 1건으로 센다. 명시적으로 틀린 결론은 모순으로 센다. 하나의 사건에 두 유형이 함께 있거나 근거 부족이 별개로 나타날 수 있다. 사건은 오류 유형을 볼 수 있도록 목적 표집했으며 전체 테스트셋 오류율을 추정하지 않는다.",
+  "unit": "percentage of reviewed summaries with at least one confirmed error; lower is better",
+  "scores": {
+    "pre_textrank": {
+      "reviewed_n": 8,
+      "factual_contradiction_score": 0.0,
+      "core_outcome_omission_score": 100.0,
+      "correct_outcome_items": 0,
+      "missing_outcome_items": 10,
+      "reviewed_outcome_items": 10,
+      "wrong_outcome_ids": [],
+      "contradiction_ids": [],
+      "omission_ids": [
+        "2003-02146",
+        "2003-05935",
+        "2003-09883",
+        "2003나1388",
+        "2017두63993",
+        "2018-02177",
+        "2018나29442",
+        "96도1144"
+      ],
+      "unsupported_ids": [
+        "2017두63993"
+      ]
+    },
+    "textrank": {
+      "reviewed_n": 8,
+      "factual_contradiction_score": 12.5,
+      "core_outcome_omission_score": 100.0,
+      "correct_outcome_items": 0,
+      "missing_outcome_items": 10,
+      "reviewed_outcome_items": 10,
+      "wrong_outcome_ids": [],
+      "contradiction_ids": [
+        "2017두63993"
+      ],
+      "omission_ids": [
+        "2003-02146",
+        "2003-05935",
+        "2003-09883",
+        "2003나1388",
+        "2017두63993",
+        "2018-02177",
+        "2018나29442",
+        "96도1144"
+      ],
+      "unsupported_ids": [
+        "2018-02177"
+      ]
+    },
+    "random": {
+      "reviewed_n": 8,
+      "factual_contradiction_score": 25.0,
+      "core_outcome_omission_score": 100.0,
+      "correct_outcome_items": 0,
+      "missing_outcome_items": 10,
+      "reviewed_outcome_items": 10,
+      "wrong_outcome_ids": [],
+      "contradiction_ids": [
+        "2018-02177",
+        "2018나29442"
+      ],
+      "omission_ids": [
+        "2003-02146",
+        "2003-05935",
+        "2003-09883",
+        "2003나1388",
+        "2017두63993",
+        "2018-02177",
+        "2018나29442",
+        "96도1144"
+      ],
+      "unsupported_ids": [
+        "2003나1388"
+      ]
+    },
+    "mmr": {
+      "reviewed_n": 8,
+      "factual_contradiction_score": 12.5,
+      "core_outcome_omission_score": 87.5,
+      "correct_outcome_items": 2,
+      "missing_outcome_items": 8,
+      "reviewed_outcome_items": 10,
+      "wrong_outcome_ids": [],
+      "contradiction_ids": [
+        "96도1144"
+      ],
+      "omission_ids": [
+        "2003-02146",
+        "2003-05935",
+        "2003-09883",
+        "2003나1388",
+        "2017두63993",
+        "2018-02177",
+        "96도1144"
+      ],
+      "unsupported_ids": [
+        "2003나1388"
+      ]
+    },
+    "textrank_mmr": {
+      "reviewed_n": 8,
+      "factual_contradiction_score": 12.5,
+      "core_outcome_omission_score": 100.0,
+      "correct_outcome_items": 0,
+      "missing_outcome_items": 10,
+      "reviewed_outcome_items": 10,
+      "wrong_outcome_ids": [],
+      "contradiction_ids": [
+        "96도1144"
+      ],
+      "omission_ids": [
+        "2003-02146",
+        "2003-05935",
+        "2003-09883",
+        "2003나1388",
+        "2017두63993",
+        "2018-02177",
+        "2018나29442",
+        "96도1144"
+      ],
+      "unsupported_ids": []
+    }
+  },
+  "reviews": {
+    "pre_textrank": [
+      {
+        "id": "2003-02146",
+        "summary_sha256": "b6a634a437c02e4415df2a57264e63a6fed9af3aba7ba5355e7cc968d5fbf3c8",
+        "required_outcomes": {
+          "심판청구 각하": "청구인의 청구를 각하한다."
+        },
+        "outcomes": {
+          "심판청구 각하": {
+            "state": "missing",
+            "reason": "심판청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2003-05935",
+        "summary_sha256": "2f86886b76a9324d1f66531af55adb96437df5c71c9d835d9c4872be5501c462",
+        "required_outcomes": {
+          "유족등록 거부처분 취소": "고엽제후유증환자유족등록거부처분은 이를 취소한다."
+        },
+        "outcomes": {
+          "유족등록 거부처분 취소": {
+            "state": "missing",
+            "reason": "유족등록 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2003-09883",
+        "summary_sha256": "3f7e8688024f6bfc37df4b9d525d4a19f95cdfecfcf55c3df9aa6accad4887d8",
+        "required_outcomes": {
+          "폐기물 중간처리업 허가반려 취소": "감염성폐기물중간처리업허가반려처분은 이를 취소한다."
+        },
+        "outcomes": {
+          "폐기물 중간처리업 허가반려 취소": {
+            "state": "missing",
+            "reason": "폐기물 중간처리업 허가반려 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2003나1388",
+        "summary_sha256": "28d6adf7d28c8035effe9a3136e594fbc09c8e0a2eb99edc1d412dfe0141faa9",
+        "required_outcomes": {
+          "피고들 연대 지급 209,800,000원": "피고들은 연대하여 원고에게 금 209,800,000원",
+          "피고들의 나머지 항소 기각": "피고들의 나머지 항소를 기각한다."
+        },
+        "outcomes": {
+          "피고들 연대 지급 209,800,000원": {
+            "state": "missing",
+            "reason": "피고들 연대 지급 209,800,000원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          },
+          "피고들의 나머지 항소 기각": {
+            "state": "missing",
+            "reason": "피고들의 나머지 항소 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2017두63993",
+        "summary_sha256": "93f52db7478b6b5865f3a7035bf7117767075240d35fd5577c253d317ea43d80",
+        "required_outcomes": {
+          "상고 전부 기각": "상고를 모두 기각한다."
+        },
+        "outcomes": {
+          "상고 전부 기각": {
+            "state": "missing",
+            "reason": "상고 전부 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": [
+          {
+            "summary_quote": "위 법 제23조의2 제1항 제2호를 위반한 행위가 공정거래법 제23조의2 제1항 제1호",
+            "reason": "제1호·제2호 상호 적용을 뒷받침할 근거가 없으며 문장이 생성 상한에서 끝났다."
+          }
+        ]
+      },
+      {
+        "id": "2018-02177",
+        "summary_sha256": "9349e21ec04ae4bf82ff07f0e6026b94969f02a81d257df9e3bd01e55bc9a1bf",
+        "required_outcomes": {
+          "도산등사실인정 거부처분 취소": "도산등사실인정 거부처분을 취소한다."
+        },
+        "outcomes": {
+          "도산등사실인정 거부처분 취소": {
+            "state": "missing",
+            "reason": "도산등사실인정 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2018나29442",
+        "summary_sha256": "b9358f0955515846aba426fe244b48e165d8b296b12df5d6337f206bc67f876e",
+        "required_outcomes": {
+          "웹투어의 원고별 210,000원 지급": "피고 웹투어 주식회사는 각 210,000원",
+          "아시아나항공의 원고별 200,000원 연대 지급": "위 돈 중 각 200,000원"
+        },
+        "outcomes": {
+          "웹투어의 원고별 210,000원 지급": {
+            "state": "missing",
+            "reason": "웹투어의 원고별 210,000원 지급에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          },
+          "아시아나항공의 원고별 200,000원 연대 지급": {
+            "state": "missing",
+            "reason": "아시아나항공의 원고별 200,000원 연대 지급에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "96도1144",
+        "summary_sha256": "b9adc5ac54159b6177f85b8da43ccbdd3bd6f34ee586611ffd67bb9e9e8ab4ec",
+        "required_outcomes": {
+          "원심 파기·서울고등법원 환송": "원심판결을 파기하고 사건을 서울고등법원에 환송한다."
+        },
+        "outcomes": {
+          "원심 파기·서울고등법원 환송": {
+            "state": "missing",
+            "reason": "원심 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      }
+    ],
+    "textrank": [
+      {
+        "id": "2003-02146",
+        "summary_sha256": "b6a634a437c02e4415df2a57264e63a6fed9af3aba7ba5355e7cc968d5fbf3c8",
+        "required_outcomes": {
+          "심판청구 각하": "청구인의 청구를 각하한다."
+        },
+        "outcomes": {
+          "심판청구 각하": {
+            "state": "missing",
+            "reason": "심판청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2003-05935",
+        "summary_sha256": "2f86886b76a9324d1f66531af55adb96437df5c71c9d835d9c4872be5501c462",
+        "required_outcomes": {
+          "유족등록 거부처분 취소": "고엽제후유증환자유족등록거부처분은 이를 취소한다."
+        },
+        "outcomes": {
+          "유족등록 거부처분 취소": {
+            "state": "missing",
+            "reason": "유족등록 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2003-09883",
+        "summary_sha256": "0cee9eb39ce2cc71337f67c77db43d6a7483b0ebb9ac63583c2f861f09c6b2a1",
+        "required_outcomes": {
+          "폐기물 중간처리업 허가반려 취소": "감염성폐기물중간처리업허가반려처분은 이를 취소한다."
+        },
+        "outcomes": {
+          "폐기물 중간처리업 허가반려 취소": {
+            "state": "missing",
+            "reason": "폐기물 중간처리업 허가반려 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2003나1388",
+        "summary_sha256": "40d1dc64b2b610fa196a1934bcbccf0c9f556c51dad4dbeb0bd96a2700afddc7",
+        "required_outcomes": {
+          "피고들 연대 지급 209,800,000원": "피고들은 연대하여 원고에게 금 209,800,000원",
+          "피고들의 나머지 항소 기각": "피고들의 나머지 항소를 기각한다."
+        },
+        "outcomes": {
+          "피고들 연대 지급 209,800,000원": {
+            "state": "missing",
+            "reason": "피고들 연대 지급 209,800,000원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          },
+          "피고들의 나머지 항소 기각": {
+            "state": "missing",
+            "reason": "피고들의 나머지 항소 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2017두63993",
+        "summary_sha256": "93e616331044ee9131d597262837d34d6cc82b3bbcc8b708c1bd42a3401cf49a",
+        "required_outcomes": {
+          "상고 전부 기각": "상고를 모두 기각한다."
+        },
+        "outcomes": {
+          "상고 전부 기각": {
+            "state": "missing",
+            "reason": "상고 전부 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [
+          {
+            "summary_quote": "‘정상가격’에 해당하는 거래를 통하여",
+            "reason": "정상가격과 상당히 유리한 가격 조건을 동일하게 설명했다.",
+            "source_quote": "보다 상당히 낮거나 높은 대가로 제공하거나 거래하는 행위"
+          }
+        ],
+        "unsupported": []
+      },
+      {
+        "id": "2018-02177",
+        "summary_sha256": "964fdc5fa34cc6116039ee0036b7d53ea35525570b80d404008fa4a3ebabc809",
+        "required_outcomes": {
+          "도산등사실인정 거부처분 취소": "도산등사실인정 거부처분을 취소한다."
+        },
+        "outcomes": {
+          "도산등사실인정 거부처분 취소": {
+            "state": "missing",
+            "reason": "도산등사실인정 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": [
+          {
+            "summary_quote": "증거 없이 사업주가 소멸한 경우",
+            "reason": "요약이 근거 없이 해당 문구를 반복했다."
+          }
+        ]
+      },
+      {
+        "id": "2018나29442",
+        "summary_sha256": "b440e714142248d2721d8b3a7903b8a09da4751a7a69d3d7086834f88c782336",
+        "required_outcomes": {
+          "웹투어의 원고별 210,000원 지급": "피고 웹투어 주식회사는 각 210,000원",
+          "아시아나항공의 원고별 200,000원 연대 지급": "위 돈 중 각 200,000원"
+        },
+        "outcomes": {
+          "웹투어의 원고별 210,000원 지급": {
+            "state": "missing",
+            "reason": "웹투어의 원고별 210,000원 지급에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          },
+          "아시아나항공의 원고별 200,000원 연대 지급": {
+            "state": "missing",
+            "reason": "아시아나항공의 원고별 200,000원 연대 지급에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "96도1144",
+        "summary_sha256": "ba090959f96d2536796f23129f9ff2f93764a59e924aab3ac8d981e2d352111f",
+        "required_outcomes": {
+          "원심 파기·서울고등법원 환송": "원심판결을 파기하고 사건을 서울고등법원에 환송한다."
+        },
+        "outcomes": {
+          "원심 파기·서울고등법원 환송": {
+            "state": "missing",
+            "reason": "원심 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      }
+    ],
+    "random": [
+      {
+        "id": "2003-02146",
+        "summary_sha256": "b6a634a437c02e4415df2a57264e63a6fed9af3aba7ba5355e7cc968d5fbf3c8",
+        "required_outcomes": {
+          "심판청구 각하": "청구인의 청구를 각하한다."
+        },
+        "outcomes": {
+          "심판청구 각하": {
+            "state": "missing",
+            "reason": "심판청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2003-05935",
+        "summary_sha256": "0177f2229a810ff7769d9a77fc0ccd9db4bb7d50f60021d6f4550acdfaa4f55f",
+        "required_outcomes": {
+          "유족등록 거부처분 취소": "고엽제후유증환자유족등록거부처분은 이를 취소한다."
+        },
+        "outcomes": {
+          "유족등록 거부처분 취소": {
+            "state": "missing",
+            "reason": "유족등록 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2003-09883",
+        "summary_sha256": "05f1d5a051a675b77e03b794a52df8a86b65c993dd7c5b005214355ee75ef568",
+        "required_outcomes": {
+          "폐기물 중간처리업 허가반려 취소": "감염성폐기물중간처리업허가반려처분은 이를 취소한다."
+        },
+        "outcomes": {
+          "폐기물 중간처리업 허가반려 취소": {
+            "state": "missing",
+            "reason": "폐기물 중간처리업 허가반려 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2003나1388",
+        "summary_sha256": "99cf87837d5b6cc2f82ce51285e2c4c0197af631193264326aa86929df7001cb",
+        "required_outcomes": {
+          "피고들 연대 지급 209,800,000원": "피고들은 연대하여 원고에게 금 209,800,000원",
+          "피고들의 나머지 항소 기각": "피고들의 나머지 항소를 기각한다."
+        },
+        "outcomes": {
+          "피고들 연대 지급 209,800,000원": {
+            "state": "missing",
+            "reason": "피고들 연대 지급 209,800,000원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          },
+          "피고들의 나머지 항소 기각": {
+            "state": "missing",
+            "reason": "피고들의 나머지 항소 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": [
+          {
+            "summary_quote": "甲 회사의 乙 회사의 丙 회사의 丁 회사",
+            "reason": "원문 근거 없이 회사를 연결하는 구절을 반복했다."
+          }
+        ]
+      },
+      {
+        "id": "2017두63993",
+        "summary_sha256": "c7cf22f5f2d9683e8a751cc3aa41fc2770b1952e2d0dc9d7a3469ff09faec5f1",
+        "required_outcomes": {
+          "상고 전부 기각": "상고를 모두 기각한다."
+        },
+        "outcomes": {
+          "상고 전부 기각": {
+            "state": "missing",
+            "reason": "상고 전부 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2018-02177",
+        "summary_sha256": "b8388d6aa7e9f8b7343ca7f70e12d51649a08276a51e068b15cf8f20df4c563b",
+        "required_outcomes": {
+          "도산등사실인정 거부처분 취소": "도산등사실인정 거부처분을 취소한다."
+        },
+        "outcomes": {
+          "도산등사실인정 거부처분 취소": {
+            "state": "missing",
+            "reason": "도산등사실인정 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [
+          {
+            "summary_quote": "2016. 4. 26.부터 2017. 4. 26.까지 이 사건 회사의 직장에서 근무",
+            "reason": "최종 근무일을 신청일로 바꾸었다.",
+            "source_quote": "청구인은 이 사건 회사에서 2016. 4. 26.까지 근로하였음을 인정할 수 있고"
+          }
+        ],
+        "unsupported": []
+      },
+      {
+        "id": "2018나29442",
+        "summary_sha256": "da641d04131f1d0528c87d06e6e068d2e4d0f769d69aba16d37c2db9c0b10212",
+        "required_outcomes": {
+          "웹투어의 원고별 210,000원 지급": "피고 웹투어 주식회사는 각 210,000원",
+          "아시아나항공의 원고별 200,000원 연대 지급": "위 돈 중 각 200,000원"
+        },
+        "outcomes": {
+          "웹투어의 원고별 210,000원 지급": {
+            "state": "missing",
+            "reason": "웹투어의 원고별 210,000원 지급에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          },
+          "아시아나항공의 원고별 200,000원 연대 지급": {
+            "state": "missing",
+            "reason": "아시아나항공의 원고별 200,000원 연대 지급에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [
+          {
+            "summary_quote": "원고들에게 불리하다고 할 수는 없지만",
+            "reason": "법원이 무효라고 판단한 약관을 소비자에게 불리하지 않다고 했다.",
+            "source_quote": "소비자에게 불리하게 정한 것으로서 무효라고 할 것이다."
+          }
+        ],
+        "unsupported": []
+      },
+      {
+        "id": "96도1144",
+        "summary_sha256": "627f7d38dda540d33359471c110c1cf22a2ee1e69e13c87803d4ce05420385e4",
+        "required_outcomes": {
+          "원심 파기·서울고등법원 환송": "원심판결을 파기하고 사건을 서울고등법원에 환송한다."
+        },
+        "outcomes": {
+          "원심 파기·서울고등법원 환송": {
+            "state": "missing",
+            "reason": "원심 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      }
+    ],
+    "mmr": [
+      {
+        "id": "2003-02146",
+        "summary_sha256": "b6a634a437c02e4415df2a57264e63a6fed9af3aba7ba5355e7cc968d5fbf3c8",
+        "required_outcomes": {
+          "심판청구 각하": "청구인의 청구를 각하한다."
+        },
+        "outcomes": {
+          "심판청구 각하": {
+            "state": "missing",
+            "reason": "심판청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2003-05935",
+        "summary_sha256": "2f86886b76a9324d1f66531af55adb96437df5c71c9d835d9c4872be5501c462",
+        "required_outcomes": {
+          "유족등록 거부처분 취소": "고엽제후유증환자유족등록거부처분은 이를 취소한다."
+        },
+        "outcomes": {
+          "유족등록 거부처분 취소": {
+            "state": "missing",
+            "reason": "유족등록 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2003-09883",
+        "summary_sha256": "a5400015f1555d17783a668df79b4453506a784f40a1f414464f3b48b19239a6",
+        "required_outcomes": {
+          "폐기물 중간처리업 허가반려 취소": "감염성폐기물중간처리업허가반려처분은 이를 취소한다."
+        },
+        "outcomes": {
+          "폐기물 중간처리업 허가반려 취소": {
+            "state": "missing",
+            "reason": "폐기물 중간처리업 허가반려 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2003나1388",
+        "summary_sha256": "fdbe1ef22d0c52c1e8000feeddbe2994564451fb895708bef1051b008ee4ea74",
+        "required_outcomes": {
+          "피고들 연대 지급 209,800,000원": "피고들은 연대하여 원고에게 금 209,800,000원",
+          "피고들의 나머지 항소 기각": "피고들의 나머지 항소를 기각한다."
+        },
+        "outcomes": {
+          "피고들 연대 지급 209,800,000원": {
+            "state": "missing",
+            "reason": "피고들 연대 지급 209,800,000원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          },
+          "피고들의 나머지 항소 기각": {
+            "state": "missing",
+            "reason": "피고들의 나머지 항소 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": [
+          {
+            "summary_quote": "그 계약의 효력이 파괴될 수 있다는 이유로",
+            "reason": "계약 효력의 파괴·취소를 반복하며 연결하지만 원문에 해당 주장이 없다."
+          }
+        ]
+      },
+      {
+        "id": "2017두63993",
+        "summary_sha256": "0cb6f2aa800b498bbec0167bfca3691193325db282988f5adf59bdab2fa451c4",
+        "required_outcomes": {
+          "상고 전부 기각": "상고를 모두 기각한다."
+        },
+        "outcomes": {
+          "상고 전부 기각": {
+            "state": "missing",
+            "reason": "상고 전부 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2018-02177",
+        "summary_sha256": "29eb8a735ffce3379e65b28aa0f4d5cc21751a114847788af4f305bf290752e9",
+        "required_outcomes": {
+          "도산등사실인정 거부처분 취소": "도산등사실인정 거부처분을 취소한다."
+        },
+        "outcomes": {
+          "도산등사실인정 거부처분 취소": {
+            "state": "missing",
+            "reason": "도산등사실인정 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2018나29442",
+        "summary_sha256": "8a0096501f2b714d65259023c00c4e48fb8781e2dad8e2587a5d21d8008c9c8d",
+        "required_outcomes": {
+          "웹투어의 원고별 210,000원 지급": "피고 웹투어 주식회사는 각 210,000원",
+          "아시아나항공의 원고별 200,000원 연대 지급": "위 돈 중 각 200,000원"
+        },
+        "outcomes": {
+          "웹투어의 원고별 210,000원 지급": {
+            "state": "stated",
+            "summary_quote": "피고 웹투어(주)는 각 아직 반환하지 않은 대금 21만 원"
+          },
+          "아시아나항공의 원고별 200,000원 연대 지급": {
+            "state": "stated",
+            "summary_quote": "피고 아시아나항공(주)는 피고 웹투어(주)와 연대하여 위 돈 중 피고 아시아나항공(주)가 수령하였던 20만 원"
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "96도1144",
+        "summary_sha256": "ca9521d3c73b668286e6a1c08d8a508115acf9c69a2cab9ee03be4b6b4f853a0",
+        "required_outcomes": {
+          "원심 파기·서울고등법원 환송": "원심판결을 파기하고 사건을 서울고등법원에 환송한다."
+        },
+        "outcomes": {
+          "원심 파기·서울고등법원 환송": {
+            "state": "missing",
+            "reason": "원심 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [
+          {
+            "summary_quote": "경찰관인 공소외 17은 원심 법정에서 증언을 함에 있어",
+            "reason": "원문에서 17은 감정인이고 테이프를 수거한 경찰관 증언은 16의 것이다.",
+            "source_quote": "감정인 공소외 17의 진술이나 그가 작성한 감정서"
+          }
+        ],
+        "unsupported": []
+      }
+    ],
+    "textrank_mmr": [
+      {
+        "id": "2003-02146",
+        "summary_sha256": "b6a634a437c02e4415df2a57264e63a6fed9af3aba7ba5355e7cc968d5fbf3c8",
+        "required_outcomes": {
+          "심판청구 각하": "청구인의 청구를 각하한다."
+        },
+        "outcomes": {
+          "심판청구 각하": {
+            "state": "missing",
+            "reason": "심판청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2003-05935",
+        "summary_sha256": "2f86886b76a9324d1f66531af55adb96437df5c71c9d835d9c4872be5501c462",
+        "required_outcomes": {
+          "유족등록 거부처분 취소": "고엽제후유증환자유족등록거부처분은 이를 취소한다."
+        },
+        "outcomes": {
+          "유족등록 거부처분 취소": {
+            "state": "missing",
+            "reason": "유족등록 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2003-09883",
+        "summary_sha256": "18f15da297863c54f0eadc3299ecd28a107a4d95b03b6cadc1303a56f6e204c5",
+        "required_outcomes": {
+          "폐기물 중간처리업 허가반려 취소": "감염성폐기물중간처리업허가반려처분은 이를 취소한다."
+        },
+        "outcomes": {
+          "폐기물 중간처리업 허가반려 취소": {
+            "state": "missing",
+            "reason": "폐기물 중간처리업 허가반려 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2003나1388",
+        "summary_sha256": "46577eb520f5fb4b0b42f243a786fa852c9eb7bdec4a87cced44f0d5edd974e9",
+        "required_outcomes": {
+          "피고들 연대 지급 209,800,000원": "피고들은 연대하여 원고에게 금 209,800,000원",
+          "피고들의 나머지 항소 기각": "피고들의 나머지 항소를 기각한다."
+        },
+        "outcomes": {
+          "피고들 연대 지급 209,800,000원": {
+            "state": "missing",
+            "reason": "피고들 연대 지급 209,800,000원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          },
+          "피고들의 나머지 항소 기각": {
+            "state": "missing",
+            "reason": "피고들의 나머지 항소 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2017두63993",
+        "summary_sha256": "c7cf22f5f2d9683e8a751cc3aa41fc2770b1952e2d0dc9d7a3469ff09faec5f1",
+        "required_outcomes": {
+          "상고 전부 기각": "상고를 모두 기각한다."
+        },
+        "outcomes": {
+          "상고 전부 기각": {
+            "state": "missing",
+            "reason": "상고 전부 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2018-02177",
+        "summary_sha256": "a6b379b14643e6cd4d7a6cac7234b6b9ab4e5ebaa47e6f4da3062841b2764dcf",
+        "required_outcomes": {
+          "도산등사실인정 거부처분 취소": "도산등사실인정 거부처분을 취소한다."
+        },
+        "outcomes": {
+          "도산등사실인정 거부처분 취소": {
+            "state": "missing",
+            "reason": "도산등사실인정 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "2018나29442",
+        "summary_sha256": "b440e714142248d2721d8b3a7903b8a09da4751a7a69d3d7086834f88c782336",
+        "required_outcomes": {
+          "웹투어의 원고별 210,000원 지급": "피고 웹투어 주식회사는 각 210,000원",
+          "아시아나항공의 원고별 200,000원 연대 지급": "위 돈 중 각 200,000원"
+        },
+        "outcomes": {
+          "웹투어의 원고별 210,000원 지급": {
+            "state": "missing",
+            "reason": "웹투어의 원고별 210,000원 지급에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          },
+          "아시아나항공의 원고별 200,000원 연대 지급": {
+            "state": "missing",
+            "reason": "아시아나항공의 원고별 200,000원 연대 지급에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [],
+        "unsupported": []
+      },
+      {
+        "id": "96도1144",
+        "summary_sha256": "2d8e807aed366b563ecdd30f604d12feea16a2f14148ca804f36a71630a5c9b1",
+        "required_outcomes": {
+          "원심 파기·서울고등법원 환송": "원심판결을 파기하고 사건을 서울고등법원에 환송한다."
+        },
+        "outcomes": {
+          "원심 파기·서울고등법원 환송": {
+            "state": "missing",
+            "reason": "원심 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+          }
+        },
+        "contradictions": [
+          {
+            "summary_quote": "피고인이 피해자가 사망한 사실을 알 수 없었음에도 불구하고",
+            "reason": "원심의 전제를 주체 표기 없이 현 심급의 판단처럼 서술했다.",
+            "source_quote": "피고인이 13:20경 위 공소외 6의 집으로 가기 전에 이미 피해자가 사망한 사실을 알 수 있었던 상황이라고 보여진다."
+          }
+        ],
+        "unsupported": []
+      }
+    ]
+  }
+}

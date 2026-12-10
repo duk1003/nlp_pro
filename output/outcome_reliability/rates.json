@@ -1,0 +1,342 @@
+{
+  "data_3pct": {
+    "predictions": "output/legal_review/data_3pct_per_document.jsonl",
+    "sources": "data/data/test.jsonl",
+    "frame_n": 199,
+    "ids": [
+      "2000-02003",
+      "2000-04681",
+      "2001-10531",
+      "2001다42677",
+      "2002다2843",
+      "2004-15991",
+      "2004-16002",
+      "2004-19499",
+      "2005-11039",
+      "2010다95949",
+      "2012누4564",
+      "2014-3013",
+      "2014누40458",
+      "2021누44281",
+      "83도2897",
+      "89가합29660",
+      "89도1417",
+      "90도890",
+      "92나23102",
+      "92다23193",
+      "95누5837",
+      "97도1764",
+      "99두3089",
+      "중앙행심2013-05867"
+    ],
+    "prediction_sha256": "68e160e7f8cd63a8449cf00b5acb5136a7083a5a729d72bb0db615b2f3d40409",
+    "source_sha256": "7ff412778d417989e28795e519efb1bca0613d1f3874a42bfbc37e360a11640c",
+    "scores": [
+      {
+        "model": "pre_textrank_1epoch",
+        "name": "미적용 1 epoch",
+        "passed_n": 1,
+        "reviewed_n": 21,
+        "rate": 0.047619047619047616,
+        "Wilson95": [
+          0.008455987809826399,
+          0.22669360074122563
+        ],
+        "passed_ids": [
+          "89가합29660"
+        ]
+      },
+      {
+        "model": "pre_textrank_6epoch_run",
+        "name": "미적용 6 epoch 실행",
+        "passed_n": 1,
+        "reviewed_n": 21,
+        "rate": 0.047619047619047616,
+        "Wilson95": [
+          0.008455987809826399,
+          0.22669360074122563
+        ],
+        "passed_ids": [
+          "89가합29660"
+        ]
+      },
+      {
+        "model": "textrank_1epoch",
+        "name": "TextRank 1 epoch",
+        "passed_n": 1,
+        "reviewed_n": 21,
+        "rate": 0.047619047619047616,
+        "Wilson95": [
+          0.008455987809826399,
+          0.22669360074122563
+        ],
+        "passed_ids": [
+          "89가합29660"
+        ]
+      },
+      {
+        "model": "textrank_4epoch_run",
+        "name": "TextRank 4 epoch 실행",
+        "passed_n": 1,
+        "reviewed_n": 21,
+        "rate": 0.047619047619047616,
+        "Wilson95": [
+          0.008455987809826399,
+          0.22669360074122563
+        ],
+        "passed_ids": [
+          "89가합29660"
+        ]
+      },
+      {
+        "model": "random_4epoch_run",
+        "name": "랜덤 4 epoch 실행",
+        "passed_n": 0,
+        "reviewed_n": 21,
+        "rate": 0.0,
+        "Wilson95": [
+          0.0,
+          0.154639018924847
+        ],
+        "passed_ids": []
+      },
+      {
+        "model": "mmr_3epoch_run",
+        "name": "MMR 3 epoch 실행",
+        "passed_n": 0,
+        "reviewed_n": 21,
+        "rate": 0.0,
+        "Wilson95": [
+          0.0,
+          0.154639018924847
+        ],
+        "passed_ids": []
+      },
+      {
+        "model": "textrank_mmr_2epoch_run",
+        "name": "TextRank+MMR 2 epoch",
+        "passed_n": 0,
+        "reviewed_n": 21,
+        "rate": 0.0,
+        "Wilson95": [
+          0.0,
+          0.154639018924847
+        ],
+        "passed_ids": []
+      },
+      {
+        "model": "textrank_mmr_continued_run",
+        "name": "TextRank+MMR 추가 4 epoch 실행",
+        "passed_n": 0,
+        "reviewed_n": 21,
+        "rate": 0.0,
+        "Wilson95": [
+          0.0,
+          0.154639018924847
+        ],
+        "passed_ids": []
+      }
+    ],
+    "excluded_ids": [
+      "2012누4564",
+      "2014누40458",
+      "2021누44281"
+    ]
+  },
+  "data2": {
+    "predictions": "evaluation/runs/data2_qlora_five_way_test_n40_f195a63b50e2/per_document.jsonl",
+    "sources": "data2/sft115_10pct_cpt1.8_share/data/test.jsonl",
+    "frame_n": 40,
+    "ids": [
+      "2000-01629",
+      "2000-07517",
+      "2003-02146",
+      "2003-04869",
+      "2003나1388",
+      "2004-18555",
+      "2005-01260",
+      "2005-04720",
+      "2006스3",
+      "2008다49714",
+      "2009가합17586",
+      "2010다78135",
+      "2014-18188",
+      "2014-6293",
+      "2018-02177",
+      "2018나29442",
+      "2021-12119",
+      "85누39",
+      "89누114",
+      "94누3582",
+      "96도1144",
+      "96도1730",
+      "98다12157",
+      "98다33932"
+    ],
+    "prediction_sha256": "9b9efef7c066106979baca3df1599c837b0cea0c28b029b11fa86619fd7abfeb",
+    "source_sha256": "c9cf3fbfa68d4503ad097440c7e15a203bfd681343b2cbe40e8336cb5e45e54d",
+    "scores": [
+      {
+        "model": "pre_textrank",
+        "name": "미적용",
+        "passed_n": 0,
+        "reviewed_n": 24,
+        "rate": 0.0,
+        "Wilson95": [
+          0.0,
+          0.13797620467498017
+        ],
+        "passed_ids": []
+      },
+      {
+        "model": "textrank",
+        "name": "TextRank",
+        "passed_n": 0,
+        "reviewed_n": 24,
+        "rate": 0.0,
+        "Wilson95": [
+          0.0,
+          0.13797620467498017
+        ],
+        "passed_ids": []
+      },
+      {
+        "model": "random",
+        "name": "랜덤",
+        "passed_n": 0,
+        "reviewed_n": 24,
+        "rate": 0.0,
+        "Wilson95": [
+          0.0,
+          0.13797620467498017
+        ],
+        "passed_ids": []
+      },
+      {
+        "model": "mmr",
+        "name": "MMR",
+        "passed_n": 1,
+        "reviewed_n": 24,
+        "rate": 0.041666666666666664,
+        "Wilson95": [
+          0.0073934561655057685,
+          0.20241806478655938
+        ],
+        "passed_ids": [
+          "2018나29442"
+        ]
+      },
+      {
+        "model": "textrank_mmr",
+        "name": "TextRank+MMR",
+        "passed_n": 0,
+        "reviewed_n": 24,
+        "rate": 0.0,
+        "Wilson95": [
+          0.0,
+          0.13797620467498017
+        ],
+        "passed_ids": []
+      }
+    ],
+    "excluded_ids": []
+  },
+  "common": {
+    "predictions": "evaluation/runs/data2_vs_data100_test_n64_2b3cff281f8c/per_document.jsonl",
+    "sources": "data100/sft115_100pct_cases_share/data/test.jsonl",
+    "frame_n": 64,
+    "ids": [
+      "2000나41006",
+      "2001다29452",
+      "2002가합2919",
+      "2002다11618",
+      "2002다60528",
+      "2005가합14039",
+      "2005도4706",
+      "2010다78722",
+      "2011가합3204",
+      "2011나70802",
+      "2017가합403",
+      "2019두58346",
+      "2021고정394",
+      "2021노238",
+      "2022구합65598",
+      "90도1287",
+      "91도1344",
+      "91도2674",
+      "91도753",
+      "94가단42410",
+      "94도1818",
+      "96다24699",
+      "98두11519",
+      "99다71276"
+    ],
+    "prediction_sha256": "e270987955251b2e55f527fc85fc54cb1f6456e561660568fec8781126e8e201",
+    "source_sha256": "0c6e445386ef981adec250847acf2da16e3365075a60659d9dc30865936b1b02",
+    "scores": [
+      {
+        "model": "data2_textrank",
+        "name": "data2 TextRank",
+        "passed_n": 2,
+        "reviewed_n": 24,
+        "rate": 0.08333333333333333,
+        "Wilson95": [
+          0.023158815297043306,
+          0.25848802193210685
+        ],
+        "passed_ids": [
+          "2022구합65598",
+          "94도1818"
+        ]
+      },
+      {
+        "model": "data2_textrank_mmr",
+        "name": "data2 TextRank+MMR",
+        "passed_n": 3,
+        "reviewed_n": 24,
+        "rate": 0.125,
+        "Wilson95": [
+          0.04344334080123444,
+          0.31003881270500067
+        ],
+        "passed_ids": [
+          "2002다11618",
+          "2021고정394",
+          "2022구합65598"
+        ]
+      },
+      {
+        "model": "data100_textrank",
+        "name": "data100 TextRank",
+        "passed_n": 2,
+        "reviewed_n": 24,
+        "rate": 0.08333333333333333,
+        "Wilson95": [
+          0.023158815297043306,
+          0.25848802193210685
+        ],
+        "passed_ids": [
+          "2011가합3204",
+          "2017가합403"
+        ]
+      },
+      {
+        "model": "data100_textrank_mmr",
+        "name": "data100 TextRank+MMR",
+        "passed_n": 3,
+        "reviewed_n": 24,
+        "rate": 0.125,
+        "Wilson95": [
+          0.04344334080123444,
+          0.31003881270500067
+        ],
+        "passed_ids": [
+          "2011가합3204",
+          "2017가합403",
+          "2022구합65598"
+        ]
+      }
+    ],
+    "excluded_ids": []
+  }
+}

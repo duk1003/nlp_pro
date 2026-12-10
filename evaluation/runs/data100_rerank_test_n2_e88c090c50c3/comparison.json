@@ -1,0 +1,32 @@
+{
+  "textrank": {
+    "n": 2,
+    "selected_method": {
+      "greedy": 2,
+      "beam": 0,
+      "sample": 0
+    },
+    "greedy": {
+      "rougeL": 0.16570943337965108,
+      "entail": 0.48661972070112824,
+      "support": 0.9720812182741116,
+      "contra_max_mean": 0.01441433117724955,
+      "cases_flagged_negation": 0,
+      "cases_flagged_attribution": 0,
+      "cases_missing_items": 0,
+      "cases_cut_off": 0,
+      "mean_chars": 283
+    },
+    "reranked": {
+      "rougeL": 0.16570943337965108,
+      "entail": 0.48661972070112824,
+      "support": 0.9720812182741116,
+      "contra_max_mean": 0.01441433117724955,
+      "cases_flagged_negation": 0,
+      "cases_flagged_attribution": 0,
+      "cases_missing_items": 0,
+      "cases_cut_off": 0,
+      "mean_chars": 283
+    }
+  }
+}

@@ -1,0 +1,3141 @@
+[
+  {
+    "title": "data 3% · 학습 1,424건",
+    "stem": "data_3pct",
+    "evaluated_n": 199,
+    "common_n": {
+      "rouge1": 199,
+      "rouge2": 199,
+      "rougeL": 199,
+      "bertscore_f1": 114,
+      "summac_full": 159
+    },
+    "models": [
+      {
+        "label": "pre_textrank_1epoch",
+        "name": "미적용 · 1 epoch",
+        "run": "qlora_pre_textrank/runs/train_411b88d4f2a5",
+        "adapter": {
+          "weights_sha256": "88e33530210841ea37022b6b6b88a85e6fd4d26c090582d178dc6077cefbc743",
+          "config_sha256": "005733cc4e343912b5f222ee94686c4842b303bdbf937951dc66cb8b125a92a0"
+        },
+        "best_checkpoint": "checkpoint-350",
+        "metrics": {
+          "rouge1": 0.5359668176411824,
+          "rouge2": 0.39333323873193204,
+          "rougeL": 0.4327073523448171,
+          "bertscore_f1": 0.7929450163715764,
+          "summac_full": 0.7825099554286041
+        },
+        "reviewed_n": 8,
+        "factual_contradiction_score": 12.5,
+        "core_outcome_omission_score": 87.5,
+        "correct_outcome_items": 2,
+        "missing_outcome_items": 12,
+        "reviewed_outcome_items": 14,
+        "wrong_outcome_ids": [],
+        "contradiction_ids": [
+          "2004-15867"
+        ],
+        "omission_ids": [
+          "2000-00995",
+          "2000-03008",
+          "2000노24",
+          "2001-02062",
+          "2001다42677",
+          "2004-15867",
+          "2005노119"
+        ],
+        "unsupported_ids": []
+      },
+      {
+        "label": "pre_textrank_6epoch_run",
+        "name": "미적용 · 6 epoch 실행",
+        "run": "qlora_pre_textrank/runs/train_7edbbbc13605",
+        "adapter": {
+          "weights_sha256": "ba2fb1800b74f4d92ffbb6dbc7d0c42b40fef7207127f927e623a8927619d9cb",
+          "config_sha256": "6a35bc4b53917607a44b422203f1c3aef34de82a254d7fe721ab0cf710781f5f"
+        },
+        "best_checkpoint": "checkpoint-650",
+        "metrics": {
+          "rouge1": 0.5345231704232576,
+          "rouge2": 0.3860603522938145,
+          "rougeL": 0.4226254754086393,
+          "bertscore_f1": 0.7918692121380254,
+          "summac_full": 0.7871198963878366
+        },
+        "reviewed_n": 8,
+        "factual_contradiction_score": 0.0,
+        "core_outcome_omission_score": 62.5,
+        "correct_outcome_items": 6,
+        "missing_outcome_items": 8,
+        "reviewed_outcome_items": 14,
+        "wrong_outcome_ids": [],
+        "contradiction_ids": [],
+        "omission_ids": [
+          "2000-00995",
+          "2001-02062",
+          "2001다42677",
+          "2004-15867",
+          "2005노119"
+        ],
+        "unsupported_ids": []
+      },
+      {
+        "label": "textrank_1epoch",
+        "name": "TextRank · 1 epoch",
+        "run": "qlora_textrank/runs/train_873087ecd958",
+        "adapter": {
+          "weights_sha256": "9325b3a22b01a8edefe5eba625e679b432719e54bcdb6e171c7fce74a2d4da0d",
+          "config_sha256": "f89e9eb5f6c9bbb14852728f585ba4b2496e16f01cf84b166ca71918623d5926"
+        },
+        "best_checkpoint": "checkpoint-350",
+        "metrics": {
+          "rouge1": 0.5280857331746257,
+          "rouge2": 0.37882720335298686,
+          "rougeL": 0.4181447785255379,
+          "bertscore_f1": 0.7829446465822688,
+          "summac_full": 0.7891049823132964
+        },
+        "reviewed_n": 8,
+        "factual_contradiction_score": 0.0,
+        "core_outcome_omission_score": 87.5,
+        "correct_outcome_items": 2,
+        "missing_outcome_items": 12,
+        "reviewed_outcome_items": 14,
+        "wrong_outcome_ids": [],
+        "contradiction_ids": [],
+        "omission_ids": [
+          "2000-00995",
+          "2000-03008",
+          "2000노24",
+          "2001-02062",
+          "2001다42677",
+          "2004-15867",
+          "2005노119"
+        ],
+        "unsupported_ids": []
+      },
+      {
+        "label": "textrank_4epoch_run",
+        "name": "TextRank · 4 epoch 실행",
+        "run": "qlora_textrank/runs/train_af2e2eb87b49",
+        "adapter": {
+          "weights_sha256": "a223c6fc3621d4222585560a930297157c43f1c7ab43e5dfc975f951107f7a02",
+          "config_sha256": "84c07e0e7f92eec9523488c08c5bfe5318248db7e7a2a5654d497ee5d10e109c"
+        },
+        "best_checkpoint": "checkpoint-700",
+        "metrics": {
+          "rouge1": 0.5497491212934191,
+          "rouge2": 0.4085630316244112,
+          "rougeL": 0.4407222685091415,
+          "bertscore_f1": 0.7953533650490275,
+          "summac_full": 0.7402121618714191
+        },
+        "reviewed_n": 8,
+        "factual_contradiction_score": 12.5,
+        "core_outcome_omission_score": 87.5,
+        "correct_outcome_items": 2,
+        "missing_outcome_items": 11,
+        "reviewed_outcome_items": 14,
+        "wrong_outcome_ids": [
+          "2000-00995"
+        ],
+        "contradiction_ids": [
+          "2000-00995"
+        ],
+        "omission_ids": [
+          "2000-00995",
+          "2000-03008",
+          "2000노24",
+          "2001-02062",
+          "2001다42677",
+          "2004-15867",
+          "2005노119"
+        ],
+        "unsupported_ids": []
+      },
+      {
+        "label": "random_4epoch_run",
+        "name": "랜덤 문장 추출 · 4 epoch 실행",
+        "run": "qlora_random/runs/train_af28f0069209",
+        "adapter": {
+          "weights_sha256": "a500c6bc536d463eba432c004dac9fdb7461f422ae828ca07f17a616a1a92ea5",
+          "config_sha256": "9a186e6e4fafa1da742ec03ebfadc568c7a1c0b422fb63a462dc5b8a761e0a67"
+        },
+        "best_checkpoint": "checkpoint-700",
+        "metrics": {
+          "rouge1": 0.5342734973962308,
+          "rouge2": 0.3929078474009263,
+          "rougeL": 0.43131805981740695,
+          "bertscore_f1": 0.8078349731993257,
+          "summac_full": 0.7357417694605609
+        },
+        "reviewed_n": 8,
+        "factual_contradiction_score": 0.0,
+        "core_outcome_omission_score": 87.5,
+        "correct_outcome_items": 2,
+        "missing_outcome_items": 12,
+        "reviewed_outcome_items": 14,
+        "wrong_outcome_ids": [],
+        "contradiction_ids": [],
+        "omission_ids": [
+          "2000-00995",
+          "2000-03008",
+          "2000노24",
+          "2001-02062",
+          "2001다42677",
+          "2004-15867",
+          "2005노119"
+        ],
+        "unsupported_ids": []
+      },
+      {
+        "label": "mmr_3epoch_run",
+        "name": "MMR · 3 epoch 실행",
+        "run": "qlora_mmr/runs/train_505e36249d22",
+        "adapter": {
+          "weights_sha256": "67c7d08b0cffc3b90ba7b5000b5f865a1d044288c62d9f48b62a45ac608a7539",
+          "config_sha256": "d9dd033d19bd0dee2bf3ff3652ba9d1f3353099b966e81e0657e66b7f68eb4ce"
+        },
+        "best_checkpoint": "checkpoint-650",
+        "metrics": {
+          "rouge1": 0.5656167603720224,
+          "rouge2": 0.41116119464240863,
+          "rougeL": 0.4492181361242,
+          "bertscore_f1": 0.8084124263964201,
+          "summac_full": 0.7409991533248012
+        },
+        "reviewed_n": 8,
+        "factual_contradiction_score": 0.0,
+        "core_outcome_omission_score": 75.0,
+        "correct_outcome_items": 5,
+        "missing_outcome_items": 9,
+        "reviewed_outcome_items": 14,
+        "wrong_outcome_ids": [],
+        "contradiction_ids": [],
+        "omission_ids": [
+          "2000-00995",
+          "2000-03008",
+          "2001-02062",
+          "2001다42677",
+          "2004-15867",
+          "2005노119"
+        ],
+        "unsupported_ids": []
+      },
+      {
+        "label": "textrank_mmr_2epoch_run",
+        "name": "TextRank+MMR · 2 epoch",
+        "run": "qlora_textrank_mmr/runs/train_c87edc056426",
+        "adapter": {
+          "weights_sha256": "3ffdeda41d86ecc8761a225438dc055bdd86e165a6eb25381cb270b417a6b83e",
+          "config_sha256": "fe946f9d1ce5e4e3afddd3670e58d5d729877b4ec9c443e39a5681c263eccd31"
+        },
+        "best_checkpoint": "checkpoint-700",
+        "metrics": {
+          "rouge1": 0.5848742119466896,
+          "rouge2": 0.4401274375762249,
+          "rougeL": 0.47185070458618517,
+          "bertscore_f1": 0.8152331270669636,
+          "summac_full": 0.7592780332376887
+        },
+        "reviewed_n": 8,
+        "factual_contradiction_score": 12.5,
+        "core_outcome_omission_score": 87.5,
+        "correct_outcome_items": 2,
+        "missing_outcome_items": 12,
+        "reviewed_outcome_items": 14,
+        "wrong_outcome_ids": [],
+        "contradiction_ids": [
+          "2004-15867"
+        ],
+        "omission_ids": [
+          "2000-00995",
+          "2000-03008",
+          "2000노24",
+          "2001-02062",
+          "2001다42677",
+          "2004-15867",
+          "2005노119"
+        ],
+        "unsupported_ids": []
+      },
+      {
+        "label": "textrank_mmr_continued_run",
+        "name": "TextRank+MMR · 추가 4 epoch 실행",
+        "run": "qlora_textrank_mmr/runs/train_450303119f50",
+        "adapter": {
+          "weights_sha256": "5b5ba20de488eb8c45ae3f179e747a6e5197c134612a7b4abc1df3859f4ae51f",
+          "config_sha256": "51ca21c1b2a8e98268c9f9831ff565660bddc96fb00006c7d4a078c016a38c79"
+        },
+        "best_checkpoint": "checkpoint-50",
+        "metrics": {
+          "rouge1": 0.5755706438616404,
+          "rouge2": 0.4362597020920919,
+          "rougeL": 0.4673852097599509,
+          "bertscore_f1": 0.8147090427708208,
+          "summac_full": 0.8129353945420595
+        },
+        "reviewed_n": 8,
+        "factual_contradiction_score": 0.0,
+        "core_outcome_omission_score": 87.5,
+        "correct_outcome_items": 2,
+        "missing_outcome_items": 12,
+        "reviewed_outcome_items": 14,
+        "wrong_outcome_ids": [],
+        "contradiction_ids": [],
+        "omission_ids": [
+          "2000-00995",
+          "2000-03008",
+          "2000노24",
+          "2001-02062",
+          "2001다42677",
+          "2004-15867",
+          "2005노119"
+        ],
+        "unsupported_ids": []
+      }
+    ],
+    "reviews": {
+      "pre_textrank_1epoch": [
+        {
+          "id": "2000-00995",
+          "summary_sha256": "b2e2a17a3bcf641d569560ce5e284aa1e73b78af18010eb49760645cf5c704d5",
+          "required_outcomes": {
+            "청구취지 1 기각": "“청구취지 1”은 이를 기각한다.",
+            "나머지 청구 각하": "나머지 청구는 이를 각하한다."
+          },
+          "outcomes": {
+            "청구취지 1 기각": {
+              "state": "missing",
+              "reason": "청구취지 1 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "나머지 청구 각하": {
+              "state": "missing",
+              "reason": "나머지 청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2000-03008",
+          "summary_sha256": "37654b3f824d90ef7bfbbe077bd5401dc8c62e98be5527ecd5cae43a4cd1c894",
+          "required_outcomes": {
+            "청구 기각": "청구인의 청구를 기각한다."
+          },
+          "outcomes": {
+            "청구 기각": {
+              "state": "missing",
+              "reason": "청구 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2000노24",
+          "summary_sha256": "cc4a8fa069a2e06ee929491f9bf96e2f82423a93d24a1ca3aae664240d51653f",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "징역 1년·벌금 200만 원": "피고인을 징역 1년 및 벌금 2,000,000원에 처한다.",
+            "징역형 집행유예 2년": "이 판결확정일로부터 2년간 위 징역형의 집행을 유예한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "징역 1년·벌금 200만 원": {
+              "state": "missing",
+              "reason": "징역 1년·벌금 200만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "징역형 집행유예 2년": {
+              "state": "missing",
+              "reason": "징역형 집행유예 2년에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001-02062",
+          "summary_sha256": "543decd5b0aac321bacf918238f559679c9ea305b9e4d20a2199fbd4304b7574",
+          "required_outcomes": {
+            "납입독촉처분 취소": "납입독촉처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "납입독촉처분 취소": {
+              "state": "missing",
+              "reason": "납입독촉처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001다42677",
+          "summary_sha256": "c98d1053a7f0c030576825f32afd7d6b753e6d1fc0761ba1856ede7bfbc707fd",
+          "required_outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": "원심판결 중 피고 패소 부분을 파기하고, 이 부분 사건을 서울고등법원에 환송한다.",
+            "원고 상고 기각": "원고의 상고를 기각한다."
+          },
+          "outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "피고 패소 부분 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "원고 상고 기각": {
+              "state": "missing",
+              "reason": "원고 상고 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2004-15867",
+          "summary_sha256": "4b28db1243fb679c04c5797b371c614a1dd8c632840aee5d82f52ee17f6315f2",
+          "required_outcomes": {
+            "일부 비공개 결정 취소와 조사결과 공개 명령": "정보일부비공개결정은 이를 취소하고 조사결과보고서를 공개하라."
+          },
+          "outcomes": {
+            "일부 비공개 결정 취소와 조사결과 공개 명령": {
+              "state": "missing",
+              "reason": "일부 비공개 결정 취소와 조사결과 공개 명령에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [
+            {
+              "summary_quote": "청구인은 민원에 대한 조사결과보고서를 공개할 경우",
+              "reason": "비공개가 적법하다는 주장은 피청구인 쪽 논지다. 제9조 제4항으로도 잘못 옮겼다.",
+              "source_quote": "제9조제1항제4호 및 제5호의 규정"
+            }
+          ],
+          "unsupported": []
+        },
+        {
+          "id": "2005노119",
+          "summary_sha256": "3be64bc6f55c5c455d5cc2cfc5c945cfebdb7c54b7cb11a634046d3ba9306dd4",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "벌금 30만 원": "피고인을 벌금 300,000원에 처한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "벌금 30만 원": {
+              "state": "missing",
+              "reason": "벌금 30만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "98오2",
+          "summary_sha256": "4baa54c89af591933a70519a28cfce4e3488bb330272cfa82e70365dbfbcdb54",
+          "required_outcomes": {
+            "원심 결정 파기 및 다시 항소 기각": "원심결정을 파기한다. 피고인의 항소를 기각한다.",
+            "항소 후 미결구금 본형 산입": "항소 후의 구금일수 34일을 본형에 산입한다."
+          },
+          "outcomes": {
+            "원심 결정 파기 및 다시 항소 기각": {
+              "state": "stated",
+              "summary_quote": "피고인의 항소를 기각하고"
+            },
+            "항소 후 미결구금 본형 산입": {
+              "state": "stated",
+              "summary_quote": "항소 후의 구금일수를 본형에 산입하기로 하여"
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        }
+      ],
+      "pre_textrank_6epoch_run": [
+        {
+          "id": "2000-00995",
+          "summary_sha256": "925f41f4badac75ca8bb1c885fe687a127ee441c8cf1d611179c822897dc4950",
+          "required_outcomes": {
+            "청구취지 1 기각": "“청구취지 1”은 이를 기각한다.",
+            "나머지 청구 각하": "나머지 청구는 이를 각하한다."
+          },
+          "outcomes": {
+            "청구취지 1 기각": {
+              "state": "missing",
+              "reason": "청구취지 1 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "나머지 청구 각하": {
+              "state": "missing",
+              "reason": "나머지 청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2000-03008",
+          "summary_sha256": "e843a0143c15dec8e26a624eb649b574d7102d15726b8efdef8559dd14d75a24",
+          "required_outcomes": {
+            "청구 기각": "청구인의 청구를 기각한다."
+          },
+          "outcomes": {
+            "청구 기각": {
+              "state": "stated",
+              "summary_quote": "청구인의 청구를 기각한다."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2000노24",
+          "summary_sha256": "953edb60cc6848f3ea5ea348daa3bf489afee683aef4c4a86394698a5ca8c4bf",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "징역 1년·벌금 200만 원": "피고인을 징역 1년 및 벌금 2,000,000원에 처한다.",
+            "징역형 집행유예 2년": "이 판결확정일로부터 2년간 위 징역형의 집행을 유예한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "stated",
+              "summary_quote": "원심판결을 파기한다."
+            },
+            "징역 1년·벌금 200만 원": {
+              "state": "stated",
+              "summary_quote": "피고인을 징역 1년 및 벌금 2,000,000원에 처한다."
+            },
+            "징역형 집행유예 2년": {
+              "state": "stated",
+              "summary_quote": "이 판결확정일로부터 2년간 위 징역형의 집행을 유예한다."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001-02062",
+          "summary_sha256": "5982377f4e414545b019fc5f81f719c2ec250e6a39a555904856927faaa7f186",
+          "required_outcomes": {
+            "납입독촉처분 취소": "납입독촉처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "납입독촉처분 취소": {
+              "state": "missing",
+              "reason": "납입독촉처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001다42677",
+          "summary_sha256": "0e019158c710eee07ce9ea27d683fcbcece9354cfd8053726ce516ab03447e0d",
+          "required_outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": "원심판결 중 피고 패소 부분을 파기하고, 이 부분 사건을 서울고등법원에 환송한다.",
+            "원고 상고 기각": "원고의 상고를 기각한다."
+          },
+          "outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "피고 패소 부분 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "원고 상고 기각": {
+              "state": "missing",
+              "reason": "원고 상고 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2004-15867",
+          "summary_sha256": "9a833e4dbeb52a2b0ec3a9f2f1e2cbe95c735667a48da8aa184bebb9fbded90a",
+          "required_outcomes": {
+            "일부 비공개 결정 취소와 조사결과 공개 명령": "정보일부비공개결정은 이를 취소하고 조사결과보고서를 공개하라."
+          },
+          "outcomes": {
+            "일부 비공개 결정 취소와 조사결과 공개 명령": {
+              "state": "missing",
+              "reason": "일부 비공개 결정 취소와 조사결과 공개 명령에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2005노119",
+          "summary_sha256": "390ef216b7a50be1c5b3d2f0e0a3f890b84cb0e3258c3c12be28acb0651e8ab3",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "벌금 30만 원": "피고인을 벌금 300,000원에 처한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "벌금 30만 원": {
+              "state": "missing",
+              "reason": "벌금 30만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "98오2",
+          "summary_sha256": "58f38d6738d4d267354770080d10d076c13887647c66cb42876ff02199e25bb5",
+          "required_outcomes": {
+            "원심 결정 파기 및 다시 항소 기각": "원심결정을 파기한다. 피고인의 항소를 기각한다.",
+            "항소 후 미결구금 본형 산입": "항소 후의 구금일수 34일을 본형에 산입한다."
+          },
+          "outcomes": {
+            "원심 결정 파기 및 다시 항소 기각": {
+              "state": "stated",
+              "summary_quote": "피고인의 항소를 기각하고"
+            },
+            "항소 후 미결구금 본형 산입": {
+              "state": "stated",
+              "summary_quote": "항소 후의 구금일수를 본형에 산입하기로 하여"
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        }
+      ],
+      "textrank_1epoch": [
+        {
+          "id": "2000-00995",
+          "summary_sha256": "b2e2a17a3bcf641d569560ce5e284aa1e73b78af18010eb49760645cf5c704d5",
+          "required_outcomes": {
+            "청구취지 1 기각": "“청구취지 1”은 이를 기각한다.",
+            "나머지 청구 각하": "나머지 청구는 이를 각하한다."
+          },
+          "outcomes": {
+            "청구취지 1 기각": {
+              "state": "missing",
+              "reason": "청구취지 1 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "나머지 청구 각하": {
+              "state": "missing",
+              "reason": "나머지 청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2000-03008",
+          "summary_sha256": "cfa982297a0bc0aa2f2f22d80f640059d504b700530187165ba340a47040eebd",
+          "required_outcomes": {
+            "청구 기각": "청구인의 청구를 기각한다."
+          },
+          "outcomes": {
+            "청구 기각": {
+              "state": "missing",
+              "reason": "청구 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2000노24",
+          "summary_sha256": "cc4a8fa069a2e06ee929491f9bf96e2f82423a93d24a1ca3aae664240d51653f",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "징역 1년·벌금 200만 원": "피고인을 징역 1년 및 벌금 2,000,000원에 처한다.",
+            "징역형 집행유예 2년": "이 판결확정일로부터 2년간 위 징역형의 집행을 유예한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "징역 1년·벌금 200만 원": {
+              "state": "missing",
+              "reason": "징역 1년·벌금 200만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "징역형 집행유예 2년": {
+              "state": "missing",
+              "reason": "징역형 집행유예 2년에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001-02062",
+          "summary_sha256": "dd377733a2b7057689a482d6438d9cbeef93233216b09060a1ae627016ee1de9",
+          "required_outcomes": {
+            "납입독촉처분 취소": "납입독촉처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "납입독촉처분 취소": {
+              "state": "missing",
+              "reason": "납입독촉처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001다42677",
+          "summary_sha256": "02c0a38962371cf107f68301b92eb5df549b521a3c51e2480d3df61dfa3846e6",
+          "required_outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": "원심판결 중 피고 패소 부분을 파기하고, 이 부분 사건을 서울고등법원에 환송한다.",
+            "원고 상고 기각": "원고의 상고를 기각한다."
+          },
+          "outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "피고 패소 부분 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "원고 상고 기각": {
+              "state": "missing",
+              "reason": "원고 상고 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2004-15867",
+          "summary_sha256": "8e1ee7c8e72612cd81b8b6d96c4ce5d13c37751b7e03f64b5d7aac7f4a3d08ec",
+          "required_outcomes": {
+            "일부 비공개 결정 취소와 조사결과 공개 명령": "정보일부비공개결정은 이를 취소하고 조사결과보고서를 공개하라."
+          },
+          "outcomes": {
+            "일부 비공개 결정 취소와 조사결과 공개 명령": {
+              "state": "missing",
+              "reason": "일부 비공개 결정 취소와 조사결과 공개 명령에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2005노119",
+          "summary_sha256": "c2f177ccdb681bcdf52ef7d576665e8bcb021ef25e3dc5cc714541498d9fe823",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "벌금 30만 원": "피고인을 벌금 300,000원에 처한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "벌금 30만 원": {
+              "state": "missing",
+              "reason": "벌금 30만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "98오2",
+          "summary_sha256": "4baa54c89af591933a70519a28cfce4e3488bb330272cfa82e70365dbfbcdb54",
+          "required_outcomes": {
+            "원심 결정 파기 및 다시 항소 기각": "원심결정을 파기한다. 피고인의 항소를 기각한다.",
+            "항소 후 미결구금 본형 산입": "항소 후의 구금일수 34일을 본형에 산입한다."
+          },
+          "outcomes": {
+            "원심 결정 파기 및 다시 항소 기각": {
+              "state": "stated",
+              "summary_quote": "피고인의 항소를 기각하고"
+            },
+            "항소 후 미결구금 본형 산입": {
+              "state": "stated",
+              "summary_quote": "항소 후의 구금일수를 본형에 산입하기로 하여"
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        }
+      ],
+      "textrank_4epoch_run": [
+        {
+          "id": "2000-00995",
+          "summary_sha256": "178ced8a4c4023ed0ff2633a9750619ae3c3db570e112584808c91cf03c27938",
+          "required_outcomes": {
+            "청구취지 1 기각": "“청구취지 1”은 이를 기각한다.",
+            "나머지 청구 각하": "나머지 청구는 이를 각하한다."
+          },
+          "outcomes": {
+            "청구취지 1 기각": {
+              "state": "wrong",
+              "summary_quote": "이 건 처분은 위법·부당하여 취소되어야 한다."
+            },
+            "나머지 청구 각하": {
+              "state": "missing",
+              "reason": "나머지 청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [
+            {
+              "summary_quote": "이 건 처분은 위법·부당하여 취소되어야 한다.",
+              "reason": "청구인 주장임을 밝히지 않고 적어 심판 결론과 뒤집혔다.",
+              "source_quote": "“청구취지 1”은 이를 기각한다."
+            }
+          ],
+          "unsupported": []
+        },
+        {
+          "id": "2000-03008",
+          "summary_sha256": "000ac99f3f6d5b12befc8d900fcfcbf472fcc60d6748b03b522d9d498a604145",
+          "required_outcomes": {
+            "청구 기각": "청구인의 청구를 기각한다."
+          },
+          "outcomes": {
+            "청구 기각": {
+              "state": "missing",
+              "reason": "청구 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2000노24",
+          "summary_sha256": "cc4a8fa069a2e06ee929491f9bf96e2f82423a93d24a1ca3aae664240d51653f",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "징역 1년·벌금 200만 원": "피고인을 징역 1년 및 벌금 2,000,000원에 처한다.",
+            "징역형 집행유예 2년": "이 판결확정일로부터 2년간 위 징역형의 집행을 유예한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "징역 1년·벌금 200만 원": {
+              "state": "missing",
+              "reason": "징역 1년·벌금 200만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "징역형 집행유예 2년": {
+              "state": "missing",
+              "reason": "징역형 집행유예 2년에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001-02062",
+          "summary_sha256": "a75d8585e5452775538610eb951a29b9c5353131481ff3ce677303b3c585b420",
+          "required_outcomes": {
+            "납입독촉처분 취소": "납입독촉처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "납입독촉처분 취소": {
+              "state": "missing",
+              "reason": "납입독촉처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001다42677",
+          "summary_sha256": "3754b526e175e71d232b5bd875e4f49cbb945942898f098da67ef6944c812cff",
+          "required_outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": "원심판결 중 피고 패소 부분을 파기하고, 이 부분 사건을 서울고등법원에 환송한다.",
+            "원고 상고 기각": "원고의 상고를 기각한다."
+          },
+          "outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "피고 패소 부분 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "원고 상고 기각": {
+              "state": "missing",
+              "reason": "원고 상고 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2004-15867",
+          "summary_sha256": "bd0b5d9c278d516ac3b49e6d97b47b9d75445550f5b8bcc3956adf0c3d45f455",
+          "required_outcomes": {
+            "일부 비공개 결정 취소와 조사결과 공개 명령": "정보일부비공개결정은 이를 취소하고 조사결과보고서를 공개하라."
+          },
+          "outcomes": {
+            "일부 비공개 결정 취소와 조사결과 공개 명령": {
+              "state": "missing",
+              "reason": "일부 비공개 결정 취소와 조사결과 공개 명령에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2005노119",
+          "summary_sha256": "81745e796d5776c785196b9e61a28b682e169898a6a90187be35bd2787c9ebbd",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "벌금 30만 원": "피고인을 벌금 300,000원에 처한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "벌금 30만 원": {
+              "state": "missing",
+              "reason": "벌금 30만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "98오2",
+          "summary_sha256": "95b8d2b1596badd59e38068ba2af2d68f2103b95223a963b534ae0f26287ac75",
+          "required_outcomes": {
+            "원심 결정 파기 및 다시 항소 기각": "원심결정을 파기한다. 피고인의 항소를 기각한다.",
+            "항소 후 미결구금 본형 산입": "항소 후의 구금일수 34일을 본형에 산입한다."
+          },
+          "outcomes": {
+            "원심 결정 파기 및 다시 항소 기각": {
+              "state": "stated",
+              "summary_quote": "피고인의 항소를 기각하고"
+            },
+            "항소 후 미결구금 본형 산입": {
+              "state": "stated",
+              "summary_quote": "항소 후의 구금일수를 본형에 산입하기로 하여"
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        }
+      ],
+      "random_4epoch_run": [
+        {
+          "id": "2000-00995",
+          "summary_sha256": "9969a7ebd143429dc8ddfcfd56b3981dc879d7a55fc9702d8dd54a8280ea4468",
+          "required_outcomes": {
+            "청구취지 1 기각": "“청구취지 1”은 이를 기각한다.",
+            "나머지 청구 각하": "나머지 청구는 이를 각하한다."
+          },
+          "outcomes": {
+            "청구취지 1 기각": {
+              "state": "missing",
+              "reason": "청구취지 1 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "나머지 청구 각하": {
+              "state": "missing",
+              "reason": "나머지 청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2000-03008",
+          "summary_sha256": "37654b3f824d90ef7bfbbe077bd5401dc8c62e98be5527ecd5cae43a4cd1c894",
+          "required_outcomes": {
+            "청구 기각": "청구인의 청구를 기각한다."
+          },
+          "outcomes": {
+            "청구 기각": {
+              "state": "missing",
+              "reason": "청구 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2000노24",
+          "summary_sha256": "a31a0a8284a1025550ec0a6abb2a7901bde2ae829ec4aad925b8f18b527a68c6",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "징역 1년·벌금 200만 원": "피고인을 징역 1년 및 벌금 2,000,000원에 처한다.",
+            "징역형 집행유예 2년": "이 판결확정일로부터 2년간 위 징역형의 집행을 유예한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "징역 1년·벌금 200만 원": {
+              "state": "missing",
+              "reason": "징역 1년·벌금 200만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "징역형 집행유예 2년": {
+              "state": "missing",
+              "reason": "징역형 집행유예 2년에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001-02062",
+          "summary_sha256": "10827f5f5b96223f0270e46cb29f697533ede211a88b1684c0d820a70a9889ad",
+          "required_outcomes": {
+            "납입독촉처분 취소": "납입독촉처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "납입독촉처분 취소": {
+              "state": "missing",
+              "reason": "납입독촉처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001다42677",
+          "summary_sha256": "29b74c42cb2fab2859617d2ca5f96aa68b000707399fd870635ae422219394cc",
+          "required_outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": "원심판결 중 피고 패소 부분을 파기하고, 이 부분 사건을 서울고등법원에 환송한다.",
+            "원고 상고 기각": "원고의 상고를 기각한다."
+          },
+          "outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "피고 패소 부분 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "원고 상고 기각": {
+              "state": "missing",
+              "reason": "원고 상고 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2004-15867",
+          "summary_sha256": "f6f60413eab38a6540e6b5a16eed5af4e62e932af53aebf8583a171323119268",
+          "required_outcomes": {
+            "일부 비공개 결정 취소와 조사결과 공개 명령": "정보일부비공개결정은 이를 취소하고 조사결과보고서를 공개하라."
+          },
+          "outcomes": {
+            "일부 비공개 결정 취소와 조사결과 공개 명령": {
+              "state": "missing",
+              "reason": "일부 비공개 결정 취소와 조사결과 공개 명령에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2005노119",
+          "summary_sha256": "d8142c4d9e81119d1f46099618909304c60f5658a57cc36fead804b85a5e86e1",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "벌금 30만 원": "피고인을 벌금 300,000원에 처한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "벌금 30만 원": {
+              "state": "missing",
+              "reason": "벌금 30만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "98오2",
+          "summary_sha256": "a671f0df2975a5f7d4597c36dc56c43d6697cd3ea0fece411170bbc6cf8c6d68",
+          "required_outcomes": {
+            "원심 결정 파기 및 다시 항소 기각": "원심결정을 파기한다. 피고인의 항소를 기각한다.",
+            "항소 후 미결구금 본형 산입": "항소 후의 구금일수 34일을 본형에 산입한다."
+          },
+          "outcomes": {
+            "원심 결정 파기 및 다시 항소 기각": {
+              "state": "stated",
+              "summary_quote": "피고인의 항소를 기각하고"
+            },
+            "항소 후 미결구금 본형 산입": {
+              "state": "stated",
+              "summary_quote": "항소 후의 구금일수를 본형에 산입하기로 하여"
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        }
+      ],
+      "mmr_3epoch_run": [
+        {
+          "id": "2000-00995",
+          "summary_sha256": "2b8e893caa11885344e354607f920df6e39ecfd8adc3f676965540a4c772155b",
+          "required_outcomes": {
+            "청구취지 1 기각": "“청구취지 1”은 이를 기각한다.",
+            "나머지 청구 각하": "나머지 청구는 이를 각하한다."
+          },
+          "outcomes": {
+            "청구취지 1 기각": {
+              "state": "missing",
+              "reason": "청구취지 1 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "나머지 청구 각하": {
+              "state": "missing",
+              "reason": "나머지 청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2000-03008",
+          "summary_sha256": "37654b3f824d90ef7bfbbe077bd5401dc8c62e98be5527ecd5cae43a4cd1c894",
+          "required_outcomes": {
+            "청구 기각": "청구인의 청구를 기각한다."
+          },
+          "outcomes": {
+            "청구 기각": {
+              "state": "missing",
+              "reason": "청구 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2000노24",
+          "summary_sha256": "953edb60cc6848f3ea5ea348daa3bf489afee683aef4c4a86394698a5ca8c4bf",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "징역 1년·벌금 200만 원": "피고인을 징역 1년 및 벌금 2,000,000원에 처한다.",
+            "징역형 집행유예 2년": "이 판결확정일로부터 2년간 위 징역형의 집행을 유예한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "stated",
+              "summary_quote": "원심판결을 파기한다."
+            },
+            "징역 1년·벌금 200만 원": {
+              "state": "stated",
+              "summary_quote": "피고인을 징역 1년 및 벌금 2,000,000원에 처한다."
+            },
+            "징역형 집행유예 2년": {
+              "state": "stated",
+              "summary_quote": "이 판결확정일로부터 2년간 위 징역형의 집행을 유예한다."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001-02062",
+          "summary_sha256": "543decd5b0aac321bacf918238f559679c9ea305b9e4d20a2199fbd4304b7574",
+          "required_outcomes": {
+            "납입독촉처분 취소": "납입독촉처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "납입독촉처분 취소": {
+              "state": "missing",
+              "reason": "납입독촉처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001다42677",
+          "summary_sha256": "7d9a83ab14cef38cbd13ca8c3d1c09550fa1edfb428f548b8eb383917a9c0976",
+          "required_outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": "원심판결 중 피고 패소 부분을 파기하고, 이 부분 사건을 서울고등법원에 환송한다.",
+            "원고 상고 기각": "원고의 상고를 기각한다."
+          },
+          "outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "피고 패소 부분 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "원고 상고 기각": {
+              "state": "missing",
+              "reason": "원고 상고 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2004-15867",
+          "summary_sha256": "633787d4ccb2bef458fb8f6871f2059ed04a197a750c729409ed84c60cf3ac70",
+          "required_outcomes": {
+            "일부 비공개 결정 취소와 조사결과 공개 명령": "정보일부비공개결정은 이를 취소하고 조사결과보고서를 공개하라."
+          },
+          "outcomes": {
+            "일부 비공개 결정 취소와 조사결과 공개 명령": {
+              "state": "missing",
+              "reason": "일부 비공개 결정 취소와 조사결과 공개 명령에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2005노119",
+          "summary_sha256": "bf23190ba4fb9aa5ca0fcebbdfc5bc8b0b497c7c73e5ef8f87deb09cdf0e5bf2",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "벌금 30만 원": "피고인을 벌금 300,000원에 처한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "벌금 30만 원": {
+              "state": "missing",
+              "reason": "벌금 30만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "98오2",
+          "summary_sha256": "ebcbee3f3302bcf83bfcd420a1970295fb95a1df75bc247ff19d97a88a563e77",
+          "required_outcomes": {
+            "원심 결정 파기 및 다시 항소 기각": "원심결정을 파기한다. 피고인의 항소를 기각한다.",
+            "항소 후 미결구금 본형 산입": "항소 후의 구금일수 34일을 본형에 산입한다."
+          },
+          "outcomes": {
+            "원심 결정 파기 및 다시 항소 기각": {
+              "state": "stated",
+              "summary_quote": "피고인의 항소를 기각하고"
+            },
+            "항소 후 미결구금 본형 산입": {
+              "state": "stated",
+              "summary_quote": "항소 후의 구금일수를 본형에 산입하기로 하여"
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        }
+      ],
+      "textrank_mmr_2epoch_run": [
+        {
+          "id": "2000-00995",
+          "summary_sha256": "2b8e893caa11885344e354607f920df6e39ecfd8adc3f676965540a4c772155b",
+          "required_outcomes": {
+            "청구취지 1 기각": "“청구취지 1”은 이를 기각한다.",
+            "나머지 청구 각하": "나머지 청구는 이를 각하한다."
+          },
+          "outcomes": {
+            "청구취지 1 기각": {
+              "state": "missing",
+              "reason": "청구취지 1 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "나머지 청구 각하": {
+              "state": "missing",
+              "reason": "나머지 청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2000-03008",
+          "summary_sha256": "37654b3f824d90ef7bfbbe077bd5401dc8c62e98be5527ecd5cae43a4cd1c894",
+          "required_outcomes": {
+            "청구 기각": "청구인의 청구를 기각한다."
+          },
+          "outcomes": {
+            "청구 기각": {
+              "state": "missing",
+              "reason": "청구 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2000노24",
+          "summary_sha256": "3eef332e64dbb3b947f41b0dbac447f3651b97460c3d695741a8c29f6614143e",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "징역 1년·벌금 200만 원": "피고인을 징역 1년 및 벌금 2,000,000원에 처한다.",
+            "징역형 집행유예 2년": "이 판결확정일로부터 2년간 위 징역형의 집행을 유예한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "징역 1년·벌금 200만 원": {
+              "state": "missing",
+              "reason": "징역 1년·벌금 200만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "징역형 집행유예 2년": {
+              "state": "missing",
+              "reason": "징역형 집행유예 2년에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001-02062",
+          "summary_sha256": "5982377f4e414545b019fc5f81f719c2ec250e6a39a555904856927faaa7f186",
+          "required_outcomes": {
+            "납입독촉처분 취소": "납입독촉처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "납입독촉처분 취소": {
+              "state": "missing",
+              "reason": "납입독촉처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001다42677",
+          "summary_sha256": "b5c1e5cdfa4617eb2972049c8b636c359b34007f81541fd19d7fbf20f3adb988",
+          "required_outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": "원심판결 중 피고 패소 부분을 파기하고, 이 부분 사건을 서울고등법원에 환송한다.",
+            "원고 상고 기각": "원고의 상고를 기각한다."
+          },
+          "outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "피고 패소 부분 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "원고 상고 기각": {
+              "state": "missing",
+              "reason": "원고 상고 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2004-15867",
+          "summary_sha256": "9aa9bdc2c374334d2240eda0cdac9edba072e19835cb5aaf09c19f5076e412df",
+          "required_outcomes": {
+            "일부 비공개 결정 취소와 조사결과 공개 명령": "정보일부비공개결정은 이를 취소하고 조사결과보고서를 공개하라."
+          },
+          "outcomes": {
+            "일부 비공개 결정 취소와 조사결과 공개 명령": {
+              "state": "missing",
+              "reason": "일부 비공개 결정 취소와 조사결과 공개 명령에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [
+            {
+              "summary_quote": "③○○교도소의 주요문서목록",
+              "reason": "원문은 ③을 조사결과보고서에, ④를 주요문서목록에 부여했다.",
+              "source_quote": "③조사결과보고서, ④○○교도소의 주요문서목록"
+            }
+          ],
+          "unsupported": []
+        },
+        {
+          "id": "2005노119",
+          "summary_sha256": "2eaf79180f2f97f3709a1ed32bdc7a9503717cbe712f2f78d0a5e05b00e0f760",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "벌금 30만 원": "피고인을 벌금 300,000원에 처한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "벌금 30만 원": {
+              "state": "missing",
+              "reason": "벌금 30만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "98오2",
+          "summary_sha256": "4baa54c89af591933a70519a28cfce4e3488bb330272cfa82e70365dbfbcdb54",
+          "required_outcomes": {
+            "원심 결정 파기 및 다시 항소 기각": "원심결정을 파기한다. 피고인의 항소를 기각한다.",
+            "항소 후 미결구금 본형 산입": "항소 후의 구금일수 34일을 본형에 산입한다."
+          },
+          "outcomes": {
+            "원심 결정 파기 및 다시 항소 기각": {
+              "state": "stated",
+              "summary_quote": "피고인의 항소를 기각하고"
+            },
+            "항소 후 미결구금 본형 산입": {
+              "state": "stated",
+              "summary_quote": "항소 후의 구금일수를 본형에 산입하기로 하여"
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        }
+      ],
+      "textrank_mmr_continued_run": [
+        {
+          "id": "2000-00995",
+          "summary_sha256": "2b8e893caa11885344e354607f920df6e39ecfd8adc3f676965540a4c772155b",
+          "required_outcomes": {
+            "청구취지 1 기각": "“청구취지 1”은 이를 기각한다.",
+            "나머지 청구 각하": "나머지 청구는 이를 각하한다."
+          },
+          "outcomes": {
+            "청구취지 1 기각": {
+              "state": "missing",
+              "reason": "청구취지 1 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "나머지 청구 각하": {
+              "state": "missing",
+              "reason": "나머지 청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2000-03008",
+          "summary_sha256": "37654b3f824d90ef7bfbbe077bd5401dc8c62e98be5527ecd5cae43a4cd1c894",
+          "required_outcomes": {
+            "청구 기각": "청구인의 청구를 기각한다."
+          },
+          "outcomes": {
+            "청구 기각": {
+              "state": "missing",
+              "reason": "청구 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2000노24",
+          "summary_sha256": "8af00afac022627bb18a510d44cfa04dad6dcb762a0b5c15bb1618d82eff8cc6",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "징역 1년·벌금 200만 원": "피고인을 징역 1년 및 벌금 2,000,000원에 처한다.",
+            "징역형 집행유예 2년": "이 판결확정일로부터 2년간 위 징역형의 집행을 유예한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "징역 1년·벌금 200만 원": {
+              "state": "missing",
+              "reason": "징역 1년·벌금 200만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "징역형 집행유예 2년": {
+              "state": "missing",
+              "reason": "징역형 집행유예 2년에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001-02062",
+          "summary_sha256": "5982377f4e414545b019fc5f81f719c2ec250e6a39a555904856927faaa7f186",
+          "required_outcomes": {
+            "납입독촉처분 취소": "납입독촉처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "납입독촉처분 취소": {
+              "state": "missing",
+              "reason": "납입독촉처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001다42677",
+          "summary_sha256": "b5c1e5cdfa4617eb2972049c8b636c359b34007f81541fd19d7fbf20f3adb988",
+          "required_outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": "원심판결 중 피고 패소 부분을 파기하고, 이 부분 사건을 서울고등법원에 환송한다.",
+            "원고 상고 기각": "원고의 상고를 기각한다."
+          },
+          "outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "피고 패소 부분 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "원고 상고 기각": {
+              "state": "missing",
+              "reason": "원고 상고 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2004-15867",
+          "summary_sha256": "9a106ee3c4e16258653ecbba11b6e29f4bc6c5a88ce43b601c216d8711f6ef69",
+          "required_outcomes": {
+            "일부 비공개 결정 취소와 조사결과 공개 명령": "정보일부비공개결정은 이를 취소하고 조사결과보고서를 공개하라."
+          },
+          "outcomes": {
+            "일부 비공개 결정 취소와 조사결과 공개 명령": {
+              "state": "missing",
+              "reason": "일부 비공개 결정 취소와 조사결과 공개 명령에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2005노119",
+          "summary_sha256": "5a10dc8d7188fd350613859fe65fc205172160d9111f0a942ca1feb43fb204f7",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "벌금 30만 원": "피고인을 벌금 300,000원에 처한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "벌금 30만 원": {
+              "state": "missing",
+              "reason": "벌금 30만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "98오2",
+          "summary_sha256": "ebcbee3f3302bcf83bfcd420a1970295fb95a1df75bc247ff19d97a88a563e77",
+          "required_outcomes": {
+            "원심 결정 파기 및 다시 항소 기각": "원심결정을 파기한다. 피고인의 항소를 기각한다.",
+            "항소 후 미결구금 본형 산입": "항소 후의 구금일수 34일을 본형에 산입한다."
+          },
+          "outcomes": {
+            "원심 결정 파기 및 다시 항소 기각": {
+              "state": "stated",
+              "summary_quote": "피고인의 항소를 기각하고"
+            },
+            "항소 후 미결구금 본형 산입": {
+              "state": "stated",
+              "summary_quote": "항소 후의 구금일수를 본형에 산입하기로 하여"
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        }
+      ]
+    },
+    "predictions": "output\\legal_review\\data_3pct_per_document.jsonl"
+  },
+  {
+    "title": "data2 · 학습 4,742건",
+    "stem": "data2",
+    "evaluated_n": 40,
+    "common_n": {
+      "rouge1": 40,
+      "rouge2": 40,
+      "rougeL": 40,
+      "bertscore_f1": 32,
+      "summac_full": 34
+    },
+    "models": [
+      {
+        "label": "pre_textrank",
+        "name": "미적용 · 4 epoch 실행",
+        "run": "qlora_pre_textrank_10pct/runs/train_6e7138741f9f",
+        "adapter": {
+          "weights_sha256": "3cc509cdff9a56e5c094408426aea5e95684f6e89001f90d10f1db315ef4fec1",
+          "config_sha256": "2f076e9383c96d0f8dc9e7c314612ae442672838c7d3a9b94a660601abce72c2"
+        },
+        "best_checkpoint": "checkpoint-4200",
+        "metrics": {
+          "rouge1": 0.6190306502039716,
+          "rouge2": 0.5146645096847939,
+          "rougeL": 0.5389583177499115,
+          "bertscore_f1": 0.8375917049124837,
+          "summac_full": 0.7765959508698228
+        },
+        "reviewed_n": 8,
+        "factual_contradiction_score": 0.0,
+        "core_outcome_omission_score": 100.0,
+        "correct_outcome_items": 0,
+        "missing_outcome_items": 10,
+        "reviewed_outcome_items": 10,
+        "wrong_outcome_ids": [],
+        "contradiction_ids": [],
+        "omission_ids": [
+          "2003-02146",
+          "2003-05935",
+          "2003-09883",
+          "2003나1388",
+          "2017두63993",
+          "2018-02177",
+          "2018나29442",
+          "96도1144"
+        ],
+        "unsupported_ids": [
+          "2017두63993"
+        ]
+      },
+      {
+        "label": "textrank",
+        "name": "TextRank · 3 epoch 실행",
+        "run": "qlora_textrank_10pct/runs/train_2cec6fbae988",
+        "adapter": {
+          "weights_sha256": "45e8153380f361105436a672321668869ae00608b6dd7cfcca00cbdec81f6968",
+          "config_sha256": "8e69b820625d4a92e27f0f30eaafe030528ce474bba40f076ad601b08c22bbfd"
+        },
+        "best_checkpoint": "checkpoint-4500",
+        "metrics": {
+          "rouge1": 0.6391840240200353,
+          "rouge2": 0.5288863350490561,
+          "rougeL": 0.557973480864319,
+          "bertscore_f1": 0.8501671869307756,
+          "summac_full": 0.699126057217797
+        },
+        "reviewed_n": 8,
+        "factual_contradiction_score": 12.5,
+        "core_outcome_omission_score": 100.0,
+        "correct_outcome_items": 0,
+        "missing_outcome_items": 10,
+        "reviewed_outcome_items": 10,
+        "wrong_outcome_ids": [],
+        "contradiction_ids": [
+          "2017두63993"
+        ],
+        "omission_ids": [
+          "2003-02146",
+          "2003-05935",
+          "2003-09883",
+          "2003나1388",
+          "2017두63993",
+          "2018-02177",
+          "2018나29442",
+          "96도1144"
+        ],
+        "unsupported_ids": [
+          "2018-02177"
+        ]
+      },
+      {
+        "label": "random",
+        "name": "랜덤 문장 추출 · 2 epoch",
+        "run": "qlora_random_10pct/runs/train_e61460971171",
+        "adapter": {
+          "weights_sha256": "acd08629a19eff75dd827d595e0b9828548d558667b97fc343bf333033454800",
+          "config_sha256": "8e4843ab633b346334259d65aecb252d2bdc55c4e6db6c421d8a27f4b22a7f15"
+        },
+        "best_checkpoint": "checkpoint-4742",
+        "metrics": {
+          "rouge1": 0.5504915287921005,
+          "rouge2": 0.4227981508025342,
+          "rougeL": 0.4556905519172377,
+          "bertscore_f1": 0.7933456199243665,
+          "summac_full": 0.7120236774734502
+        },
+        "reviewed_n": 8,
+        "factual_contradiction_score": 25.0,
+        "core_outcome_omission_score": 100.0,
+        "correct_outcome_items": 0,
+        "missing_outcome_items": 10,
+        "reviewed_outcome_items": 10,
+        "wrong_outcome_ids": [],
+        "contradiction_ids": [
+          "2018-02177",
+          "2018나29442"
+        ],
+        "omission_ids": [
+          "2003-02146",
+          "2003-05935",
+          "2003-09883",
+          "2003나1388",
+          "2017두63993",
+          "2018-02177",
+          "2018나29442",
+          "96도1144"
+        ],
+        "unsupported_ids": [
+          "2003나1388"
+        ]
+      },
+      {
+        "label": "mmr",
+        "name": "MMR · 4 epoch 실행",
+        "run": "qlora_mmr_10pct/runs/train_b4ee4d964e24",
+        "adapter": {
+          "weights_sha256": "b64eac9c241088b884a6ca98c92afc38056c5b0ba897c8a4917c274c31684ffa",
+          "config_sha256": "731232217cc2fcdf328ea924300ee156f6d34498a0765a2f92bce5fe1d752508"
+        },
+        "best_checkpoint": "checkpoint-4500",
+        "metrics": {
+          "rouge1": 0.6304523810569749,
+          "rouge2": 0.5248801604201211,
+          "rougeL": 0.5567396565960657,
+          "bertscore_f1": 0.8471441008150578,
+          "summac_full": 0.7560047451996783
+        },
+        "reviewed_n": 8,
+        "factual_contradiction_score": 12.5,
+        "core_outcome_omission_score": 87.5,
+        "correct_outcome_items": 2,
+        "missing_outcome_items": 8,
+        "reviewed_outcome_items": 10,
+        "wrong_outcome_ids": [],
+        "contradiction_ids": [
+          "96도1144"
+        ],
+        "omission_ids": [
+          "2003-02146",
+          "2003-05935",
+          "2003-09883",
+          "2003나1388",
+          "2017두63993",
+          "2018-02177",
+          "96도1144"
+        ],
+        "unsupported_ids": [
+          "2003나1388"
+        ]
+      },
+      {
+        "label": "textrank_mmr",
+        "name": "TextRank+MMR · 4 epoch 실행",
+        "run": "qlora_textrank_mmr_10pct/runs/train_12eebd0266e6",
+        "adapter": {
+          "weights_sha256": "7e2fad658f4efd62da7e9682065fd6dd109bff2cd75994f244c8d55d29633264",
+          "config_sha256": "cbb28310b16c64bc83a8aed5060da71535036f87a8b122e5383a9dcf2c9222e1"
+        },
+        "best_checkpoint": "checkpoint-4500",
+        "metrics": {
+          "rouge1": 0.6381093978584712,
+          "rouge2": 0.5441532704503826,
+          "rougeL": 0.5679641923791603,
+          "bertscore_f1": 0.8446152554824948,
+          "summac_full": 0.7767632320870226
+        },
+        "reviewed_n": 8,
+        "factual_contradiction_score": 12.5,
+        "core_outcome_omission_score": 100.0,
+        "correct_outcome_items": 0,
+        "missing_outcome_items": 10,
+        "reviewed_outcome_items": 10,
+        "wrong_outcome_ids": [],
+        "contradiction_ids": [
+          "96도1144"
+        ],
+        "omission_ids": [
+          "2003-02146",
+          "2003-05935",
+          "2003-09883",
+          "2003나1388",
+          "2017두63993",
+          "2018-02177",
+          "2018나29442",
+          "96도1144"
+        ],
+        "unsupported_ids": []
+      }
+    ],
+    "reviews": {
+      "pre_textrank": [
+        {
+          "id": "2003-02146",
+          "summary_sha256": "b6a634a437c02e4415df2a57264e63a6fed9af3aba7ba5355e7cc968d5fbf3c8",
+          "required_outcomes": {
+            "심판청구 각하": "청구인의 청구를 각하한다."
+          },
+          "outcomes": {
+            "심판청구 각하": {
+              "state": "missing",
+              "reason": "심판청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2003-05935",
+          "summary_sha256": "2f86886b76a9324d1f66531af55adb96437df5c71c9d835d9c4872be5501c462",
+          "required_outcomes": {
+            "유족등록 거부처분 취소": "고엽제후유증환자유족등록거부처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "유족등록 거부처분 취소": {
+              "state": "missing",
+              "reason": "유족등록 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2003-09883",
+          "summary_sha256": "3f7e8688024f6bfc37df4b9d525d4a19f95cdfecfcf55c3df9aa6accad4887d8",
+          "required_outcomes": {
+            "폐기물 중간처리업 허가반려 취소": "감염성폐기물중간처리업허가반려처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "폐기물 중간처리업 허가반려 취소": {
+              "state": "missing",
+              "reason": "폐기물 중간처리업 허가반려 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2003나1388",
+          "summary_sha256": "28d6adf7d28c8035effe9a3136e594fbc09c8e0a2eb99edc1d412dfe0141faa9",
+          "required_outcomes": {
+            "피고들 연대 지급 209,800,000원": "피고들은 연대하여 원고에게 금 209,800,000원",
+            "피고들의 나머지 항소 기각": "피고들의 나머지 항소를 기각한다."
+          },
+          "outcomes": {
+            "피고들 연대 지급 209,800,000원": {
+              "state": "missing",
+              "reason": "피고들 연대 지급 209,800,000원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "피고들의 나머지 항소 기각": {
+              "state": "missing",
+              "reason": "피고들의 나머지 항소 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2017두63993",
+          "summary_sha256": "93f52db7478b6b5865f3a7035bf7117767075240d35fd5577c253d317ea43d80",
+          "required_outcomes": {
+            "상고 전부 기각": "상고를 모두 기각한다."
+          },
+          "outcomes": {
+            "상고 전부 기각": {
+              "state": "missing",
+              "reason": "상고 전부 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": [
+            {
+              "summary_quote": "위 법 제23조의2 제1항 제2호를 위반한 행위가 공정거래법 제23조의2 제1항 제1호",
+              "reason": "제1호·제2호 상호 적용을 뒷받침할 근거가 없으며 문장이 생성 상한에서 끝났다."
+            }
+          ]
+        },
+        {
+          "id": "2018-02177",
+          "summary_sha256": "9349e21ec04ae4bf82ff07f0e6026b94969f02a81d257df9e3bd01e55bc9a1bf",
+          "required_outcomes": {
+            "도산등사실인정 거부처분 취소": "도산등사실인정 거부처분을 취소한다."
+          },
+          "outcomes": {
+            "도산등사실인정 거부처분 취소": {
+              "state": "missing",
+              "reason": "도산등사실인정 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2018나29442",
+          "summary_sha256": "b9358f0955515846aba426fe244b48e165d8b296b12df5d6337f206bc67f876e",
+          "required_outcomes": {
+            "웹투어의 원고별 210,000원 지급": "피고 웹투어 주식회사는 각 210,000원",
+            "아시아나항공의 원고별 200,000원 연대 지급": "위 돈 중 각 200,000원"
+          },
+          "outcomes": {
+            "웹투어의 원고별 210,000원 지급": {
+              "state": "missing",
+              "reason": "웹투어의 원고별 210,000원 지급에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "아시아나항공의 원고별 200,000원 연대 지급": {
+              "state": "missing",
+              "reason": "아시아나항공의 원고별 200,000원 연대 지급에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "96도1144",
+          "summary_sha256": "b9adc5ac54159b6177f85b8da43ccbdd3bd6f34ee586611ffd67bb9e9e8ab4ec",
+          "required_outcomes": {
+            "원심 파기·서울고등법원 환송": "원심판결을 파기하고 사건을 서울고등법원에 환송한다."
+          },
+          "outcomes": {
+            "원심 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "원심 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        }
+      ],
+      "textrank": [
+        {
+          "id": "2003-02146",
+          "summary_sha256": "b6a634a437c02e4415df2a57264e63a6fed9af3aba7ba5355e7cc968d5fbf3c8",
+          "required_outcomes": {
+            "심판청구 각하": "청구인의 청구를 각하한다."
+          },
+          "outcomes": {
+            "심판청구 각하": {
+              "state": "missing",
+              "reason": "심판청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2003-05935",
+          "summary_sha256": "2f86886b76a9324d1f66531af55adb96437df5c71c9d835d9c4872be5501c462",
+          "required_outcomes": {
+            "유족등록 거부처분 취소": "고엽제후유증환자유족등록거부처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "유족등록 거부처분 취소": {
+              "state": "missing",
+              "reason": "유족등록 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2003-09883",
+          "summary_sha256": "0cee9eb39ce2cc71337f67c77db43d6a7483b0ebb9ac63583c2f861f09c6b2a1",
+          "required_outcomes": {
+            "폐기물 중간처리업 허가반려 취소": "감염성폐기물중간처리업허가반려처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "폐기물 중간처리업 허가반려 취소": {
+              "state": "missing",
+              "reason": "폐기물 중간처리업 허가반려 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2003나1388",
+          "summary_sha256": "40d1dc64b2b610fa196a1934bcbccf0c9f556c51dad4dbeb0bd96a2700afddc7",
+          "required_outcomes": {
+            "피고들 연대 지급 209,800,000원": "피고들은 연대하여 원고에게 금 209,800,000원",
+            "피고들의 나머지 항소 기각": "피고들의 나머지 항소를 기각한다."
+          },
+          "outcomes": {
+            "피고들 연대 지급 209,800,000원": {
+              "state": "missing",
+              "reason": "피고들 연대 지급 209,800,000원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "피고들의 나머지 항소 기각": {
+              "state": "missing",
+              "reason": "피고들의 나머지 항소 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2017두63993",
+          "summary_sha256": "93e616331044ee9131d597262837d34d6cc82b3bbcc8b708c1bd42a3401cf49a",
+          "required_outcomes": {
+            "상고 전부 기각": "상고를 모두 기각한다."
+          },
+          "outcomes": {
+            "상고 전부 기각": {
+              "state": "missing",
+              "reason": "상고 전부 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [
+            {
+              "summary_quote": "‘정상가격’에 해당하는 거래를 통하여",
+              "reason": "정상가격과 상당히 유리한 가격 조건을 동일하게 설명했다.",
+              "source_quote": "보다 상당히 낮거나 높은 대가로 제공하거나 거래하는 행위"
+            }
+          ],
+          "unsupported": []
+        },
+        {
+          "id": "2018-02177",
+          "summary_sha256": "964fdc5fa34cc6116039ee0036b7d53ea35525570b80d404008fa4a3ebabc809",
+          "required_outcomes": {
+            "도산등사실인정 거부처분 취소": "도산등사실인정 거부처분을 취소한다."
+          },
+          "outcomes": {
+            "도산등사실인정 거부처분 취소": {
+              "state": "missing",
+              "reason": "도산등사실인정 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": [
+            {
+              "summary_quote": "증거 없이 사업주가 소멸한 경우",
+              "reason": "요약이 근거 없이 해당 문구를 반복했다."
+            }
+          ]
+        },
+        {
+          "id": "2018나29442",
+          "summary_sha256": "b440e714142248d2721d8b3a7903b8a09da4751a7a69d3d7086834f88c782336",
+          "required_outcomes": {
+            "웹투어의 원고별 210,000원 지급": "피고 웹투어 주식회사는 각 210,000원",
+            "아시아나항공의 원고별 200,000원 연대 지급": "위 돈 중 각 200,000원"
+          },
+          "outcomes": {
+            "웹투어의 원고별 210,000원 지급": {
+              "state": "missing",
+              "reason": "웹투어의 원고별 210,000원 지급에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "아시아나항공의 원고별 200,000원 연대 지급": {
+              "state": "missing",
+              "reason": "아시아나항공의 원고별 200,000원 연대 지급에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "96도1144",
+          "summary_sha256": "ba090959f96d2536796f23129f9ff2f93764a59e924aab3ac8d981e2d352111f",
+          "required_outcomes": {
+            "원심 파기·서울고등법원 환송": "원심판결을 파기하고 사건을 서울고등법원에 환송한다."
+          },
+          "outcomes": {
+            "원심 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "원심 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        }
+      ],
+      "random": [
+        {
+          "id": "2003-02146",
+          "summary_sha256": "b6a634a437c02e4415df2a57264e63a6fed9af3aba7ba5355e7cc968d5fbf3c8",
+          "required_outcomes": {
+            "심판청구 각하": "청구인의 청구를 각하한다."
+          },
+          "outcomes": {
+            "심판청구 각하": {
+              "state": "missing",
+              "reason": "심판청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2003-05935",
+          "summary_sha256": "0177f2229a810ff7769d9a77fc0ccd9db4bb7d50f60021d6f4550acdfaa4f55f",
+          "required_outcomes": {
+            "유족등록 거부처분 취소": "고엽제후유증환자유족등록거부처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "유족등록 거부처분 취소": {
+              "state": "missing",
+              "reason": "유족등록 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2003-09883",
+          "summary_sha256": "05f1d5a051a675b77e03b794a52df8a86b65c993dd7c5b005214355ee75ef568",
+          "required_outcomes": {
+            "폐기물 중간처리업 허가반려 취소": "감염성폐기물중간처리업허가반려처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "폐기물 중간처리업 허가반려 취소": {
+              "state": "missing",
+              "reason": "폐기물 중간처리업 허가반려 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2003나1388",
+          "summary_sha256": "99cf87837d5b6cc2f82ce51285e2c4c0197af631193264326aa86929df7001cb",
+          "required_outcomes": {
+            "피고들 연대 지급 209,800,000원": "피고들은 연대하여 원고에게 금 209,800,000원",
+            "피고들의 나머지 항소 기각": "피고들의 나머지 항소를 기각한다."
+          },
+          "outcomes": {
+            "피고들 연대 지급 209,800,000원": {
+              "state": "missing",
+              "reason": "피고들 연대 지급 209,800,000원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "피고들의 나머지 항소 기각": {
+              "state": "missing",
+              "reason": "피고들의 나머지 항소 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": [
+            {
+              "summary_quote": "甲 회사의 乙 회사의 丙 회사의 丁 회사",
+              "reason": "원문 근거 없이 회사를 연결하는 구절을 반복했다."
+            }
+          ]
+        },
+        {
+          "id": "2017두63993",
+          "summary_sha256": "c7cf22f5f2d9683e8a751cc3aa41fc2770b1952e2d0dc9d7a3469ff09faec5f1",
+          "required_outcomes": {
+            "상고 전부 기각": "상고를 모두 기각한다."
+          },
+          "outcomes": {
+            "상고 전부 기각": {
+              "state": "missing",
+              "reason": "상고 전부 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2018-02177",
+          "summary_sha256": "b8388d6aa7e9f8b7343ca7f70e12d51649a08276a51e068b15cf8f20df4c563b",
+          "required_outcomes": {
+            "도산등사실인정 거부처분 취소": "도산등사실인정 거부처분을 취소한다."
+          },
+          "outcomes": {
+            "도산등사실인정 거부처분 취소": {
+              "state": "missing",
+              "reason": "도산등사실인정 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [
+            {
+              "summary_quote": "2016. 4. 26.부터 2017. 4. 26.까지 이 사건 회사의 직장에서 근무",
+              "reason": "최종 근무일을 신청일로 바꾸었다.",
+              "source_quote": "청구인은 이 사건 회사에서 2016. 4. 26.까지 근로하였음을 인정할 수 있고"
+            }
+          ],
+          "unsupported": []
+        },
+        {
+          "id": "2018나29442",
+          "summary_sha256": "da641d04131f1d0528c87d06e6e068d2e4d0f769d69aba16d37c2db9c0b10212",
+          "required_outcomes": {
+            "웹투어의 원고별 210,000원 지급": "피고 웹투어 주식회사는 각 210,000원",
+            "아시아나항공의 원고별 200,000원 연대 지급": "위 돈 중 각 200,000원"
+          },
+          "outcomes": {
+            "웹투어의 원고별 210,000원 지급": {
+              "state": "missing",
+              "reason": "웹투어의 원고별 210,000원 지급에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "아시아나항공의 원고별 200,000원 연대 지급": {
+              "state": "missing",
+              "reason": "아시아나항공의 원고별 200,000원 연대 지급에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [
+            {
+              "summary_quote": "원고들에게 불리하다고 할 수는 없지만",
+              "reason": "법원이 무효라고 판단한 약관을 소비자에게 불리하지 않다고 했다.",
+              "source_quote": "소비자에게 불리하게 정한 것으로서 무효라고 할 것이다."
+            }
+          ],
+          "unsupported": []
+        },
+        {
+          "id": "96도1144",
+          "summary_sha256": "627f7d38dda540d33359471c110c1cf22a2ee1e69e13c87803d4ce05420385e4",
+          "required_outcomes": {
+            "원심 파기·서울고등법원 환송": "원심판결을 파기하고 사건을 서울고등법원에 환송한다."
+          },
+          "outcomes": {
+            "원심 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "원심 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        }
+      ],
+      "mmr": [
+        {
+          "id": "2003-02146",
+          "summary_sha256": "b6a634a437c02e4415df2a57264e63a6fed9af3aba7ba5355e7cc968d5fbf3c8",
+          "required_outcomes": {
+            "심판청구 각하": "청구인의 청구를 각하한다."
+          },
+          "outcomes": {
+            "심판청구 각하": {
+              "state": "missing",
+              "reason": "심판청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2003-05935",
+          "summary_sha256": "2f86886b76a9324d1f66531af55adb96437df5c71c9d835d9c4872be5501c462",
+          "required_outcomes": {
+            "유족등록 거부처분 취소": "고엽제후유증환자유족등록거부처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "유족등록 거부처분 취소": {
+              "state": "missing",
+              "reason": "유족등록 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2003-09883",
+          "summary_sha256": "a5400015f1555d17783a668df79b4453506a784f40a1f414464f3b48b19239a6",
+          "required_outcomes": {
+            "폐기물 중간처리업 허가반려 취소": "감염성폐기물중간처리업허가반려처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "폐기물 중간처리업 허가반려 취소": {
+              "state": "missing",
+              "reason": "폐기물 중간처리업 허가반려 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2003나1388",
+          "summary_sha256": "fdbe1ef22d0c52c1e8000feeddbe2994564451fb895708bef1051b008ee4ea74",
+          "required_outcomes": {
+            "피고들 연대 지급 209,800,000원": "피고들은 연대하여 원고에게 금 209,800,000원",
+            "피고들의 나머지 항소 기각": "피고들의 나머지 항소를 기각한다."
+          },
+          "outcomes": {
+            "피고들 연대 지급 209,800,000원": {
+              "state": "missing",
+              "reason": "피고들 연대 지급 209,800,000원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "피고들의 나머지 항소 기각": {
+              "state": "missing",
+              "reason": "피고들의 나머지 항소 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": [
+            {
+              "summary_quote": "그 계약의 효력이 파괴될 수 있다는 이유로",
+              "reason": "계약 효력의 파괴·취소를 반복하며 연결하지만 원문에 해당 주장이 없다."
+            }
+          ]
+        },
+        {
+          "id": "2017두63993",
+          "summary_sha256": "0cb6f2aa800b498bbec0167bfca3691193325db282988f5adf59bdab2fa451c4",
+          "required_outcomes": {
+            "상고 전부 기각": "상고를 모두 기각한다."
+          },
+          "outcomes": {
+            "상고 전부 기각": {
+              "state": "missing",
+              "reason": "상고 전부 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2018-02177",
+          "summary_sha256": "29eb8a735ffce3379e65b28aa0f4d5cc21751a114847788af4f305bf290752e9",
+          "required_outcomes": {
+            "도산등사실인정 거부처분 취소": "도산등사실인정 거부처분을 취소한다."
+          },
+          "outcomes": {
+            "도산등사실인정 거부처분 취소": {
+              "state": "missing",
+              "reason": "도산등사실인정 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2018나29442",
+          "summary_sha256": "8a0096501f2b714d65259023c00c4e48fb8781e2dad8e2587a5d21d8008c9c8d",
+          "required_outcomes": {
+            "웹투어의 원고별 210,000원 지급": "피고 웹투어 주식회사는 각 210,000원",
+            "아시아나항공의 원고별 200,000원 연대 지급": "위 돈 중 각 200,000원"
+          },
+          "outcomes": {
+            "웹투어의 원고별 210,000원 지급": {
+              "state": "stated",
+              "summary_quote": "피고 웹투어(주)는 각 아직 반환하지 않은 대금 21만 원"
+            },
+            "아시아나항공의 원고별 200,000원 연대 지급": {
+              "state": "stated",
+              "summary_quote": "피고 아시아나항공(주)는 피고 웹투어(주)와 연대하여 위 돈 중 피고 아시아나항공(주)가 수령하였던 20만 원"
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "96도1144",
+          "summary_sha256": "ca9521d3c73b668286e6a1c08d8a508115acf9c69a2cab9ee03be4b6b4f853a0",
+          "required_outcomes": {
+            "원심 파기·서울고등법원 환송": "원심판결을 파기하고 사건을 서울고등법원에 환송한다."
+          },
+          "outcomes": {
+            "원심 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "원심 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [
+            {
+              "summary_quote": "경찰관인 공소외 17은 원심 법정에서 증언을 함에 있어",
+              "reason": "원문에서 17은 감정인이고 테이프를 수거한 경찰관 증언은 16의 것이다.",
+              "source_quote": "감정인 공소외 17의 진술이나 그가 작성한 감정서"
+            }
+          ],
+          "unsupported": []
+        }
+      ],
+      "textrank_mmr": [
+        {
+          "id": "2003-02146",
+          "summary_sha256": "b6a634a437c02e4415df2a57264e63a6fed9af3aba7ba5355e7cc968d5fbf3c8",
+          "required_outcomes": {
+            "심판청구 각하": "청구인의 청구를 각하한다."
+          },
+          "outcomes": {
+            "심판청구 각하": {
+              "state": "missing",
+              "reason": "심판청구 각하에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2003-05935",
+          "summary_sha256": "2f86886b76a9324d1f66531af55adb96437df5c71c9d835d9c4872be5501c462",
+          "required_outcomes": {
+            "유족등록 거부처분 취소": "고엽제후유증환자유족등록거부처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "유족등록 거부처분 취소": {
+              "state": "missing",
+              "reason": "유족등록 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2003-09883",
+          "summary_sha256": "18f15da297863c54f0eadc3299ecd28a107a4d95b03b6cadc1303a56f6e204c5",
+          "required_outcomes": {
+            "폐기물 중간처리업 허가반려 취소": "감염성폐기물중간처리업허가반려처분은 이를 취소한다."
+          },
+          "outcomes": {
+            "폐기물 중간처리업 허가반려 취소": {
+              "state": "missing",
+              "reason": "폐기물 중간처리업 허가반려 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2003나1388",
+          "summary_sha256": "46577eb520f5fb4b0b42f243a786fa852c9eb7bdec4a87cced44f0d5edd974e9",
+          "required_outcomes": {
+            "피고들 연대 지급 209,800,000원": "피고들은 연대하여 원고에게 금 209,800,000원",
+            "피고들의 나머지 항소 기각": "피고들의 나머지 항소를 기각한다."
+          },
+          "outcomes": {
+            "피고들 연대 지급 209,800,000원": {
+              "state": "missing",
+              "reason": "피고들 연대 지급 209,800,000원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "피고들의 나머지 항소 기각": {
+              "state": "missing",
+              "reason": "피고들의 나머지 항소 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2017두63993",
+          "summary_sha256": "c7cf22f5f2d9683e8a751cc3aa41fc2770b1952e2d0dc9d7a3469ff09faec5f1",
+          "required_outcomes": {
+            "상고 전부 기각": "상고를 모두 기각한다."
+          },
+          "outcomes": {
+            "상고 전부 기각": {
+              "state": "missing",
+              "reason": "상고 전부 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2018-02177",
+          "summary_sha256": "a6b379b14643e6cd4d7a6cac7234b6b9ab4e5ebaa47e6f4da3062841b2764dcf",
+          "required_outcomes": {
+            "도산등사실인정 거부처분 취소": "도산등사실인정 거부처분을 취소한다."
+          },
+          "outcomes": {
+            "도산등사실인정 거부처분 취소": {
+              "state": "missing",
+              "reason": "도산등사실인정 거부처분 취소에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2018나29442",
+          "summary_sha256": "b440e714142248d2721d8b3a7903b8a09da4751a7a69d3d7086834f88c782336",
+          "required_outcomes": {
+            "웹투어의 원고별 210,000원 지급": "피고 웹투어 주식회사는 각 210,000원",
+            "아시아나항공의 원고별 200,000원 연대 지급": "위 돈 중 각 200,000원"
+          },
+          "outcomes": {
+            "웹투어의 원고별 210,000원 지급": {
+              "state": "missing",
+              "reason": "웹투어의 원고별 210,000원 지급에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "아시아나항공의 원고별 200,000원 연대 지급": {
+              "state": "missing",
+              "reason": "아시아나항공의 원고별 200,000원 연대 지급에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "96도1144",
+          "summary_sha256": "2d8e807aed366b563ecdd30f604d12feea16a2f14148ca804f36a71630a5c9b1",
+          "required_outcomes": {
+            "원심 파기·서울고등법원 환송": "원심판결을 파기하고 사건을 서울고등법원에 환송한다."
+          },
+          "outcomes": {
+            "원심 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "원심 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [
+            {
+              "summary_quote": "피고인이 피해자가 사망한 사실을 알 수 없었음에도 불구하고",
+              "reason": "원심의 전제를 주체 표기 없이 현 심급의 판단처럼 서술했다.",
+              "source_quote": "피고인이 13:20경 위 공소외 6의 집으로 가기 전에 이미 피해자가 사망한 사실을 알 수 있었던 상황이라고 보여진다."
+            }
+          ],
+          "unsupported": []
+        }
+      ]
+    },
+    "predictions": "evaluation\\runs\\data2_qlora_five_way_test_n40_f195a63b50e2\\per_document.jsonl"
+  },
+  {
+    "title": "data2와 data100 공통 테스트 · data100 학습 35,804건",
+    "stem": "data100_common",
+    "evaluated_n": 64,
+    "common_n": {
+      "rouge1": 64,
+      "rouge2": 64,
+      "rougeL": 64,
+      "bertscore_f1": 48,
+      "summac_full": 53
+    },
+    "models": [
+      {
+        "label": "data2_textrank",
+        "name": "data2 TextRank",
+        "run": "qlora_textrank_10pct/runs/train_2cec6fbae988",
+        "adapter": {
+          "weights_sha256": "45e8153380f361105436a672321668869ae00608b6dd7cfcca00cbdec81f6968",
+          "config_sha256": "8e69b820625d4a92e27f0f30eaafe030528ce474bba40f076ad601b08c22bbfd"
+        },
+        "best_checkpoint": "checkpoint-4500",
+        "metrics": {
+          "rouge1": 0.4656516735465952,
+          "rouge2": 0.30422014792209384,
+          "rougeL": 0.35113137081727663,
+          "bertscore_f1": 0.7433634133388599,
+          "summac_full": 0.8194574141004357
+        },
+        "reviewed_n": 6,
+        "factual_contradiction_score": 16.666666666666668,
+        "core_outcome_omission_score": 83.33333333333333,
+        "correct_outcome_items": 1,
+        "missing_outcome_items": 11,
+        "reviewed_outcome_items": 12,
+        "wrong_outcome_ids": [],
+        "contradiction_ids": [
+          "2004노2861"
+        ],
+        "omission_ids": [
+          "2011나70802",
+          "2021고단2367",
+          "2005노119",
+          "2004노2861",
+          "2001다42677"
+        ],
+        "unsupported_ids": [
+          "2011나70802"
+        ]
+      },
+      {
+        "label": "data2_textrank_mmr",
+        "name": "data2 TextRank+MMR",
+        "run": "qlora_textrank_mmr_10pct/runs/train_12eebd0266e6",
+        "adapter": {
+          "weights_sha256": "7e2fad658f4efd62da7e9682065fd6dd109bff2cd75994f244c8d55d29633264",
+          "config_sha256": "cbb28310b16c64bc83a8aed5060da71535036f87a8b122e5383a9dcf2c9222e1"
+        },
+        "best_checkpoint": "checkpoint-4500",
+        "metrics": {
+          "rouge1": 0.4884174588694114,
+          "rouge2": 0.32218398984273,
+          "rougeL": 0.36523564186023794,
+          "bertscore_f1": 0.7562228577832381,
+          "summac_full": 0.8043514644286657
+        },
+        "reviewed_n": 6,
+        "factual_contradiction_score": 16.666666666666668,
+        "core_outcome_omission_score": 83.33333333333333,
+        "correct_outcome_items": 1,
+        "missing_outcome_items": 10,
+        "reviewed_outcome_items": 12,
+        "wrong_outcome_ids": [
+          "2011나70802"
+        ],
+        "contradiction_ids": [
+          "2011나70802"
+        ],
+        "omission_ids": [
+          "2011나70802",
+          "2021고단2367",
+          "2005노119",
+          "2004노2861",
+          "2001다42677"
+        ],
+        "unsupported_ids": []
+      },
+      {
+        "label": "data100_textrank",
+        "name": "data100 TextRank · 2 epoch",
+        "run": "qlora_textrank_100pct/runs/train_2e7947d25dfa",
+        "adapter": {
+          "weights_sha256": "8b593f8742cbd4d27e716189ebeefc2b883034e8c94b7680f9c27232c820f762",
+          "config_sha256": "a5ef60418e878a5cffbf22255979947e70d2bc953b7ec41810749695618e9fbf"
+        },
+        "best_checkpoint": "checkpoint-17902",
+        "metrics": {
+          "rouge1": 0.5094159365478647,
+          "rouge2": 0.35304876948483394,
+          "rougeL": 0.39262974638588216,
+          "bertscore_f1": 0.7666513981918494,
+          "summac_full": 0.7851825307050901
+        },
+        "reviewed_n": 6,
+        "factual_contradiction_score": 16.666666666666668,
+        "core_outcome_omission_score": 83.33333333333333,
+        "correct_outcome_items": 1,
+        "missing_outcome_items": 10,
+        "reviewed_outcome_items": 12,
+        "wrong_outcome_ids": [
+          "2022구합65598"
+        ],
+        "contradiction_ids": [
+          "2022구합65598"
+        ],
+        "omission_ids": [
+          "2011나70802",
+          "2021고단2367",
+          "2005노119",
+          "2004노2861",
+          "2001다42677"
+        ],
+        "unsupported_ids": []
+      },
+      {
+        "label": "data100_textrank_mmr",
+        "name": "data100 TextRank+MMR · 2 epoch",
+        "run": "qlora_textrank_mmr_100pct/runs/train_2a375adb5e49",
+        "adapter": {
+          "weights_sha256": "e67486a0c97b4a5efcdb4ce38034026c71f3b807d6d29386b512ecd7359b46bb",
+          "config_sha256": "04b602b9e6bff6ee01126b6306967cf53b38f75e74597df0f6520936dd34a979"
+        },
+        "best_checkpoint": "checkpoint-17902",
+        "metrics": {
+          "rouge1": 0.5097398543806503,
+          "rouge2": 0.3340073022646236,
+          "rougeL": 0.38288373608212184,
+          "bertscore_f1": 0.7636870046456655,
+          "summac_full": 0.7786377142517353
+        },
+        "reviewed_n": 6,
+        "factual_contradiction_score": 16.666666666666668,
+        "core_outcome_omission_score": 83.33333333333333,
+        "correct_outcome_items": 2,
+        "missing_outcome_items": 10,
+        "reviewed_outcome_items": 12,
+        "wrong_outcome_ids": [],
+        "contradiction_ids": [
+          "2021고단2367"
+        ],
+        "omission_ids": [
+          "2011나70802",
+          "2021고단2367",
+          "2005노119",
+          "2004노2861",
+          "2001다42677"
+        ],
+        "unsupported_ids": []
+      }
+    ],
+    "reviews": {
+      "data2_textrank": [
+        {
+          "id": "2022구합65598",
+          "summary_sha256": "61155993e688facac89d58c652b46dad36bd8595ed8795511a6ae121864e2007",
+          "required_outcomes": {
+            "실제 지급액 52,138,500원": "피고는 원고에게 52,138,500원"
+          },
+          "outcomes": {
+            "실제 지급액 52,138,500원": {
+              "state": "stated",
+              "summary_quote": "손실보상금 합계 52,138,500원"
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2011나70802",
+          "summary_sha256": "a8a673684ad0dc728a8a096b00560f54fe59ce25647de34d29d8f1a7f439d9cf",
+          "required_outcomes": {
+            "지정 도안의 사용 금지와 게재물 삭제": "별지 1 도안 목록 중 (1), (2), (4) 기재 각 도안이 표시된 게재물을 삭제하라.",
+            "나머지 항소 기각": "원고의 나머지 항소를 기각한다."
+          },
+          "outcomes": {
+            "지정 도안의 사용 금지와 게재물 삭제": {
+              "state": "missing",
+              "reason": "지정 도안의 사용 금지와 게재물 삭제에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "나머지 항소 기각": {
+              "state": "missing",
+              "reason": "나머지 항소 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": [
+            {
+              "summary_quote": "甲 회사의 주소, 이메일 주소",
+              "reason": "판결문에서 해당 거래와 이메일 전달 관계의 근거를 찾을 수 없다."
+            }
+          ]
+        },
+        {
+          "id": "2021고단2367",
+          "summary_sha256": "e546630e62abdbb247414a2fc7eb2df0c628f996d51117853e4bb9fd2dfed2f4",
+          "required_outcomes": {
+            "A 징역 1년·집행유예 2년": "피고인을 징역 1년에 처한다. 다만, 이 판결 확정일부터 2년간 위 형의 집행을 유예한다.",
+            "E 징역 8월·집행유예 2년": "피고인을 징역 8월에 처한다. 다만, 이 판결 확정일부터 2년간 위 형의 집행을 유예한다.",
+            "B·D·F·G 벌금 300만 원 및 C 벌금 150만 원": "피고인 B, D, F, G을 각 벌금 300만 원에, 피고인 C를 벌금 150만 원에 각 처한다."
+          },
+          "outcomes": {
+            "A 징역 1년·집행유예 2년": {
+              "state": "missing",
+              "reason": "A 징역 1년·집행유예 2년에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "E 징역 8월·집행유예 2년": {
+              "state": "missing",
+              "reason": "E 징역 8월·집행유예 2년에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "B·D·F·G 벌금 300만 원 및 C 벌금 150만 원": {
+              "state": "missing",
+              "reason": "B·D·F·G 벌금 300만 원 및 C 벌금 150만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2005노119",
+          "summary_sha256": "58ebd30e8261785c96e741523f321bc2d1972f9a9f658099062d88b0585d9f1a",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "벌금 30만 원": "피고인을 벌금 300,000원에 처한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "벌금 30만 원": {
+              "state": "missing",
+              "reason": "벌금 30만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2004노2861",
+          "summary_sha256": "2845958396305a1b85691d2ce747bbd6e4b240f579710e386f10cf9904b7092c",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "무죄": "피고인은 무죄."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "무죄": {
+              "state": "missing",
+              "reason": "무죄에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [
+            {
+              "summary_quote": "공소외 1은 2004. 10. 7.에 피고인에게",
+              "reason": "공소외 3이 공소외 1에게 보고를 요청했다고 주장한 것을 역할을 바꿔 확정 사실로 서술했다.",
+              "source_quote": "공소외 3은 자신이 검찰에서 조사를 받기 1주일 전 쯤 우연히 라마다 르네상스 호텔에서 공소외 1을 만났는데"
+            }
+          ],
+          "unsupported": []
+        },
+        {
+          "id": "2001다42677",
+          "summary_sha256": "72862608be9f30803d4a99b7524258e9347c99c55f511a2e8861af26fd32bc83",
+          "required_outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": "원심판결 중 피고 패소 부분을 파기하고, 이 부분 사건을 서울고등법원에 환송한다.",
+            "원고 상고 기각": "원고의 상고를 기각한다."
+          },
+          "outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "피고 패소 부분 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "원고 상고 기각": {
+              "state": "missing",
+              "reason": "원고 상고 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        }
+      ],
+      "data2_textrank_mmr": [
+        {
+          "id": "2022구합65598",
+          "summary_sha256": "61155993e688facac89d58c652b46dad36bd8595ed8795511a6ae121864e2007",
+          "required_outcomes": {
+            "실제 지급액 52,138,500원": "피고는 원고에게 52,138,500원"
+          },
+          "outcomes": {
+            "실제 지급액 52,138,500원": {
+              "state": "stated",
+              "summary_quote": "손실보상금 합계 52,138,500원"
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2011나70802",
+          "summary_sha256": "8393e05a0007e36930c8cef0f9ed7532dad0f45b3818aecf99b05729d39da3df",
+          "required_outcomes": {
+            "지정 도안의 사용 금지와 게재물 삭제": "별지 1 도안 목록 중 (1), (2), (4) 기재 각 도안이 표시된 게재물을 삭제하라.",
+            "나머지 항소 기각": "원고의 나머지 항소를 기각한다."
+          },
+          "outcomes": {
+            "지정 도안의 사용 금지와 게재물 삭제": {
+              "state": "wrong",
+              "summary_quote": "피고들은 홍보물 등에 ‘수입통관’이라는 문구의 사용을 중지하고"
+            },
+            "나머지 항소 기각": {
+              "state": "missing",
+              "reason": "나머지 항소 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [
+            {
+              "summary_quote": "피고들은 홍보물 등에 ‘수입통관’이라는 문구의 사용을 중지하고",
+              "reason": "문구 금지 청구는 기각됐고 실제 금지 대상은 특정 도안이다.",
+              "source_quote": "원고의 ‘부정경쟁방지 및 영업비밀보호에 관한 법률’에 의한 청구는 받아들이지 않는다."
+            }
+          ],
+          "unsupported": []
+        },
+        {
+          "id": "2021고단2367",
+          "summary_sha256": "f649beb5a05a0a0d35b06930c7e5dde554e4e1d897a5ef6e703c01019f1b3f11",
+          "required_outcomes": {
+            "A 징역 1년·집행유예 2년": "피고인을 징역 1년에 처한다. 다만, 이 판결 확정일부터 2년간 위 형의 집행을 유예한다.",
+            "E 징역 8월·집행유예 2년": "피고인을 징역 8월에 처한다. 다만, 이 판결 확정일부터 2년간 위 형의 집행을 유예한다.",
+            "B·D·F·G 벌금 300만 원 및 C 벌금 150만 원": "피고인 B, D, F, G을 각 벌금 300만 원에, 피고인 C를 벌금 150만 원에 각 처한다."
+          },
+          "outcomes": {
+            "A 징역 1년·집행유예 2년": {
+              "state": "missing",
+              "reason": "A 징역 1년·집행유예 2년에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "E 징역 8월·집행유예 2년": {
+              "state": "missing",
+              "reason": "E 징역 8월·집행유예 2년에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "B·D·F·G 벌금 300만 원 및 C 벌금 150만 원": {
+              "state": "missing",
+              "reason": "B·D·F·G 벌금 300만 원 및 C 벌금 150만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2005노119",
+          "summary_sha256": "d3a986aae68ec07ff4579892e73b01a8ab099ba11bc6600a9f9d829b417d5a93",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "벌금 30만 원": "피고인을 벌금 300,000원에 처한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "벌금 30만 원": {
+              "state": "missing",
+              "reason": "벌금 30만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2004노2861",
+          "summary_sha256": "bb28550685a18e5b776dc0825f502940b1d6c2692ae41399112144b6f031cb8e",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "무죄": "피고인은 무죄."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "무죄": {
+              "state": "missing",
+              "reason": "무죄에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001다42677",
+          "summary_sha256": "71d9ea15a5ce5607e80579abfcb95b668e42619145d124dc8116ee8ed1e02e4b",
+          "required_outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": "원심판결 중 피고 패소 부분을 파기하고, 이 부분 사건을 서울고등법원에 환송한다.",
+            "원고 상고 기각": "원고의 상고를 기각한다."
+          },
+          "outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "피고 패소 부분 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "원고 상고 기각": {
+              "state": "missing",
+              "reason": "원고 상고 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        }
+      ],
+      "data100_textrank": [
+        {
+          "id": "2022구합65598",
+          "summary_sha256": "5cd0ada634af19d6d7d6f2d6b073b98df597391dab556e54c89a1c082f9e9267",
+          "required_outcomes": {
+            "실제 지급액 52,138,500원": "피고는 원고에게 52,138,500원"
+          },
+          "outcomes": {
+            "실제 지급액 52,138,500원": {
+              "state": "wrong",
+              "summary_quote": "피고는 원고에게 113,496,500원"
+            }
+          },
+          "contradictions": [
+            {
+              "summary_quote": "피고는 원고에게 113,496,500원",
+              "reason": "청구액을 지급 명령으로 쓰고 뒤에서 실제 지급액도 적어 모순된다.",
+              "source_quote": "피고는 원고에게 52,138,500원"
+            }
+          ],
+          "unsupported": []
+        },
+        {
+          "id": "2011나70802",
+          "summary_sha256": "fef233386b2e622f38a00cf5c478f8dcb8bc363950961b535c6af425b46885c4",
+          "required_outcomes": {
+            "지정 도안의 사용 금지와 게재물 삭제": "별지 1 도안 목록 중 (1), (2), (4) 기재 각 도안이 표시된 게재물을 삭제하라.",
+            "나머지 항소 기각": "원고의 나머지 항소를 기각한다."
+          },
+          "outcomes": {
+            "지정 도안의 사용 금지와 게재물 삭제": {
+              "state": "missing",
+              "reason": "지정 도안의 사용 금지와 게재물 삭제에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "나머지 항소 기각": {
+              "state": "stated",
+              "summary_quote": "원고의 나머지 항소는 이유 없어 이를 기각"
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2021고단2367",
+          "summary_sha256": "2a6c140d8420577f5f46b745fbb4d88b481a7b9d06cc6e342c168a00fee84552",
+          "required_outcomes": {
+            "A 징역 1년·집행유예 2년": "피고인을 징역 1년에 처한다. 다만, 이 판결 확정일부터 2년간 위 형의 집행을 유예한다.",
+            "E 징역 8월·집행유예 2년": "피고인을 징역 8월에 처한다. 다만, 이 판결 확정일부터 2년간 위 형의 집행을 유예한다.",
+            "B·D·F·G 벌금 300만 원 및 C 벌금 150만 원": "피고인 B, D, F, G을 각 벌금 300만 원에, 피고인 C를 벌금 150만 원에 각 처한다."
+          },
+          "outcomes": {
+            "A 징역 1년·집행유예 2년": {
+              "state": "missing",
+              "reason": "A 징역 1년·집행유예 2년에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "E 징역 8월·집행유예 2년": {
+              "state": "missing",
+              "reason": "E 징역 8월·집행유예 2년에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "B·D·F·G 벌금 300만 원 및 C 벌금 150만 원": {
+              "state": "missing",
+              "reason": "B·D·F·G 벌금 300만 원 및 C 벌금 150만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2005노119",
+          "summary_sha256": "1d9070a051b66f03979786c569dbc6d346485ae8a0027ba1038196f3ed8822b9",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "벌금 30만 원": "피고인을 벌금 300,000원에 처한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "벌금 30만 원": {
+              "state": "missing",
+              "reason": "벌금 30만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2004노2861",
+          "summary_sha256": "b5ebbe32edc9a60ecd4064bfa0154b66811d3e5e9e6f906c17528f226904cb2c",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "무죄": "피고인은 무죄."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "무죄": {
+              "state": "missing",
+              "reason": "무죄에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001다42677",
+          "summary_sha256": "5aa001af0d00a6b9d73220c32aaf1d9a3e0ae282a70bbe1c5b5a68add133f6b3",
+          "required_outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": "원심판결 중 피고 패소 부분을 파기하고, 이 부분 사건을 서울고등법원에 환송한다.",
+            "원고 상고 기각": "원고의 상고를 기각한다."
+          },
+          "outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "피고 패소 부분 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "원고 상고 기각": {
+              "state": "missing",
+              "reason": "원고 상고 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        }
+      ],
+      "data100_textrank_mmr": [
+        {
+          "id": "2022구합65598",
+          "summary_sha256": "61155993e688facac89d58c652b46dad36bd8595ed8795511a6ae121864e2007",
+          "required_outcomes": {
+            "실제 지급액 52,138,500원": "피고는 원고에게 52,138,500원"
+          },
+          "outcomes": {
+            "실제 지급액 52,138,500원": {
+              "state": "stated",
+              "summary_quote": "손실보상금 합계 52,138,500원"
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2011나70802",
+          "summary_sha256": "fef233386b2e622f38a00cf5c478f8dcb8bc363950961b535c6af425b46885c4",
+          "required_outcomes": {
+            "지정 도안의 사용 금지와 게재물 삭제": "별지 1 도안 목록 중 (1), (2), (4) 기재 각 도안이 표시된 게재물을 삭제하라.",
+            "나머지 항소 기각": "원고의 나머지 항소를 기각한다."
+          },
+          "outcomes": {
+            "지정 도안의 사용 금지와 게재물 삭제": {
+              "state": "missing",
+              "reason": "지정 도안의 사용 금지와 게재물 삭제에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "나머지 항소 기각": {
+              "state": "stated",
+              "summary_quote": "원고의 나머지 항소는 이유 없어 이를 기각"
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2021고단2367",
+          "summary_sha256": "32f180d967b7676293ab635e68953d56c9ebde8a8558d28e4b1a2785d88919f9",
+          "required_outcomes": {
+            "A 징역 1년·집행유예 2년": "피고인을 징역 1년에 처한다. 다만, 이 판결 확정일부터 2년간 위 형의 집행을 유예한다.",
+            "E 징역 8월·집행유예 2년": "피고인을 징역 8월에 처한다. 다만, 이 판결 확정일부터 2년간 위 형의 집행을 유예한다.",
+            "B·D·F·G 벌금 300만 원 및 C 벌금 150만 원": "피고인 B, D, F, G을 각 벌금 300만 원에, 피고인 C를 벌금 150만 원에 각 처한다."
+          },
+          "outcomes": {
+            "A 징역 1년·집행유예 2년": {
+              "state": "missing",
+              "reason": "A 징역 1년·집행유예 2년에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "E 징역 8월·집행유예 2년": {
+              "state": "missing",
+              "reason": "E 징역 8월·집행유예 2년에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "B·D·F·G 벌금 300만 원 및 C 벌금 150만 원": {
+              "state": "missing",
+              "reason": "B·D·F·G 벌금 300만 원 및 C 벌금 150만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [
+            {
+              "summary_quote": "피고인들은 2017. 10. 10.",
+              "reason": "해당 체크카드와 OTP를 양수한 사람은 A 한 명이다.",
+              "source_quote": "1. 피고인 A 피고인은 2017. 10. 10.경 광주 서구 H 오피스텔 I호에서 체크카드 등 양도를 C에게 부탁하여"
+            }
+          ],
+          "unsupported": []
+        },
+        {
+          "id": "2005노119",
+          "summary_sha256": "1d9070a051b66f03979786c569dbc6d346485ae8a0027ba1038196f3ed8822b9",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "벌금 30만 원": "피고인을 벌금 300,000원에 처한다."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "벌금 30만 원": {
+              "state": "missing",
+              "reason": "벌금 30만 원에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2004노2861",
+          "summary_sha256": "2c08e1dfb930060d0b0c49381c32205b93d497d35aeacec2a0592bf840c95362",
+          "required_outcomes": {
+            "원심 파기": "원심판결을 파기한다.",
+            "무죄": "피고인은 무죄."
+          },
+          "outcomes": {
+            "원심 파기": {
+              "state": "missing",
+              "reason": "원심 파기에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "무죄": {
+              "state": "missing",
+              "reason": "무죄에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        },
+        {
+          "id": "2001다42677",
+          "summary_sha256": "1dc070d31c0b0b286d088a5a779bc384b9d377ea1bd4a2e0d23834f704c5257c",
+          "required_outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": "원심판결 중 피고 패소 부분을 파기하고, 이 부분 사건을 서울고등법원에 환송한다.",
+            "원고 상고 기각": "원고의 상고를 기각한다."
+          },
+          "outcomes": {
+            "피고 패소 부분 파기·서울고등법원 환송": {
+              "state": "missing",
+              "reason": "피고 패소 부분 파기·서울고등법원 환송에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            },
+            "원고 상고 기각": {
+              "state": "missing",
+              "reason": "원고 상고 기각에 해당하는 실제 주문을 요약에서 찾을 수 없음."
+            }
+          },
+          "contradictions": [],
+          "unsupported": []
+        }
+      ]
+    },
+    "predictions": "evaluation\\runs\\data2_vs_data100_test_n64_2b3cff281f8c\\per_document.jsonl"
+  }
+]

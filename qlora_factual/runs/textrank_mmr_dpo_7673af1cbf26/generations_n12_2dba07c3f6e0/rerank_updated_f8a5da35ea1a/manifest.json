@@ -1,0 +1,49 @@
+{
+  "adapter": {
+    "path": "C:\\Users\\K\\Desktop\\nlp_pro\\qlora_factual\\runs\\textrank_mmr_dpo_7673af1cbf26\\adapter",
+    "config_sha256": "8bf0d788b4c42ee3fd48dc4e59363ccf9cabfd369590cadba8266bf428e5f27d",
+    "weights_sha256": "81d9c041ecdff5568128fde6fa06662ac8dde46a86f1795d96a5ea23a0d4e597"
+  },
+  "evaluation_sha256": "da986d63c9e6fd7e7a6cce6f99b71378b5c25f1b66e20e5ec024d8c8e787877c",
+  "greedy_sha256": "4d96067609e1f00bb7122ac8a3066f3740ea674726b2ed1e283418b0dc8d3ae1",
+  "case_ids": [
+    "2015후161",
+    "2014두14297",
+    "94고단1762",
+    "93추83",
+    "2001나3848",
+    "90누5030",
+    "2008가합2162",
+    "2001다79457",
+    "2018드단206871",
+    "87도2078",
+    "98도295",
+    "94므1072"
+  ],
+  "output_tokens": 800,
+  "beams": 4,
+  "samples": 4,
+  "temperature": 0.7,
+  "top_p": 0.9,
+  "no_repeat_ngram": 6,
+  "seed": 20261204,
+  "weights": {
+    "entail": 0.5,
+    "support": 0.5,
+    "contra": 0.5,
+    "items": 0.5,
+    "negation": 0.5,
+    "attribution": 0.3,
+    "cutoff": 1.0,
+    "repetition": 0.5,
+    "short": 0.3
+  },
+  "repetition_limit": 0.3,
+  "short_ratio": 0.5,
+  "copy_coverage": 0.5,
+  "scoring": {
+    "weights_sha256": "c7ff327f56073d8d7d94a24c39dfee339c6289ec1276fbf0fdb9458f4d96c88a",
+    "summac_device": "cuda",
+    "summac_batch_size": 32
+  }
+}

@@ -10,8 +10,9 @@ import time
 
 import summac_ko
 from base_qwen import (HERE, PROJECT, VARIANTS, greedy_config, load_pairs, prompt_for_budget,
-                       recover_predictions, score, semantic_model, shared, summarize)
+                       recover_predictions, score, semantic_model, shared, summarize, textrank)
 from evaluate_model import adapter_path
+from order_display import archived_orders, read_selected, render_panel
 from qlora_pre_textrank.prepare import write_text
 
 
@@ -195,6 +196,10 @@ def main():
         records = score(pairs, prompts, predictions, bert_path, summac=summac)
         write_text(out / "per_document.jsonl",
                    "".join(json.dumps(row, ensure_ascii=False, allow_nan=False) + "\n" for row in records))
+        displayed = {row["id"]: {label: row[label]["summary"] for label in VARIANTS} for row in records}
+        sources = read_selected(textrank.DATA / "test.jsonl", displayed.keys())
+        orders = archived_orders({"comparison": sources})["comparison"]
+        write_text(out / "summaries.md", render_panel("QLoRA 판결문 요약 비교", displayed, orders))
         summary = summarize(records)
         summary["training"] = {
             label: {key: details[3][key] for key in

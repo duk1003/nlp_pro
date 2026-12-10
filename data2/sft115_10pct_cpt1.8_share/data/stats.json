@@ -1,0 +1,198 @@
+{
+  "src_token_source": "estimate:1.8cpt",
+  "qwen_token_source": "estimate:1.45cpt",
+  "budget": 1022,
+  "load_Validation": {
+    "source": 6651,
+    "label": 6650,
+    "dup_source": 0,
+    "dup_label": 1,
+    "label_without_source": 11,
+    "source_without_label": 12
+  },
+  "load_Training": {
+    "source": 53204,
+    "label": 53204,
+    "dup_source": 5,
+    "dup_label": 5,
+    "label_without_source": 72,
+    "source_without_label": 72
+  },
+  "train_drop": {
+    "exact_dup": 349,
+    "test_overlap": 25
+  },
+  "test": {
+    "n": 664,
+    "skipped_empty": 0,
+    "kind": {
+      "심결례": 186,
+      "판례": 478
+    },
+    "category": {
+      "행정": 214,
+      "근로자": 30,
+      "민사": 170,
+      "형사A(생활형)": 60,
+      "형사B(일반형)": 68,
+      "금융조세": 30,
+      "개인정보/ICT": 20,
+      "특허/저작권": 30,
+      "가사": 21,
+      "기업": 21
+    },
+    "trimmed": 436,
+    "full_tokens": {
+      "n": 664,
+      "median": 1400,
+      "p90": 4379,
+      "p99": 14135,
+      "max": 128374
+    },
+    "src_tokens": {
+      "n": 664,
+      "median": 997,
+      "p90": 1019,
+      "p99": 1022,
+      "max": 1022
+    },
+    "sentences": {
+      "n": 664,
+      "median": 15,
+      "p90": 45,
+      "p99": 169,
+      "max": 1609
+    },
+    "kept_ratio_trimmed": {
+      "n": 436,
+      "median": 0.481,
+      "p90": 0.822,
+      "p99": 0.953,
+      "max": 0.982
+    },
+    "sft_tokens": {
+      "n": 664,
+      "median": 1577,
+      "p90": 1850,
+      "p99": 2000,
+      "max": 2049
+    },
+    "over_max_seq": 0
+  },
+  "dev_dropped_same_tgt_as_test": 0,
+  "dev": {
+    "n": 528,
+    "skipped_empty": 0,
+    "kind": {
+      "심결례": 130,
+      "판례": 398
+    },
+    "category": {
+      "행정": 169,
+      "개인정보/ICT": 17,
+      "근로자": 23,
+      "형사B(일반형)": 53,
+      "민사": 141,
+      "형사A(생활형)": 44,
+      "특허/저작권": 23,
+      "기업": 17,
+      "가사": 19,
+      "금융조세": 22
+    },
+    "trimmed": 376,
+    "full_tokens": {
+      "n": 528,
+      "median": 1494,
+      "p90": 3769,
+      "p99": 8515,
+      "max": 31118
+    },
+    "src_tokens": {
+      "n": 528,
+      "median": 1000,
+      "p90": 1020,
+      "p99": 1022,
+      "max": 1022
+    },
+    "sentences": {
+      "n": 528,
+      "median": 15,
+      "p90": 39,
+      "p99": 102,
+      "max": 483
+    },
+    "kept_ratio_trimmed": {
+      "n": 376,
+      "median": 0.528,
+      "p90": 0.821,
+      "p99": 0.949,
+      "max": 0.963
+    },
+    "sft_tokens": {
+      "n": 528,
+      "median": 1603,
+      "p90": 1868,
+      "p99": 2025,
+      "max": 2048
+    },
+    "over_max_seq": 0
+  },
+  "train_dropped_same_tgt_as_test": 6,
+  "train": {
+    "n": 4742,
+    "skipped_empty": 0,
+    "kind": {
+      "심결례": 1154,
+      "판례": 3588
+    },
+    "category": {
+      "행정": 1499,
+      "근로자": 218,
+      "개인정보/ICT": 138,
+      "민사": 1220,
+      "기업": 152,
+      "금융조세": 220,
+      "형사A(생활형)": 436,
+      "형사B(일반형)": 495,
+      "가사": 146,
+      "특허/저작권": 218
+    },
+    "trimmed": 3172,
+    "full_tokens": {
+      "n": 4742,
+      "median": 1354,
+      "p90": 3405,
+      "p99": 8358,
+      "max": 66073
+    },
+    "src_tokens": {
+      "n": 4742,
+      "median": 993,
+      "p90": 1019,
+      "p99": 1022,
+      "max": 1022
+    },
+    "sentences": {
+      "n": 4742,
+      "median": 14,
+      "p90": 35,
+      "p99": 90,
+      "max": 992
+    },
+    "kept_ratio_trimmed": {
+      "n": 3172,
+      "median": 0.537,
+      "p90": 0.831,
+      "p99": 0.944,
+      "max": 0.994
+    },
+    "sft_tokens": {
+      "n": 4742,
+      "median": 1575,
+      "p90": 1822,
+      "p99": 2016,
+      "max": 2062
+    },
+    "over_max_seq": 0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "train_metrics": {
+    "train_runtime": 1862.1806,
+    "train_samples_per_second": 0.765,
+    "train_steps_per_second": 0.191,
+    "total_flos": 6656083852124160.0,
+    "train_loss": 0.30819078681341716,
+    "epoch": 1.0
+  },
+  "optimizer_steps": 356,
+  "best_checkpoint": "C:\\Users\\K\\Desktop\\nlp_pro\\qlora_pre_textrank\\runs\\train_411b88d4f2a5\\checkpoints\\checkpoint-350",
+  "best_dev_loss": 0.2805209457874298,
+  "trainable_parameters": 8798208,
+  "training_seconds_this_session": 1862.3030033000396,
+  "peak_allocated_mib": 6698.2685546875,
+  "test_used": false,
+  "adapter_sha256": "88e33530210841ea37022b6b6b88a85e6fd4d26c090582d178dc6077cefbc743"
+}

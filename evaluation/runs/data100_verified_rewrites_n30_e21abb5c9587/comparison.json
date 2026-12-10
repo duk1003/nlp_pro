@@ -1,0 +1,22 @@
+{
+  "random": {
+    "judgments": 12,
+    "summaries": 24,
+    "flagged_claims": 0,
+    "edited_summaries": 0,
+    "model_edits": 0,
+    "exact_attribution_edits": 0,
+    "remaining_rule_findings": 0,
+    "needs_review_n": 0
+  },
+  "regression": {
+    "judgments": 3,
+    "summaries": 6,
+    "flagged_claims": 5,
+    "edited_summaries": 5,
+    "model_edits": 1,
+    "exact_attribution_edits": 4,
+    "remaining_rule_findings": 0,
+    "needs_review_n": 0
+  }
+}

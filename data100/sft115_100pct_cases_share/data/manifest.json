@@ -1,0 +1,21 @@
+{
+  "source": "data100/3.개방데이터/1.데이터",
+  "textrank": false,
+  "length_filter_applied": false,
+  "dataset_variant": "court_judgments_full_source",
+  "seed": 42,
+  "splits": {
+    "train": {
+      "n": 35804,
+      "sha256": "8776427d91dcce2f7a030f3f739517955f68d3fb71699f57dcc33552e654121f"
+    },
+    "dev": {
+      "n": 3981,
+      "sha256": "5ff30bbe138dff597b6d52045ae0f5bd24dd6eabe2ab06ebfbf84e46fd4f0fd6"
+    },
+    "test": {
+      "n": 4771,
+      "sha256": "077020c2537bc2292ab89581dcbe86124c36a72d00eeac6242f45093a4b4ff72"
+    }
+  }
+}

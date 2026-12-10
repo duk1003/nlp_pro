@@ -1,0 +1,11 @@
+{
+  "method": "SummaC-ZS, mean over summary sentences of max entailment",
+  "model": "Huffon/klue-roberta-base-nli",
+  "revision": "3778d23ecb30a63babb17f5efb37b1493b08d975",
+  "device": "cuda",
+  "batch_size": 64,
+  "max_nli_tokens": 510,
+  "segmenter": "kiwipiepy 0.20.3",
+  "transformers": "4.48.3",
+  "torch": "2.6.0+cu126"
+}

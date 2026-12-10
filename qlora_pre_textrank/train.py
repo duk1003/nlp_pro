@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import importlib.metadata
 import json
+import math
 import os
 from pathlib import Path
 from statistics import median
@@ -19,12 +20,29 @@ REVISION = "7ae557604adf67be50417f59c2c2f167def9a775"
 DATA = HERE / "data"
 SOURCE_MARKER = "[원문]\n"
 GAP = "\n\n[길이 제한으로 원문 중간 생략]\n\n"
+DEFAULT_LEARNING_RATE = 1e-4
+DEFAULT_EVAL_STEPS = 50
 PRE_TEXTRANK_LEGACY_CODE_SHA = "542128eb37abd60930875e573be4201945ee99460883389dc906864f31a4088c"
 SHARED_TRAINER_LEGACY_CODE_SHA = "3a749ed02535d27b8d366243eda490bff620bfc115308e11f4b0f254dcc8ca2b"
+TRAINER_BEFORE_ADAPTER_INIT_SHA = "3ee123772ee82d413ee273a01ac9cb8171a4b23a6b96bc70db9da8c9107a5b49"
+TRAINER_BEFORE_ACCUMULATION_DEFAULT_SHA = "f978c6610a2617d0f1449e24c5ad3565dc20642f708b2fe3e2521e81b3682285"
 
 
 def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def initial_adapter_metadata(path):
+    config_path = path / "adapter_config.json"
+    weights_path = path / "adapter_model.safetensors"
+    if not config_path.is_file() or not weights_path.is_file():
+        raise ValueError(f"Expected a saved LoRA adapter or checkpoint directory: {path}")
+    config = read_json(config_path)
+    if (config.get("peft_type") != "LORA" or config.get("task_type") != "CAUSAL_LM"
+            or config.get("base_model_name_or_path") != MODEL_ID
+            or config.get("revision") not in (None, REVISION)):
+        raise ValueError(f"The initial adapter must be a causal-LM LoRA for the pinned Qwen model: {path}")
+    return {"path": str(path), "config_sha256": sha256(config_path), "weights_sha256": sha256(weights_path)}
 
 
 def load_split(split, manifest, data_dir=DATA):
@@ -117,7 +135,10 @@ def locate_run(experiment_dir, mode, contract):
     run = root / f"{mode}_{fingerprint(contract)}"
     if run.exists():
         return run, contract
-    legacy_codes = [SHARED_TRAINER_LEGACY_CODE_SHA]
+    legacy_codes = [
+        TRAINER_BEFORE_ACCUMULATION_DEFAULT_SHA, TRAINER_BEFORE_ADAPTER_INIT_SHA,
+        SHARED_TRAINER_LEGACY_CODE_SHA,
+    ]
     if experiment_dir == HERE and not contract["textrank"]:
         legacy_codes.append(PRE_TEXTRANK_LEGACY_CODE_SHA)
     # These dataset-entrypoint revisions use the same training recipe.
@@ -135,7 +156,7 @@ def train(options, tokenizer, manifest, splits, report, experiment_dir=HERE):
     import bitsandbytes as bnb
     import numpy as np
     import torch
-    from peft import LoraConfig, TaskType, get_peft_model, prepare_model_for_kbit_training
+    from peft import LoraConfig, PeftModel, TaskType, get_peft_model, prepare_model_for_kbit_training
     from transformers import AutoModelForCausalLM, BitsAndBytesConfig, Trainer, TrainerCallback, TrainingArguments, set_seed
 
     if not torch.cuda.is_available():
@@ -156,7 +177,7 @@ def train(options, tokenizer, manifest, splits, report, experiment_dir=HERE):
     if len(train_data) % accumulation:
         raise ValueError("Gradient accumulation must divide the train count with the pinned Trainer.")
     steps = len(train_data) // accumulation * epochs
-    interval = min(50, steps)
+    interval = min(options.eval_steps, steps)
     contract = {
         "model": MODEL_ID, "revision": REVISION, "textrank": manifest["textrank"],
         "dataset": {split: manifest["splits"][split]["sha256"] for split in ("train", "dev")},
@@ -170,6 +191,12 @@ def train(options, tokenizer, manifest, splits, report, experiment_dir=HERE):
     }
     if "dataset_variant" in manifest:
         contract["dataset_variant"] = manifest["dataset_variant"]
+    if options.initial_adapter is not None:
+        contract["initial_adapter"] = options.initial_adapter
+    if options.initial_adapter is not None or options.learning_rate != DEFAULT_LEARNING_RATE:
+        contract["learning_rate"] = options.learning_rate
+    if options.eval_steps != DEFAULT_EVAL_STEPS:
+        contract["eval_steps"] = interval
     run, contract = locate_run(experiment_dir, options.mode, contract)
     run.mkdir(parents=True, exist_ok=True)
     manifest_path = run / "training_manifest.json"
@@ -203,10 +230,16 @@ def train(options, tokenizer, manifest, splits, report, experiment_dir=HERE):
     model = prepare_model_for_kbit_training(
         model, use_gradient_checkpointing=True, gradient_checkpointing_kwargs={"use_reentrant": False},
     )
-    model = get_peft_model(model, LoraConfig(
-        task_type=TaskType.CAUSAL_LM, r=16, lora_alpha=32, lora_dropout=0.05, bias="none",
-        target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
-    ))
+    if options.initial_adapter is not None:
+        adapter_path = Path(options.initial_adapter["path"])
+        if initial_adapter_metadata(adapter_path) != options.initial_adapter:
+            raise ValueError(f"The initial adapter files changed: {adapter_path}")
+        model = PeftModel.from_pretrained(model, adapter_path, is_trainable=True)
+    else:
+        model = get_peft_model(model, LoraConfig(
+            task_type=TaskType.CAUSAL_LM, r=16, lora_alpha=32, lora_dropout=0.05, bias="none",
+            target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
+        ))
     model.peft_config["default"].revision = REVISION
     trainable = {name: weight.numel() for name, weight in model.named_parameters() if weight.requires_grad}
     if not trainable or any("lora_" not in name for name in trainable):
@@ -243,7 +276,7 @@ def train(options, tokenizer, manifest, splits, report, experiment_dir=HERE):
         per_device_train_batch_size=1, per_device_eval_batch_size=1, gradient_accumulation_steps=accumulation,
         gradient_checkpointing=True, gradient_checkpointing_kwargs={"use_reentrant": False},
         bf16=use_bf16, fp16=not use_bf16, tf32=False, optim="paged_adamw_8bit",
-        learning_rate=1e-4, lr_scheduler_type="cosine", warmup_ratio=0.03,
+        learning_rate=options.learning_rate, lr_scheduler_type="cosine", warmup_ratio=0.03,
         weight_decay=0.01, max_grad_norm=0.3, logging_steps=1 if smoke else 5,
         eval_strategy="steps", save_strategy="steps", eval_steps=interval, save_steps=interval,
         load_best_model_at_end=True, save_total_limit=3, metric_for_best_model="eval_loss",
@@ -288,7 +321,8 @@ def train(options, tokenizer, manifest, splits, report, experiment_dir=HERE):
     print("Saved adapter:", output, flush=True)
 
 
-def main(*, data_dir=DATA, experiment_dir=HERE, dataset_manifest=None, description=None):
+def main(*, data_dir=DATA, experiment_dir=HERE, dataset_manifest=None, description=None,
+         default_gradient_accumulation=4, default_eval_steps=DEFAULT_EVAL_STEPS):
     if description is None:
         description = (__doc__ if dataset_manifest is None
                        else "Inspect or train Qwen2.5-0.5B QLoRA on the bundled TextRank inputs.")
@@ -297,12 +331,28 @@ def main(*, data_dir=DATA, experiment_dir=HERE, dataset_manifest=None, descripti
     parser.add_argument("--max-seq-length", type=int, default=3072)
     parser.add_argument("--overlength", choices=("head-tail", "error"), default="head-tail")
     parser.add_argument("--epochs", type=int, default=1)
-    parser.add_argument("--gradient-accumulation", type=int, default=4)
+    parser.add_argument("--gradient-accumulation", type=int, default=default_gradient_accumulation,
+                        help="Microbatches per optimizer update (default: %(default)s).")
+    parser.add_argument("--eval-steps", type=int, default=default_eval_steps,
+                        help="Optimizer updates between validation and checkpoint saves (default: %(default)s).")
+    parser.add_argument("--init-adapter", type=Path,
+                        help="Start from saved LoRA weights with a new optimizer and scheduler.")
+    parser.add_argument("--learning-rate", type=float, default=DEFAULT_LEARNING_RATE)
     options = parser.parse_args()
-    if options.epochs < 1 or options.gradient_accumulation < 1:
-        parser.error("Epochs and gradient accumulation must be positive.")
+    if options.epochs < 1 or options.gradient_accumulation < 1 or options.eval_steps < 1:
+        parser.error("Epochs, gradient accumulation, and evaluation steps must be positive.")
     if options.max_seq_length < 512 or options.max_seq_length % 8:
         parser.error("The sequence length must be at least 512 and a multiple of eight.")
+    if not math.isfinite(options.learning_rate) or options.learning_rate <= 0:
+        parser.error("The learning rate must be finite and positive.")
+    options.initial_adapter = None
+    if options.init_adapter is not None:
+        try:
+            options.initial_adapter = initial_adapter_metadata(options.init_adapter.resolve())
+        except (OSError, ValueError) as error:
+            parser.error(str(error))
+        print(f"Initial adapter: {options.initial_adapter['path']}", flush=True)
+        print(f"Additional epochs: {options.epochs}; initial learning rate: {options.learning_rate:g}", flush=True)
 
     os.environ.setdefault("HF_HOME", str(PROJECT / ".cache/huggingface"))
     from transformers import AutoConfig, AutoTokenizer

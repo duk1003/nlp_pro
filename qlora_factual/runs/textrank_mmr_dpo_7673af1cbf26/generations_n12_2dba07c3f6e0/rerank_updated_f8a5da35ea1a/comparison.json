@@ -1,0 +1,103 @@
+{
+  "greedy": {
+    "n": 12,
+    "chosen_method": {
+      "greedy": 12
+    },
+    "changed_vs_greedy": 0,
+    "cut_off": 1,
+    "rouge1": {
+      "n": 12,
+      "mean": 0.5859465400101433
+    },
+    "rouge2": {
+      "n": 12,
+      "mean": 0.44769289509326554
+    },
+    "rougeL": {
+      "n": 12,
+      "mean": 0.4769165993445328
+    },
+    "entail": {
+      "n": 11,
+      "mean": 0.6099919682142861
+    },
+    "contra": {
+      "n": 12,
+      "mean": 0.44285586730499443
+    },
+    "support": {
+      "n": 12,
+      "mean": 0.970657982343271
+    }
+  },
+  "fallback": {
+    "n": 12,
+    "chosen_method": {
+      "greedy": 11,
+      "beam": 1
+    },
+    "changed_vs_greedy": 1,
+    "cut_off": 0,
+    "rouge1": {
+      "n": 12,
+      "mean": 0.5886034542387004
+    },
+    "rouge2": {
+      "n": 12,
+      "mean": 0.4487564473578292
+    },
+    "rougeL": {
+      "n": 12,
+      "mean": 0.4765386639515936
+    },
+    "entail": {
+      "n": 12,
+      "mean": 0.5596953074628901
+    },
+    "contra": {
+      "n": 12,
+      "mean": 0.5259476875847516
+    },
+    "support": {
+      "n": 12,
+      "mean": 0.946267738440832
+    }
+  },
+  "weighted": {
+    "n": 12,
+    "chosen_method": {
+      "greedy": 7,
+      "beam": 4,
+      "sample": 1
+    },
+    "changed_vs_greedy": 5,
+    "cut_off": 1,
+    "rouge1": {
+      "n": 12,
+      "mean": 0.49477188518684684
+    },
+    "rouge2": {
+      "n": 12,
+      "mean": 0.32326810302620446
+    },
+    "rougeL": {
+      "n": 12,
+      "mean": 0.37699582490601175
+    },
+    "entail": {
+      "n": 11,
+      "mean": 0.7280593927575727
+    },
+    "contra": {
+      "n": 12,
+      "mean": 0.22328454063487393
+    },
+    "support": {
+      "n": 12,
+      "mean": 0.8943509575571105
+    }
+  },
+  "candidate_generation_seconds": 184.64425930031575,
+  "unique_summaries": 108
+}

@@ -1,0 +1,30 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "textrank": false,
+  "dataset": {
+    "train": "a28435af27ecbbbb808252dbb91d70626a15fb339821446e3b8ceb377cbdb4ce",
+    "dev": "14b2520060852593c1c56fb248f9b7d91452eb776bee3fc0cb7ceb8456a96f31"
+  },
+  "input_policy": "head-tail",
+  "max_seq_length": 3072,
+  "train_n": 1424,
+  "dev_n": 158,
+  "test_used": false,
+  "epochs": 4,
+  "optimizer_steps": 1424,
+  "gradient_accumulation": 4,
+  "seed": 42,
+  "dtype": "torch.bfloat16",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "versions": {
+    "torch": "2.6.0+cu126",
+    "transformers": "4.48.3",
+    "peft": "0.14.0",
+    "accelerate": "1.3.0",
+    "bitsandbytes": "0.50.0",
+    "numpy": "2.2.6"
+  },
+  "training_script_sha256": "3ee123772ee82d413ee273a01ac9cb8171a4b23a6b96bc70db9da8c9107a5b49",
+  "dataset_variant": "random_sentence_extraction"
+}

@@ -89,17 +89,18 @@ def restore(row, split):
     }
 
 
-def prepare(output):
+def prepare(output, *, bundle=BUNDLE):
     expected = {
         name: checksum for checksum, name in
-        (line.split() for line in (BUNDLE / "SHA256SUMS").read_text(encoding="utf-8").splitlines() if line.strip())
+        (line.split() for line in (bundle / "SHA256SUMS").read_text(encoding="utf-8").splitlines() if line.strip())
     }
+    source_dir = bundle / "data"
     prepared = {}
     counts = {}
     all_ids = set()
     for split in SPLITS:
         name = f"{split}.jsonl"
-        path = BUNDLE / "data" / name
+        path = source_dir / name
         original_digest = sha256(path)
         if original_digest != expected[name]:
             raise ValueError(f"Input does not match the team's bundle checksum: {path}")
@@ -123,8 +124,10 @@ def prepare(output):
         path = output / f"{split}_messages.jsonl"
         write_text(path, "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows))
         counts[split]["sha256"] = sha256(path)
+    if source_dir.is_relative_to(PROJECT):
+        source_dir = source_dir.relative_to(PROJECT)
     manifest = {
-        "source": "data/data/{train,dev,test}.jsonl: all sentences in original order",
+        "source": f"{source_dir.as_posix()}/{{train,dev,test}}.jsonl: all sentences in original order",
         "textrank": False, "length_filter_applied": False, "seed": 42, "splits": counts,
     }
     write_json(output / "manifest.json", manifest)

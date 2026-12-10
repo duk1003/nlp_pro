@@ -14,11 +14,12 @@ HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parent
 DATA = HERE / "data"
 DATASET_VARIANT = "mmr_pre_textrank"
+HYBRID_DATASET_VARIANT = "textrank_mmr"
 
 sys.path.insert(0, str(PROJECT))
 from qlora_pre_textrank.prepare import SPLITS, sha256, write_json, write_text
 from qlora_pre_textrank import train as shared
-from prep115 import grams, must_ids, render, split_sentences
+from prep115 import grams, must_ids, prior, render, split_sentences, textrank
 
 
 SECTION_HEADER = re.compile(r"(?m)^【([^】\n]+)】[ \t]*\n")
@@ -57,7 +58,19 @@ def sentence_cosines(units):
     return cosine
 
 
-def select_source(source, prompt_tokens, tokenizer, budget, relevance_weight):
+def weighted_textrank_scores(units):
+    reasoning = [i for i, unit in enumerate(units) if unit["section"] == "이유"]
+    last_position = max(1, len(reasoning) - 1)
+    positions = {i: position / last_position for position, i in enumerate(reasoning)}
+    rank_scores = textrank([unit["text"] for unit in units])
+    scores = np.asarray([
+        score * prior(units, i, positions, cue_w=0.5, pos_w=1.0)
+        for i, score in enumerate(rank_scores)
+    ])
+    return scores / scores.max()
+
+
+def select_source(source, prompt_tokens, tokenizer, budget, relevance_weight, *, weighted_textrank=False):
     units = sentence_units(source, tokenizer)
     if not units:
         raise ValueError("The original source has no selectable sentences.")
@@ -77,9 +90,12 @@ def select_source(source, prompt_tokens, tokenizer, budget, relevance_weight):
         raise ValueError("The prompt budget cannot hold any part of the court order.")
 
     cosine = sentence_cosines(units)
-    # Cosine to the document centroid is proportional to the row sum.
-    relevance = cosine.sum(axis=1)
-    relevance /= max(float(relevance.max()), 1.0)
+    if weighted_textrank:
+        relevance = weighted_textrank_scores(units)
+    else:
+        # Cosine to the document centroid is proportional to the row sum.
+        relevance = cosine.sum(axis=1)
+        relevance /= max(float(relevance.max()), 1.0)
     selected = set(required)
     redundancy = cosine[:, sorted(selected)].max(axis=1) if selected else np.zeros(len(units))
     candidates = set(range(len(units))) - selected - order_indices
@@ -97,7 +113,7 @@ def select_source(source, prompt_tokens, tokenizer, budget, relevance_weight):
     return chosen_source, order_cut
 
 
-def apply_mmr(row, tokenizer, budget, relevance_weight):
+def apply_mmr(row, tokenizer, budget, relevance_weight, *, weighted_textrank=False):
     system, user, answer = row["messages"]
     prefix, marker, source = user["content"].partition(shared.SOURCE_MARKER)
     if not marker or not source.strip():
@@ -112,36 +128,46 @@ def apply_mmr(row, tokenizer, budget, relevance_weight):
     old_length = prompt_tokens(source)
     if old_length <= budget:
         return row, old_length, False
-    source, order_cut = select_source(source, prompt_tokens, tokenizer, budget, relevance_weight)
+    source, order_cut = select_source(
+        source, prompt_tokens, tokenizer, budget, relevance_weight, weighted_textrank=weighted_textrank,
+    )
     return {**row, "messages": [system, with_source(source), answer]}, prompt_tokens(source), order_cut
 
 
-def prepare(output, tokenizer, max_seq_length, output_reserve, relevance_weight):
+def prepare(output, tokenizer, max_seq_length, output_reserve, relevance_weight, *,
+            input_dir=shared.DATA, weighted_textrank=False):
     from filelock import FileLock
 
-    original = shared.read_json(shared.DATA / "manifest.json")
+    original = shared.read_json(input_dir / "manifest.json")
     if original["textrank"] is not False or original["length_filter_applied"] is not False:
         raise ValueError("Expected the complete pre-TextRank inputs.")
     budget = max_seq_length - output_reserve
+    source = input_dir.relative_to(PROJECT) if input_dir.is_relative_to(PROJECT) else input_dir
     manifest = {
-        "textrank": False, "length_filter_applied": True, "dataset_variant": DATASET_VARIANT,
-        "seed": original["seed"], "source": "qlora_pre_textrank/data",
+        "textrank": weighted_textrank, "length_filter_applied": True,
+        "dataset_variant": HYBRID_DATASET_VARIANT if weighted_textrank else DATASET_VARIANT,
+        "seed": original["seed"], "source": source.as_posix(),
         "model": shared.MODEL_ID, "revision": shared.REVISION,
         "max_seq_length": max_seq_length, "reserved_output_tokens": output_reserve,
         "prompt_budget": budget, "mmr_lambda": relevance_weight,
-        "relevance": "cosine to document TF-IDF centroid",
+        "relevance": ("normalized weighted TextRank" if weighted_textrank
+                      else "cosine to document TF-IDF centroid"),
         "redundancy": "maximum TF-IDF cosine to a selected sentence",
         "preparation_sha256": sha256(Path(__file__)), "splits": {},
     }
+    if weighted_textrank:
+        manifest["textrank_weights"] = {"legal_cue": 0.5, "position": 1.0, "position_mode": "ushape"}
     output.mkdir(parents=True, exist_ok=True)
     with FileLock(output / ".prepare.lock", timeout=0):
         for split in SPLITS:
-            original_rows = shared.load_split(split, original)
+            original_rows = shared.load_split(split, original, input_dir)
             rows = []
             shortened = order_cut_n = max_prompt = max_total = 0
             for row in original_rows:
                 try:
-                    prepared, prompt_length, order_cut = apply_mmr(row, tokenizer, budget, relevance_weight)
+                    prepared, prompt_length, order_cut = apply_mmr(
+                        row, tokenizer, budget, relevance_weight, weighted_textrank=weighted_textrank,
+                    )
                     encoded, _, _ = shared.encode_row(prepared, tokenizer, max_seq_length, "error")
                 except ValueError as error:
                     raise ValueError(f"{split} / {row['id']}: {error}") from error
@@ -163,8 +189,8 @@ def prepare(output, tokenizer, max_seq_length, output_reserve, relevance_weight)
         write_json(output / "manifest.json", manifest)
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+def main(*, output=DATA, input_dir=shared.DATA, weighted_textrank=False, description=__doc__):
+    parser = argparse.ArgumentParser(description=description)
     parser.add_argument("--mmr-lambda", type=float, default=0.8, help="Weight of relevance versus redundancy.")
     parser.add_argument("--max-seq-length", type=int, default=3072)
     parser.add_argument("--reserve-output-tokens", type=int, default=768)
@@ -181,7 +207,8 @@ def main():
     if options.max_seq_length > config.max_position_embeddings:
         parser.error(f"The model supports at most {config.max_position_embeddings} tokens.")
     tokenizer = AutoTokenizer.from_pretrained(shared.MODEL_ID, revision=shared.REVISION, use_fast=True)
-    prepare(DATA, tokenizer, options.max_seq_length, options.reserve_output_tokens, options.mmr_lambda)
+    prepare(output, tokenizer, options.max_seq_length, options.reserve_output_tokens,
+            options.mmr_lambda, input_dir=input_dir, weighted_textrank=weighted_textrank)
 
 
 if __name__ == "__main__":

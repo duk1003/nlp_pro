@@ -11,7 +11,9 @@ from statistics import mean
 
 import summac_ko
 from base_qwen import (BERT_MODEL, BERT_REVISION, HERE, METRICS, PROJECT, VARIANTS,
-                       generate, greedy_config, load_pairs, prompt_for_budget, score, semantic_model, shared)
+                       generate, greedy_config, load_pairs, prompt_for_budget, score, semantic_model, shared,
+                       textrank)
+from order_display import archived_orders, read_selected, render_panel
 from qlora_pre_textrank.prepare import write_text
 
 LABEL = "model"
@@ -119,7 +121,7 @@ def write_report(run, contract, result):
             f"{counts['missing_source_item_n']}건",
         "", "누락·빈 출력은 ROUGE와 활성화된 BERTScore에서 0점으로 집계합니다. "
             "BERTScore의 인코더 길이 제한을 넘는 문서는 이 지표의 분모에서 제외합니다.",
-        "", "법률 판단을 검토하려면 `per_document.jsonl`에서 생성 요약과 주문을 대조하세요. "
+        "", "[주문과 모델 요약](summaries.md)에서 생성 요약과 같은 사건의 원천 주문을 대조할 수 있습니다. "
             "인용·기각·각하의 방향, 일부 인용의 범위, 조건, 당사자와 금액을 확인할 수 있습니다. "
             "어휘 근거 지표는 검토할 문서를 찾는 데 사용합니다.",
     ])
@@ -227,6 +229,10 @@ def main():
         records = score(pairs, prompts, {LABEL: predictions}, bert_path, summac=summac)
         write_text(run / "per_document.jsonl",
                    "".join(json.dumps(row, ensure_ascii=False, allow_nan=False) + "\n" for row in records))
+        summaries = {row["id"]: {name: row[LABEL]["summary"]} for row in records}
+        source_rows = read_selected(textrank.DATA / f"{args.split}.jsonl", summaries.keys())
+        orders = archived_orders({"evaluation": source_rows})["evaluation"]
+        write_text(run / "summaries.md", render_panel(f"{name} 판결문 요약", summaries, orders))
         result = summarize(records)
         shared.write_json(run / "summary.json", result)
         write_report(run, contract, result)

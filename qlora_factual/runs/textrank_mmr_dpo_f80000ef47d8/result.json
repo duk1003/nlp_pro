@@ -1,0 +1,25 @@
+{
+  "updates": 27,
+  "elapsed_seconds": 304.1556036999682,
+  "peak_cuda_mib": 3021.5029296875,
+  "selected_epoch": 1,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.17299781033539652,
+      "dev": {
+        "n": 15,
+        "by_kind": {
+          "disposition": 12,
+          "fine": 3
+        },
+        "preference_loss": 0.029903018847107887,
+        "parent_prefers_correct": 15,
+        "updated_prefers_correct": 15,
+        "margin_improved": 15,
+        "mean_margin_change": 64.6571044921875
+      }
+    }
+  ],
+  "adapter_sha256": "696c41437aeacb0cb30f64aa4db17e5f522b346c70219447386c9fe500b3da35"
+}

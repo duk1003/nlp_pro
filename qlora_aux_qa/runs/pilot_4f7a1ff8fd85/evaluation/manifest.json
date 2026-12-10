@@ -1,0 +1,27 @@
+{
+  "test_sha256": "4ca0f57ea9408a26e128c863cc70cbdb57c7735d182a3fe24a5127e39c6c814f",
+  "adapters": {
+    "parent": {
+      "path": "C:\\Users\\K\\Desktop\\nlp_pro\\qlora_textrank_mmr_100pct\\runs\\train_2a375adb5e49\\adapter",
+      "config_sha256": "04b602b9e6bff6ee01126b6306967cf53b38f75e74597df0f6520936dd34a979",
+      "weights_sha256": "e67486a0c97b4a5efcdb4ce38034026c71f3b807d6d29386b512ecd7359b46bb"
+    },
+    "summary_only": {
+      "path": "C:\\Users\\K\\Desktop\\nlp_pro\\qlora_aux_qa\\runs\\pilot_4f7a1ff8fd85\\summary_only\\adapter",
+      "config_sha256": "30039e413b2355707447c13a4bf31e22f63cb26321049ac90e32353b3569a861",
+      "weights_sha256": "105ae8eea0577f3c2b75019275c9e25010d759c1ae7179629c9f3b700b629662"
+    },
+    "summary_and_qa": {
+      "path": "C:\\Users\\K\\Desktop\\nlp_pro\\qlora_aux_qa\\runs\\pilot_4f7a1ff8fd85\\summary_and_qa\\adapter",
+      "config_sha256": "30039e413b2355707447c13a4bf31e22f63cb26321049ac90e32353b3569a861",
+      "weights_sha256": "75336644c8b32edaded46d5c63612dcfed44d0c673a74dd552eed916db6c9ab4"
+    }
+  },
+  "runner_sha256": "803d640ce8ee3a0c838147d1a450f353b49b8aff38c9c408571ea0b7b63ed0cd",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "dtype": "float32 merge, bfloat16 evaluation",
+  "max_new_tokens": 800,
+  "context_tokens": 3072,
+  "batch_size": 6
+}
